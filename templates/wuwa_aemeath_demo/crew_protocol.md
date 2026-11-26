@@ -37,8 +37,8 @@
   - 面部特写母卡：[aemeath_face_v09_master.png](file:///D:/Flow/templates/wuwa_aemeath_demo/assets/lookdev/aemeath_face_v09_master.png)（已封版，全剧 10 分画工标尺）
   - 官方原皮全身候选母卡：`output/lookdev_v4_canon/aemeath/outputs/canon_v05.png`（`9.2/10 PASS`，待终审签收锁版）
 - **Card #2 · 琳奈（Lynae）**：
-  - **独立工程**：`wuwa_v4_canon_lynae` ｜ 目录：`output/lookdev_v4_canon/lynae/`
-  - **官方原皮目标**：香槟白金挑染薄荷青长发（斜刘海微遮单眼清冷慵懒辣妹神韵、左鬓小银骷髅夹、左编发环、左耳黑耳骨环+发光青星耳环、颈挂银黑大耳机）、白衬衫 + 蓝绿渐变领带 + 黑色胸带 + 全息幻彩落肩夹克 + 黑色百褶超短裙 + 腰间透明工牌链条 + 大腿环 + 半透烟黑中筒袜与厚底靴（全去武器），严格对齐无损头到脚官方 3D 比例与 `v09` 暗调半厚涂隐线电影 CG 质感。
-  - **状态**：🚀 产线 A 正在按 v5.0 闭环精修中。
+  - **状态**：✅ **已由制片人（P0）正式签收锁版**！
+  - **封版母卡**：[lynae_canon_v06_master.png](file:///D:/Flow/templates/wuwa_aemeath_demo/assets/lookdev/lynae_canon_v06_master.png)（`768×1376`，升级版 `A5` **`9.1/10 PASS`**，下肢 `56.8%` / 小腿 `25.3%` 零缩水，深邃无边框星夜影棚 + 双肩滑落半穿青粉全息幻彩夹克 + 冰薄荷领带 + 10 指全见 + 9/9 非对称准确）
+  - **独立工程与留档**：`wuwa_v4_canon_lynae` ｜ 账本：[manifest.json](file:///D:/Flow/output/lookdev_v4_canon/lynae/manifest.json) ｜ 无框 3D 基准：[lynae_3d_fullbody_ingame.png](file:///D:/Flow/templates/wuwa_aemeath_demo/assets/ingame_3d/lynae_3d_fullbody_ingame.png)
 - **Card #3 · 男漂泊者（Male Rover）**：
   - **独立工程**：`wuwa_v4_canon_rover`（待 Card #2 签收后启动），锚定官方原皮（去武器）与 18 岁清俊利落少年骨相。

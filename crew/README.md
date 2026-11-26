@@ -36,8 +36,9 @@
 
 1. **主力生图引擎锁定 `Nano Banana 2.1` (`thinking_level="deep"`)**（9.7/10 碾压 Pro 的 5.9/10）。
 2. **官方原皮最高优先级**：默认全员穿库洛官方原皮（日常室内戏仅收起武器），仅当制片人明示官方皮肤/联动款时切换，严禁自创廉价居家毛衣/普通牛仔服。
-3. **全员唯一 10 分画工标尺 = `aemeath_face_v09_master.png` + 官方游戏内 3D 原皮**：
-   - **半厚涂隐线 3D-NPR 电影 CG（Semi-Lineless Painterly 3D-NPR Anime CG）**：`~0.5px` 融色微边 + 克制暗调冷灰/星夜电影雕塑明暗光比 + 冷白通透瓷肌 + 真实透气哑光织物（零粗黑描边、零塑料油光、零发黄香槟袜、零廉价暖黄大太阳糖水光）。
+3. **全员唯一 10 分画工标尺 = `aemeath_face_v09_master.png` + 官方游戏内 3D 原皮（冷启动借渲染锚 × 正片零跨角混挂）**：
+   - **半厚涂隐线 3D-NPR 电影 CG（Semi-Lineless Painterly 3D-NPR Anime CG）**：`~0.5px` 融色微边 + 克制暗调冷灰/星夜电影雕塑明暗光比 + 冷白通透瓷肌 + 真实透气哑光织物（零粗黑描边、零塑料油光、零发黄香槟袜、零廉价暖黄大太阳糖水光）；
+   - **A/B 实证治理铁律（`v06` 9.1 PASS vs `v07_pure` 7.3 NG）**：产线 A 冷启动造母卡时需挂载 1 张同剧场画工渲染锚点（优先选用同角色/同性别自有渲染锚，如男主优先用 `rover_home_face_v09_master.png`）以击穿官方 3D 游戏图的平光着色器与雾底先验；**但一旦角色母卡封版，产线 B 正片分镜严禁跨角色自动混挂 `style_anchor_images`，拍谁只挂谁自己的封版母卡！** `aemeath_face_v09_master.png` 在审片阶段固定作为 `E1/A5` 对照板标尺确保全剧统一画工。
 4. **`charadb-2fi.pages.dev` 姿势脱壳解绑铁律**：
    - 严禁直喂 `[絵]` 彩色原图或白底黑线裸图；必须经 `E1` `flow-studio sanitize-pose` 转为 **暗灰底低反差非打印蓝线去脸草图（`blue_sketch`）** 或 **纯净骨骼图（`skeleton`）** 入库至 `assets/poses/sanitized/`；
    - 挂载于 `shot.pose_ref`（固定末槽）+ 显式图号隔离令 + 英文标准姿势词（严禁在 Prompt 写无意义 `(charadb Pxxx)` 编号）；

@@ -23,9 +23,8 @@ visual_style:
     brushed wool-twill, matte canvas, raw-hem denim) with natural understated folds; true slender 7.5-to-7.8-head
     proportions across every shot size with vivid 17-year-old living candid micro-expressions
   aspect_ratio: "16:9"
-  style_anchor_images:
-    - "assets/lookdev/aemeath_face_v09_master.png"
-    - "assets/lookdev/rover_home_face_v09_master.png"
+  # v5.0 实证铁律：冷启动造母卡可按需借同画风渲染锚，但正片严禁跨角色自动混挂异角色脸图；各角色只认各自封版母卡
+  style_anchor_images: []
   negative_guidance: >-
     no thick black cartoon outlines, no flat TV-anime cel shading, no chunky zig-zag white hair highlights,
     no lace or scalloped dot halo artifacts on hair, no plastic vinyl or PVC clothing shine, no glossy
@@ -306,7 +305,7 @@ characters:
       Lynae's original CN actress (Zhu Jing): upbeat, confident gyaru-streetwise cadence, quick snappy
       delivery with playful teasing inflection
     reference_images:
-      - "assets/ingame_3d/lynae_3d_turnaround.png"
+      - "assets/lookdev/lynae_canon_v06_master.png"
       - "assets/ingame_3d/lynae_3d_face.png"
 
   lynae_casual:
