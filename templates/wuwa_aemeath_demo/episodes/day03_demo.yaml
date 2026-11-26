@@ -1,0 +1,229 @@
+# 示例分镜剧本：《Day 3｜爱弥斯借来秘密武器，结果反被拿捏》
+# 严格复刻参考视频 Day 2 的 40 秒爆款四拍节奏：
+#   [0-4s 情绪钩子] -> [4-18s 甜蜜斗嘴] -> [18-28s 道具反转] -> [28-40s 高甜反杀收尾]
+# 全片共 10 个核心生成镜头（控制 Google Flow 额度消耗），成片通过精准裁切呈现紧凑动画剪辑感。
+
+episode_id: "day03_demo"
+title: "Day 3｜爱弥斯掏出秘密武器准备破门，结果……"
+series_config: "../series.yaml"
+hook_note: "承接 Day 2 神秘电话伏笔：爱弥斯炫耀琳奈送来的“防锁门秘密道具”，反而被漂泊者温柔套路抱走。"
+
+shots:
+  - id: "s01"
+    title: "开场钩子：爱弥斯神秘得意特写"
+    scene: "apartment_dining"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Intimate cinematic close-up of Aemeath tilting her head slightly toward camera in the
+      shadowed sunlit apartment dining room, crisp architectural daylight casting delicate sharp
+      hair-bang shadows across her pale cheek and nose bridge, subtle glossy lip highlight,
+      confident playful cat-like half-smile, deeply detailed luminous golden-amber starry eyes
+      glancing sidelong with mischievous pride, soft out-of-focus cool slate-grey curtains and
+      bright overcast city window behind her
+    video_prompt: >-
+      Slow cinematic push-in close-up, maintaining exact 3D-NPR game cutscene shading and lighting.
+      Aemeath tilts her head slightly with a proud mischievous smirk, narrowing her luminous starry
+      golden eyes playfully as faint dust motes drift through the diagonal window light.
+    sfx_prompt: "Playful smug little hum, quiet sunlit morning apartment room tone"
+    dialogue:
+      - speaker: "aemeath"
+        text: "哼哼，今晚你锁门也没用啦"
+        emotion: "smug, playful, teasing"
+    trim_start: 1.1
+    target_duration: 4.5
+
+  - id: "s02"
+    title: "漂泊者挑眉好奇特写"
+    scene: "apartment_dining"
+    characters: ["rover"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Intimate cinematic close-up of Male Rover looking across the cool-shadowed apartment dining
+      room, hard architectural window daylight casting crisp diagonal light across his cheekbone,
+      black stud earring, gold-trimmed grey mock-turtleneck collar and charcoal tactical jacket,
+      one eyebrow slightly raised with a calm amused half-smile, deep golden-amber eyes catching
+      soft window light, blurred slate-grey curtains behind him
+    video_prompt: >-
+      Steady cinematic close-up maintaining exact 3D-NPR game cutscene shading. Male Rover blinks
+      slowly, his curious expression softening into a calm, knowing half-smile as he tilts his chin
+      slightly in the crisp diagonal window light.
+    sfx_prompt: "Soft amused exhale, quiet apartment room ambience"
+    dialogue:
+      - speaker: "rover"
+        text: "哦？琳奈给你准备了什么"
+        emotion: "calm, amused, gently teasing"
+    trim_start: 0.2
+    target_duration: 3.4
+
+  - id: "s03"
+    title: "爱弥斯得意举起备用钥匙卡片"
+    scene: "apartment_dining"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Medium close-up of Aemeath sitting at the dark wooden dining table beside tall overcast-bright
+      floor-to-ceiling windows with cool slate-grey curtains, triumphantly holding up a sleek
+      metallic-silver glowing smart keycard between two white-gloved fingers near her cheek,
+      proud radiant grin, luminous starry golden-amber eyes, iridescent wing hair clip and cyan
+      chest resonance mark clearly visible, crisp architectural window rim-light
+    video_prompt: >-
+      Medium close-up with subtle cinematic camera arc, maintaining exact 3D-NPR cutscene shading.
+      Aemeath proudly wiggles the gleaming silver smart keycard beside her cheek with a triumphant
+      playful grin, her silky rose-pink ponytail swaying gently.
+    sfx_prompt: "Crisp light flick of a sleek card, subtle fabric rustle"
+    dialogue:
+      - speaker: "aemeath"
+        text: "特制万能门卡，专门治你锁门！"
+        emotion: "proud, cheerful, slightly dramatic"
+    trim_start: 0.2
+    target_duration: 4.0
+
+  - id: "s04"
+    title: "漂泊者起身靠近餐桌"
+    scene: "apartment_dining"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Medium-wide over-the-shoulder cinematic shot from behind Male Rover (in charcoal cropped
+      tactical jacket with rolled sleeves and black gloves) as he steps calmly toward the dark
+      wooden dining table by the tall floor-to-ceiling apartment window, where Aemeath sits in
+      crisp diagonal window light beaming proudly while holding up her silver keycard
+    video_prompt: >-
+      Smooth cinematic tracking shot maintaining exact 3D-NPR UE5 cutscene lighting. Male Rover
+      walks calmly over to Aemeath at the dining table and leans slightly down beside her chair
+      with effortless, gentle confidence.
+    sfx_prompt: "Soft footsteps on wooden apartment floor, quiet room ambience"
+    dialogue: []
+    trim_start: 0.2
+    target_duration: 2.8
+    mute_native_audio: false
+
+  - id: "s05"
+    title: "漂泊者顺手抽走门卡+轻揉脑袋"
+    scene: "apartment_dining"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    chain_from_prev_last_frame: false
+    video_prompt: >-
+      Medium two-shot in crisp overcast window light, maintaining exact 3D-NPR cutscene rendering.
+      Male Rover smoothly plucks the silver keycard from Aemeath's white-gloved fingers with one
+      hand while gently patting the top of her pink hair with the other. Aemeath blinks in stunned
+      adorable surprise, cheeks puffing up slightly.
+    sfx_prompt: "Light card snatch rustle, gentle hair pat, tiny surprised gasp"
+    dialogue:
+      - speaker: "rover"
+        text: "没收了，第三天可不能作弊"
+        emotion: "gentle, playful, doting"
+    trim_start: 0.1
+    target_duration: 4.2
+
+  - id: "s06"
+    title: "爱弥斯鼓嘴抗议特写"
+    scene: "apartment_dining"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Intimate cinematic close-up of Aemeath looking up indignantly with adorably puffed rosy
+      cheeks and sparkling starry golden-amber eyes, crisp hair-bang cast shadows across her brow,
+      luminous cool-white daylight rim-lighting along her silky rose-pink ponytail and iridescent
+      wing hair clip, soft blurred slate-grey curtains and bright city window behind her
+    video_prompt: >-
+      Expressive 3D-NPR cinematic close-up. Aemeath pouts adorably, eyebrows knitting together as
+      she leans forward to protest with playful dramatic energy, silky pink hair strands bouncing.
+    sfx_prompt: "Cute exasperated huff, faint wooden chair shift"
+    dialogue:
+      - speaker: "aemeath"
+        text: "喂！那我今晚又要失眠了！"
+        emotion: "pouting, whining adorably"
+    trim_start: 0.2
+    target_duration: 3.6
+
+  - id: "s07"
+    title: "漂泊者弯腰贴近耳边特写"
+    scene: "apartment_dining"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Intimate cinematic close-up two-shot in dramatic cool-shadowed apartment daylight: Male Rover
+      leans closely down to Aemeath's eye level beside the dining table, soft fond half-smile on
+      his face with crisp window rim-light along his black hair and gold-trimmed collar, while
+      Aemeath freezes with wide sparkling starry golden eyes and delicate rosy blush
+    video_prompt: >-
+      Slow intimate cinematic push-in maintaining exact 3D-NPR cutscene texture. Male Rover leans
+      in softly closer, speaking warmly with tender eyes as Aemeath's cheeks flush rosy pink in
+      flustered surprise.
+    sfx_prompt: "Soft jacket fabric rustle, hushed intimate room tone"
+    dialogue:
+      - speaker: "rover"
+        text: "谁说今晚要锁门了？"
+        emotion: "soft, low, teasingly gentle"
+    trim_start: 0.2
+    target_duration: 3.8
+
+  - id: "s08"
+    title: "爱弥斯瞬间愣住眼眸亮起"
+    scene: "apartment_dining"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    keyframe_prompt: >-
+      Ultra-detailed cinematic close-up of Aemeath's blushing face in crisp diagonal window daylight,
+      jewel-like golden-amber starry eyes widening in sparkling delighted shock, fine hair-bang
+      shadows across her cheek, glossy translucent lip highlight, blurred slate-grey apartment
+      curtains and floating micro dust motes behind her
+    video_prompt: >-
+      Intimate 3D-NPR anime cutscene close-up. Aemeath's stunned wide-eyed blink melts into a
+      bright, radiant, irresistibly sweet smile as her starry golden eyes sparkle with joy.
+    sfx_prompt: "Tiny delighted breathy gasp"
+    dialogue:
+      - speaker: "aemeath"
+        text: "真、真的吗？！"
+        emotion: "surprised, overjoyed, cute"
+    trim_start: 0.2
+    target_duration: 3.0
+
+  - id: "s09"
+    title: "餐桌旁高甜反杀：爱弥斯开心抱住手臂"
+    scene: "apartment_dining"
+    characters: ["aemeath", "rover"]
+    generation_mode: "frames_to_video"
+    video_model_override: "Omni 1.2 Flash"
+    keyframe_prompt: >-
+      Romantic medium two-shot in crisp cool-neutral apartment daylight beside the tall city window:
+      Aemeath cheerfully hooks both white-gloved arms around Male Rover's charcoal-jacketed arm and
+      rests her cheek happily against his shoulder with a radiant smile, Male Rover looking down at
+      her with a gentle helpless fond smile, clean architectural light and floating micro dust motes
+    video_prompt: >-
+      Gentle cinematic orbit medium shot maintaining exact 3D-NPR UE5 cutscene rendering. Aemeath
+      snuggles happily onto Male Rover's arm with a victorious sweet smile while Rover chuckles
+      softly and looks down at her tenderly.
+    sfx_prompt: "Soft happy hug fabric rustle, warm quiet chuckle"
+    dialogue:
+      - speaker: "rover"
+        text: "不过只准盖同一条被子，不许乱动"
+        emotion: "fond, softly teasing"
+    trim_start: 0.2
+    target_duration: 4.5
+
+  - id: "s10"
+    title: "高甜金句收尾特写"
+    scene: "apartment_dining"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    video_model_override: "Omni 1.2 Flash"
+    keyframe_prompt: >-
+      Tight radiant cinematic close-up of Aemeath glancing sideways toward camera with a victorious,
+      irresistibly sweet cat-like smile and subtle lip-gloss highlight, delicate rosy cheeks,
+      jewel-like golden-amber starry eyes glowing under crisp diagonal apartment window light,
+      fine rose-tinted hair contours and floating micro dust motes
+    video_prompt: >-
+      Slow subtle zoom-in close-up maintaining exact 3D-NPR cutscene shading. Aemeath narrows her
+      starry golden eyes playfully with a triumphant, irresistibly sweet smile as crisp window
+      daylight catches her silky pink hair.
+    sfx_prompt: "Cute playful giggle, quiet warm apartment room tone"
+    dialogue:
+      - speaker: "aemeath"
+        text: "那我可不保证哦～"
+        emotion: "playful, sweetly triumphant, teasing"
+    trim_start: 0.2
+    target_duration: 3.8

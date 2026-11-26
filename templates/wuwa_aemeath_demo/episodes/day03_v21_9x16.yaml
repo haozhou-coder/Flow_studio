@@ -1,0 +1,1623 @@
+# 《Day 3｜爱弥斯掏出秘密武器准备破门，结果……（v2.3 方案B真织物定妆 · 主演Agent活人感微表情竖屏版）》
+# 剧组版本：Flow Film Studio v2.3 · Native 9:16 Vertical Short-Drama Edition (1080x1920)
+# 核心升级：
+#   1. 彻底移除 2D 纸片服装卡输入，全面切换 UE5 电影级真织物 Lookdev 双母卡（全身真织物 + 剧场级脸部特写精绘母卡）
+#   2. 爱弥斯方案 B（charadb O111/H086/H047 软糯一字露肩细针织+深海蓝冰青镶边百褶短裙）+ 漂泊者哑光精纺羊毛斜纹便装 + 琳奈精纺棉帆布毛边牛仔
+#   3. 新增「主演 Agent（Lead Actor Agents）」逐镜活人微表情与性格二段式小动作（performance_notes + acting_habits）
+
+episode_id: day03_v21_9x16
+title: Day 3｜爱弥斯掏出秘密武器准备破门，结果……（9:16 竖屏版）
+series_config: ../series.yaml
+aspect_ratio: '9:16'
+post_override:
+  width: 1080
+  height: 1920
+  cinema_bars: false
+  subtitle_style:
+    font_name: Microsoft YaHei
+    font_size: 54
+    bold: true
+    primary_color: '&H00FFFFFF'
+    outline_color: '&H00121212'
+    back_color: '&H80000000'
+    outline: 3.0
+    shadow: 1.2
+    alignment: 2
+    margin_v: 290
+    margin_l: 64
+    margin_r: 64
+logline: 同居第三天清晨，爱弥斯在门缝里从神助攻琳奈手中接过专破卧室锁的「特制万能门卡」，潜到漂泊者主卧门前刚得意喊出 “雪绒破门协议启动”便被当场抓包、结巴狡辩“检测门锁固件”；餐桌对峙中她憋不住亮出王牌却被温柔没收，正鼓腮抗议
+  又要失眠时，漂泊者俯身贴耳一句“谁说今晚要锁门了”瞬间反杀，并立下“同盖一条被子不许乱动”的高甜约法三章。
+hook_note: 原生 9:16 竖屏情绪拉满节奏：前 3 秒门缝贴脸递装备立 Flag → 33 秒主卧锁前中二启动即被抓现行嘴硬狡辩 → 74 秒餐桌温柔没收假刀 → 88 秒齐平贴耳低音反撩 → 105 秒一气呵成挽臂贴肩俏皮反将；人物面部占画幅核心，零空旷房间穿帮！
+target_duration_sec: 120
+continuity_rules:
+- 原生 9:16 竖屏剧场级电影画面铁律（v2.3）：身衣与环境采用 UE5 真织物哑光物理渲染（细针织/精纺羊毛斜纹/纯棉帆布/毛边牛仔，带逆光微绒边缘光与深沉冷灰环境影，彻底零塑料、零 2D 粗黑描边），五官与发丝对齐 Day 2
+  刀锋精绘级细腻度（清透瓷白肌、刀刻刘海几何光斑、宝石折射眼瞳、下唇微晶水光点）；锁死 7.5–7.8 头身比例与 15cm 半头差，面部稳居 y=14%-65%，底 20% 留白给字幕。
+- '全宅统一 #8E99A4 浅冷雾灰微肌理背景色温 + 压暗室内环境光(-1 EV)配高光比 5800K 东南自然晨光切片与空气微尘 + 全屋人工灯具 100% 断电关闭。'
+- 三大空间紧凑辨识锁：① apt_foyer_v（深胡桃木外开门缝 + 6000K 门外冷白柔光，绝不在入户门刷卡）；② apt_corridor_v（浅冷鸽灰主卧门 + 门扇右沿紧凑黑晶刷卡锁配哑光银把手，零胡桃木零鞋柜）；③ apt_dining_v（南向冷雾灰纱帘落地窗晨光
+  + 深炭木桌面守恒【白牛奶杯 + 牛角包篮 + (s15+平躺银卡) + 深炭灰咖啡杯】，零花瓶绿植、零端杯动作）。
+- 三主角 v2.3 方案 B 定妆双母卡硬锁（全片严禁挂载 2D 纸片服装卡！）：① aemeath_home（方案 B 软糯居家针织）微露锁骨一字肩乳白细针织毛衣（右肩单条深蓝细带配小金星，正胸发光青蓝心形声痕 100% 外露）+
+  哑光深海蓝冰青镶边百褶短裙（左腰小金星扣与淡青短丝带）、长玫瑰粉高马尾+轻盈空气刘海（左太阳穴青白羽夹、马尾左羽翼饰与青光弧）、裸手裸腿；② rover_home（精纺羊毛针织便装）敞开哑光炭黑精纺羊毛斜纹开领便装（折浅冷灰袖口、无战术口袋）+
+  细罗纹浅冷灰纯棉高领+金领扣+金铭牌+深炭灰羊毛法兰绒休闲裤、100% 自然温暖裸手、仅解剖学左腕缠窄白棉绷带+暗紫晶细链（右腕裸肤零绷带）；③ lynae_casual（星炬街头真织物潮装）极地白拼薄荷青精纺棉帆布短夹克+细罗纹黑棉抹胸+森绿麂皮银骷髅腰带+纯白毛边铆钉牛仔短裙+拉丝铝
+  Δ 硬壳小包（挂发光冰蓝方块）+ 裸腿、左太阳穴白骷髅夹+左编发+青星耳环+颈挂银黑大耳机。
+- 主演 Agent（Lead Actor Agents）活人感表演硬门：每镜首帧拒绝模板对称假笑与僵硬站桩，必须落实非对称活人微神态；动态视频必须落实「主动作 → 无意识性格小习惯」二段式微反应（爱弥斯俏皮轻抿/轻舔唇角、偷瞄眼波、揪针织袖口、睫毛轻颤；漂泊者半拍延迟纵容浅笑与挑眉；琳奈咬破泡泡糖与指尖转卡
+  wink）。
+- Note N-01 引用树与尾帧链硬红线：仅 s15(←s14)、s21(←s20)、s22(←s21) 启用 chain_from_prev_last_frame=true (trimmed_cut, trim_start=0.05s)，任何
+  continuity_refs 严禁指向 s15/s21/s22；s14 尾帧禁提前触卡、s20 尾帧禁提前挽臂。
+- 原生音频纯净度红线：25 镜 sfx_prompt / emotion / video_prompt 严禁出现任何音乐/配乐/旋律/铃声词，仅写纯物理动作拟音与安静室内自然底噪，统一交后期 compose 挂载 BGM 并启用人声闪避。
+crew_notes:
+  producer_directive: Executive Producer explicitly directed native 9:16 vertical short-drama production to eliminate
+    cavernous wide-room architectural nitpicking and maximize character facial expression fidelity.
+  phase5_4k_candidates: s02,s03,s04,s07,s09,s13,s15,s18,s19,s21,s22,s23,s24,s25
+  lookdev_version: v2.3 Option-B UE5 Matte Knit/Wool Lookdev + Lead Actor Agent Micro-Acting
+shots:
+- id: s01
+  act: 'Act 1: 外援玄关送卡'
+  title: 门缝接头暗号·外援探头报喜
+  scene: apt_foyer_v
+  scene_angle: doorway_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - lynae_casual
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 over-the-shoulder doorway medium two-shot (shallow DOF, ZERO wide empty foyer
+    walls!): in lower-left foreground (x=0%-38%, soft foreground framing) stands 163cm Aemeath in 3/4 back-right view
+    (bare near-camera RIGHT temple/head side with ZERO feather clip on right; glowing cyan-white wing ornament strictly
+    on the FAR-LEFT side of her high rose-pink ponytail, delicate slender luminous cyan vertical ponytail halo-arc) peeking
+    eagerly toward the doorway gap; framed large and crisp in upper-center/right (x=34%-90%, head crown y=16%-22%) through
+    the clean outward-opened dark walnut doorway gap bathed in bright 6000K cool-white exterior lobby glow stands 165cm
+    Lynae in 3/4 front-left view leaning cheerfully in with a cheeky conspiratorial grin, blowing a small translucent
+    pink bubblegum bubble (cute white skull hair clip strictly on her near-camera LEFT temple, glowing cyan four-point
+    star dangle earrings (plus black ear cuffs on LEFT ear), thin mint-streaked left braid, compact metallic-silver and
+    black hard-shell Delta tech mini-pouch with glowing cyan cube charm held in her left hand at y=68%-80%).'
+  prop_state: Dark walnut door leaf pushed outward ajar on right edge; Lynae blows small pink bubblegum and holds compact
+    metallic-silver and black hard-shell Delta tech mini-pouch with glowing cyan cube charm in left hand (silver keycard
+    still inside bag); ALL interior lights 100% OFF.
+  acceptance_criteria:
+  - 9:16 竖屏表情黄金构图锁：浅景深门缝过肩中近景（零空旷墙面），琳奈大脸与促狭笑颜清晰稳居画面中上核心区（发顶 y≈16%–24%，底部 20% 留白给字幕）。
+  - 双人非对称硬锁：琳奈近镜头左太阳穴白色小骷髅发夹、左耳发光青星吊坠耳环与左细辫清晰，左手拎银黑 Δ 硬壳机能迷你包（挂发光冰蓝叮咚咚方块），身着极地白拼薄荷青精纺棉帆布短夹克+细罗纹黑棉抹胸+森绿麂皮银骷髅腰带+纯白毛边铆钉牛仔短裙配颈挂银黑耳机、嘴吹粉泡泡糖；左下前景爱弥斯朝右时近镜头右侧严禁误画发夹/羽翼饰，羽翼饰严格在高马尾远侧左端。
+  - 门缝光影与无灯锁：左缘浅冷雾灰门框暗调柔和（室内顶灯全关），右门缝透入清透 6000K 门外冷白微光，深胡桃木门扇自然退于右缘外侧。
+  continuity_refs: []
+  chain_from_prev_last_frame: false
+  transition_in: fade_black
+  transition_duration: 0.4
+  keyframe_prompt: 'Intimate native 9:16 vertical over-the-shoulder doorway medium two-shot matching the attached apt_foyer_v
+    doorway_v backdrop (50mm shallow depth of field, ZERO wide empty room walls, ALL interior foyer lights 100% OFF):
+    in lower-left foreground (x=0%-38%) is the soft-focus right shoulder and back-side cheek edge of 163cm Aemeath facing
+    right toward the door gap (strict anti-mirror: her near-camera RIGHT temple/head side is completely bare; glowing
+    cyan-white wing ornament sits strictly on the FAR-LEFT side of her rose-pink high ponytail, delicate slender luminous
+    cyan vertical ponytail halo-arc); filling upper-center and screen-right in razor-sharp portrait focus (head crown
+    y=16%-22%) through the bright 6000K outward-opened dark walnut doorway gap stands 165cm Lynae leaning in playfully
+    in 3/4 front-left view blowing a small translucent pink bubblegum bubble with sparkling violet-blue eyes and a cheeky
+    conspiratorial grin, cute white skull hair clip strictly on her near-camera LEFT temple, glowing cyan four-point star
+    dangle earrings (plus black ear cuffs on her LEFT ear), thin mint-streaked left braid, chunky metallic silver-black
+    headphones around her neck and cropped matte brushed optic-white woven cotton-canvas street jacket with soft matte
+    electro-mint trim, brushed-silver zipper, and enamel lapel pins over a soft matte finely-ribbed black cotton crop
+    top with micro-frill hem, textured matte forest-mint suede belt with brushed-silver skull buckle, and matte white
+    frayed raw-hem denim mini-skirt with tiny silver rivets, holding her compact metallic-silver and black hard-shell
+    Delta tech mini-pouch with glowing cyan cube charm in her left hand (silver keycard still hidden inside bag). Facial
+    grooming & blush lock: subtle natural morning peach-pink cheek tint (Lv.1). Aemeath wears her Option B cozy off-shoulder
+    fine-gauge ivory-white combed cotton-knit lounge sweater (thin midnight-navy right shoulder strap with tiny brushed-gold
+    star charm, leaving shoulders and glowing cyan chest heart mark cleanly bare) tucked into her matte deep midnight-navy
+    ice-blue-trimmed box-pleated mini-skirt. Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame:
+    moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit optical bloom &
+    floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic
+    shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches, crystalline
+    jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Intimate vertical 9:16 doorway shot. Framed tightly through the bright outward-opened doorway gap, Lynae
+    pops her tiny pink bubblegum cleanly back in with a cheeky conspiratorial wink and delivers her brisk hushed morning
+    arrival greeting straight toward Aemeath; in lower-left foreground Aemeath perks up eagerly with a quick delighted
+    nod.
+  sfx_prompt: Soft metallic door latch click, tiny soft bubblegum pop, subtle streetwear jacket rustle in quiet morning
+    hallway
+  dialogue:
+  - speaker: lynae_casual
+    text: 爱弥斯，你要的外援送到啦！
+    emotion: whispering with a brisk, cheeky streetwise grin, upbeat low-voiced conspiratorial energy
+  trim_start: 0.15
+  target_duration: 4.8
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: Lynae leans in with a playful cocked eyebrow, cheeky asymmetrical streetwise smirk while blowing
+    a translucent pink bubblegum bubble (charadb P202 doorway peek); in video she crisply pops and pulls the bubble back
+    in with a quick amused glance before speaking. Aemeath's foreground posture perks up eagerly with a lively ponytail
+    sway.
+- id: s02
+  act: 'Act 1: 外援玄关送卡'
+  title: 掏出秘密武器·银色万能门卡
+  scene: apt_foyer_v
+  scene_angle: doorway_v
+  shot_size: close_up
+  characters:
+  - lynae_casual
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 chest-up portrait close-up on 165cm Lynae standing in the bright 6000K outward-opened
+    dark walnut doorway gap (head crown y=14%-20%, expressive violet-blue eyes at y=30%-36%, creamy doorway bokeh behind,
+    ALL interior lights OFF): facing 3/4 front-left toward camera/Aemeath, cute white skull hair clip strictly on her
+    near-camera LEFT temple, glowing cyan four-point star dangle earrings + black ear cuffs on her LEFT ear, thin mint-streaked
+    left braid; left hand holds the rim of her compact metallic-silver and black hard-shell Delta tech mini-pouch with
+    glowing cyan cube charm near lower-right, while her right hand pinches a sleek credit-card-sized (8.56x5.4cm, NOT
+    tablet-sized!) brushed silver electronic master keycard with faint cyan border glow proudly beside her collarbone/cheek
+    (y=46%-58%, NEVER covering her mouth or eyes!).'
+  prop_state: Lynae has finished popping bubblegum; right hand holds the sleek 8.56x5.4cm brushed silver glowing-edge
+    master keycard cleanly beside her collarbone in sharp focus; compact metallic-silver and black Delta tech mini-pouch
+    with glowing cyan cube charm in left hand below.
+  acceptance_criteria:
+  - 9:16 竖屏特写表现力锁：琳奈胸上近景大特写（发顶 y≈14%–20%），紫蓝亮眼与得意微扬嘴角清晰锐利，背景仅留虚化深胡桃木门框与 6000K 门外柔和冷白光。
+  - 银卡比例与不挡脸锁：右手双指优雅夹出标准信用卡尺寸（8.56×5.4cm，严禁画成大平板）拉丝银色冷青微光门卡，稳举在锁骨侧（y≈46%–58%），100% 不遮挡口型与五官。
+  - 琳奈非对称硬锁：左太阳穴白色小骷髅发夹、左耳发光青星吊坠耳环与左侧薄荷绿细辫全部位于近镜头前景侧，严正无镜像。
+  continuity_refs:
+  - s01
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Tight native 9:16 vertical chest-up portrait close-up on 165cm Lynae matching s01 and the attached
+    apt_foyer_v doorway_v lighting (55mm shallow depth of field, soft bokeh of dark walnut doorway edge and bright 6000K
+    exterior lobby light behind, ALL interior lights OFF): Lynae framed large and expressive in center (head crown y=15%-20%)
+    in 3/4 front-left view with vibrant violet-blue eyes and a proud, cheeky streetwise smirk; cute white skull hair clip
+    strictly on her near-camera LEFT temple, glowing cyan four-point star dangle earrings and black ear cuffs on her LEFT
+    ear, thin mint-streaked left braid, chunky metallic silver-black headphones around her neck and cropped matte brushed
+    optic-white woven cotton-canvas street jacket with soft matte electro-mint trim, brushed-silver zipper, and enamel
+    lapel pins over a soft matte finely-ribbed black cotton crop top; her right hand pinches a sleek credit- card-sized
+    (8.56x5.4cm) brushed silver electronic master keycard with faint cyan edge glow between two fingers beside her collarbone
+    (y=48%-56%, completely clear of her face and mouth), compact metallic-silver and black hard-shell Delta tech mini-pouch
+    with glowing cyan cube charm edge held in her left hand lower-right. Facial grooming & blush lock: subtle natural
+    morning peach-pink cheek tint (Lv.1) with signature crimson lower-lash tail accents. Adopt the playful tilted shoulder
+    silhouette from depth_upper80v2_P005 while keeping her right thumb and forefinger cleanly pinching the credit-card-sized
+    brushed silver keycard beside her right collarbone (y=48%-56%, NEVER blocking mouth) and her left hand resting on
+    her metallic silver-black Delta tech mini-pouch. Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film
+    frame: moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit optical bloom
+    & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic
+    shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches, crystalline
+    jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight vertical portrait close-up. Beaming with a proud streetwise smirk, Lynae smoothly lifts the sleek
+    credit-card-sized (8.56x5.4cm) brushed silver glowing-edge master keycard into sharp light beside her collarbone and
+    gives it a snappy playful little wiggle toward camera while delivering her hushed teasing reveal.
+  sfx_prompt: Crisp slide of sleek metal-plastic keycard pulled from mini bag, subtle streetwear jacket sleeve rustle
+  dialogue:
+  - speaker: lynae_casual
+    text: 星炬特改门卡，专破卧室锁！
+    emotion: proud, snappy playful teasing tone, crisp confident gyaru delivery kept hushed
+  trim_start: 0.15
+  target_duration: 4.8
+  mute_native_audio: false
+  extra_ingredients:
+  - ../assets/poses/img/depth_upper80v2_P005_diag.png
+  performance_notes: Lynae flashes a proud teasing asymmetrical grin with sparkling violet-blue sidelong eyes, playfully
+    tilting her head as her nimble fingers wiggle the brushed silver keycard beside her collarbone (never blocking her
+    lips), then gives a quick self-satisfied chin lift.
+- id: s03
+  act: 'Act 1: 外援玄关送卡'
+  title: 门缝特写交接·双手如获至宝
+  scene: apt_foyer_v
+  scene_angle: doorway_v
+  shot_size: detail
+  characters:
+  - aemeath_home
+  - lynae_casual
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 macro detail close-up on the mid-air silver keycard hand-off in the sunlit doorway
+    gap (shallow creamy bokeh of mist-grey foyer left and bright 6000K lobby right, ZERO front door lock touched!): from
+    upper-right (SCREEN-RIGHT), Lynae''s slender bare right hand (clean five-finger anatomy, holographic cuff edge) pinches
+    the upper-right edge of the sleek credit-card-sized (8.56x5.4cm) brushed silver electronic master keycard with crisp
+    cyan border glow; from lower-left (SCREEN-LEFT), Aemeath''s two slender bare hands (natural slender bare hands emerging
+    from soft matte ribbed ivory-white fine-knit sweater cuffs, cleanly separated five fingers with ZERO overlap distortion)
+    cup gently beneath the left/lower edge of the card to receive it preciously (transfer centered cleanly at x=25%-78%,
+    y=36%-64%).'
+  prop_state: Credit-card-sized (8.56x5.4cm) brushed silver master keycard transfers cleanly in mid-air from Lynae's bare
+    right fingers (right) into Aemeath's slender bare palms (left); front door lock completely out of play.
+  acceptance_criteria:
+  - 9:16 道具交接微距锁：拉丝银色冷青微光门卡（标准信用卡比例 8.56×5.4cm）稳居竖屏中央焦点区（y≈36%–64%），右上琳奈裸手与左下爱弥斯自然裸手双掌交接轨迹清晰。
+  - 手部解剖零穿模锁：双方手指根数与关节结构自然清晰、零粘连畸变；爱弥斯柔软乳白罗纹细针织袖口与自然裸手细节锐利。
+  - 严禁触碰入户锁：门卡全程悬于双掌之间凌空移交，严禁出现贴向入户防盗门锁面板的动作。
+  continuity_refs: []
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'EXTREME 85mm MACRO HANDS-ONLY CLOSE-UP INSERT — STRICTLY ZERO FACES, ZERO HEADS, ZERO CHINS, AND ZERO
+    SHOULDERS ANYWHERE IN FRAME! Crop tightly ONLY on the hands and keycard against creamy soft-focus bokeh of the matte
+    mist-grey foyer on left and bright 6000K exterior lobby light on right (ALL interior lights OFF, strictly NO door
+    lock visible or touched): entering from UPPER-RIGHT (x=52%-100%) is ONLY Lynae''s slender bare anatomical RIGHT hand
+    (matte optic-white woven cotton-canvas street jacket sleeve cuff at far right edge, natural five-finger anatomy) pinching
+    the upper- right corner of a crisp credit-card-sized (8.56x5.4cm) brushed silver electronic master keycard with subtle
+    cyan-blue border glow centered cleanly at x=30%-70%, y=40%-58%; entering from LOWER-LEFT (x=0%-65%) are ONLY Aemeath''s
+    TWO slender bare hands (emerging from soft matte ribbed ivory-white fine-knit sweater cuffs, cleanly separated five
+    fingers with ZERO overlap or distortion) gently cupping and lifting beneath the bottom-left edge of the silver card
+    to receive it like a precious treasure; bottom 20% clean soft bokeh for subtitles. Unreal Engine 5 theatrical Wuthering
+    Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning sunlight,
+    glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with
+    backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp
+    bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight steady vertical macro shot. Lynae's right fingers smoothly release the gleaming credit- card-sized
+    brushed silver master keycard into both of Aemeath's slender bare hands; Aemeath closes her fingers gently around
+    both edges of the card and draws it preciously back toward lower-left, strictly zero dialogue.
+  sfx_prompt: Light crisp slide of sleek metal-plastic keycard passing into soft matte fine-knit ivory sweater cuffs and
+    clean bare hands, subtle soft fine-knit sweater sleeve rustle
+  dialogue: []
+  trim_start: 0.15
+  target_duration: 4.3
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Delicate tactile macro intimacy: Lynae''s fingertips casually release the silver keycard while Aemeath''s
+    slender bare fingers emerging from soft ribbed ivory knit cuffs gently, eagerly close around the card edges like securing
+    a secret treasure.'
+- id: s04
+  act: 'Act 1: 外援玄关送卡'
+  title: 捧卡贴胸欢呼·星瞳亮晶晶
+  scene: apt_foyer_v
+  scene_angle: doorway_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 chest-up portrait close-up on 163cm Aemeath inside the sunlit-bounced #8E99A4 mist-grey
+    foyer (creamy shallow bokeh of matte cool mist-grey wall & soft morning bounce light from left, ALL ceiling lights
+    OFF, ZERO cavernous room or shoe-cabinet clutter!): framed large and radiant in center (high rose-pink ponytail crown
+    cleanly inside y=10%-16%, delicate slender luminous cyan vertical ponytail halo-arc, sparkling golden-amber starry
+    eyes at y=30%-36%) in 3/4 front-right view looking brightly toward screen-right (Lynae at doorway): CRITICAL ANTI-MIRROR
+    — her near- camera RIGHT temple is cleanly BARE with NO hair clip; her small cyan-white feathered hair clip sits strictly
+    on her far-side LEFT temple (viewer''s right edge of bangs), glowing wing ornament on the far-left side of her high
+    ponytail, glowing cyan heart resonance mark centered on upper chest, cozy off-shoulder fine-gauge ivory-white combed
+    cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold star charm) over
+    matte deep midnight-navy ice-blue-trimmed pleated mini-skirt. Both slender bare hands hug the credit-card-sized (8.56x5.4cm)
+    brushed silver master keycard excitedly against her chest just below her cyan heart mark (y=56%-68%).'
+  prop_state: Aemeath hugs the gleaming 8.56x5.4cm brushed silver master keycard warmly against her chest with both slender
+    bare hands; ALL interior lights 100% OFF.
+  acceptance_criteria:
+  - 9:16 竖屏女主高颜值特写锁：爱弥斯胸上近景特写居中（高马尾弧顶稳居 y≈10%–16% 零削顶），金琥珀四角星芒大眼弯成亮晶晶月牙，背景为奶油虚化浅冷雾灰自然漫射光（零空旷墙面）。
+  - 朝右面部非对称硬锁：近镜头侧右太阳穴必须干净裸露无发夹！青白羽毛小发夹严格别在远侧左太阳穴，马尾发光羽翼饰在远侧左端，胸口正中青蓝心形声痕（方案B一字露肩乳白细针织毛衣自然露出青蓝心形声痕）严正无镜像。
+  - 捧卡动作锁：柔软乳白罗纹细针织袖口自然裸手捧住信用卡大小拉丝银卡贴于胸口心形声痕下方（y≈56%–68%），手指结构自然干净。
+  continuity_refs: []
+  extra_ingredients: []
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Natural, effortless native 9:16 vertical REVERSE-ANGLE chest-up portrait of 163cm Aemeath inside the
+    dimly lit cool mist-grey (#8E99A4) apartment foyer (DO NOT show any open doorway or elevator behind her; background
+    is ONLY softly blurred cool mist-grey interior wall with gentle 5800K morning bounce daylight from screen-left, ALL
+    ceiling lights 100% OFF): framed with true slender 7.5-head proportions (small graceful head relative to natural shoulders
+    — strictly NEVER oversized head!), standing naturally in relaxed 3/4 front-right pose looking happily toward screen-right
+    (high rose-pink ponytail crown cleanly inside y=11%-17%, long flowing silky ponytail cascading down behind her back).
+    CRITICAL SAME-SIDE ACCESSORY LOCK: strictly ZERO wing ornament or temple clip on viewer''s left; BOTH her small cyan-white
+    feathered left-temple clip AND her tall glowing cyan-white wing ornament on her vertical cyan ponytail halo-arc sit
+    strictly on VIEWER''S RIGHT (anatomical left); single thin midnight-navy shoulder strap with tiny gold star sits cleanly
+    on her near-camera anatomical RIGHT shoulder (viewer''s left), matching her Option B soft matte off-shoulder fine-gauge
+    ivory-white combed cotton-knit sweater (understated breathable matte knit, NOT overly noisy fuzzy yarn), leaving her
+    collarbones and glowing crystalline cyan heart resonance mark 100% unobstructed at center upper chest. Restrained,
+    luminous Day 2 facial delicacy: clean translucent porcelain skin with soft natural rose blush (ZERO heavy anime hatch-lines!),
+    crisp gentle sunlight patches from airy wispy bangs, sparkling golden-amber starlight eyes curving warmly with genuine
+    playful delight, natural relaxed joyful smile with subtle moist lower-lip glow; both slender bare hands (relaxed natural
+    open-finger clasp, NOT stiff crossed arms!) hold ONE SINGLE sleek credit-card-sized (8.56x5.4cm) brushed silver keycard
+    gently near her chest just below her cyan heart mark (y=58%-69%). Unreal Engine 5 theatrical Wuthering Waves cinematic
+    3D anime movie frame with understated natural film lighting, soft backlit bloom, and authentic living character warmth.'
+  video_prompt: Tight vertical emotional close-up. Hugging the sleek silver master keycard preciously against her chest
+    with both slender bare hands, Aemeath beams with sparkling starry golden-amber eyes and whispers her delighted thanks
+    toward screen-right as her silky rose-pink ponytail ribbons sway softly.
+  sfx_prompt: Soft slender bare fingers tapping sleek keycard edge lightly, hushed joyful breath, faint ribbon rustle
+  dialogue:
+  - speaker: aemeath_home
+    text: 太好啦！琳奈你真是救星！
+    emotion: hushed, sparkling joyful girl whisper brimming with mischievous excitement
+  trim_start: 0.15
+  target_duration: 4.8
+  mute_native_audio: false
+  performance_notes: 'Aemeath macro living charm (matching Day 2 00:38 warmth): slight playful head tilt, sparkling upturned
+    starry golden-amber eyes glancing brightly through airy wispy bangs, radiant asymmetrical smile with moist glistening
+    cherry-coral lower lip and a tiny irrepressible delighted breath as she hugs the silver card against her cozy ivory
+    knit sweater just below her glowing cyan heart mark.'
+- id: s05
+  act: 'Act 1: 外援玄关送卡'
+  title: 屋内传来动静·俏皮眨眼带门
+  scene: apt_foyer_v
+  scene_angle: doorway_v
+  shot_size: close_up
+  characters:
+  - lynae_casual
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 chest-up portrait close-up on 165cm Lynae matching s02 in the bright 6000K outward-opened
+    dark walnut doorway gap (head crown y=14%-20%, ALL interior lights OFF): silver keycard is COMPLETELY GONE from Lynae''s
+    hands (only compact metallic-silver and black Delta tech mini-pouch with glowing cyan cube charm on left wrist); hearing
+    a faint sound from inside, Lynae flashes a cheeky knowing wink (closing her left eye playfully) while resting her
+    bare right palm on the exterior face of the outward-opened dark walnut door edge on screen-right ready to push it
+    smoothly forward to close shut; cute white skull hair clip on near-camera LEFT temple, glowing cyan star earring on
+    LEFT ear, mint-streaked left braid locked.'
+  prop_state: Silver keycard no longer in Lynae's hands (already with Aemeath); Lynae holds only compact metallic-silver
+    and black Delta tech mini-pouch with glowing cyan cube charm on left wrist and pushes the outward-opened dark walnut
+    door edge forward with her right hand to close it behind her.
+  acceptance_criteria:
+  - 9:16 竖屏眨眼微表情锁：琳奈胸上近景大特写（发顶 y≈14%–20%），俏皮眨眼促狭笑意清晰生动，背景保持门缝外 6000K 柔和冷白光（室内顶灯全关）。
+  - 道具退场与外开推门锁：银色门卡已不在琳奈手中（仅左腕拎银黑 Δ 硬壳机能迷你包）；右手扶住右缘深胡桃木门扇外侧向前轻推闭合（严禁内拉）。
+  - 琳奈非对称硬锁：左太阳穴白色小骷髅发夹、左耳青星吊坠耳环与左侧薄荷绿细辫稳居近镜头侧零镜像。
+  continuity_refs:
+  - s02
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Tight native 9:16 vertical chest-up portrait close-up on 165cm Lynae matching s02 in the bright 6000K
+    exterior elevator lobby through the dark walnut doorway gap (55mm shallow depth of field, ALL interior lights OFF):
+    Lynae framed large and expressive in center (head crown y=15%-20%) in 3/4 front-left view flashing a cheeky knowing
+    wink and playful smirk; cute white skull hair clip strictly on her near-camera LEFT temple (viewer''s right), glowing
+    cyan four- point star dangle earring and two black cuffs on her LEFT ear (viewer''s right), thin mint- streaked left
+    braid. STRICT BAG & HAND CONTINUITY FROM s02: Lynae carries her compact metallic-silver and black hard-shell Delta
+    tech mini-pouch with glowing cyan cube charm STRICTLY in her anatomical LEFT hand hanging cleanly down at lower- right
+    (VIEWER''S RIGHT, exact same left hand as s02 — NEVER move the bag to her right arm and NEVER cross her arms across
+    her chest!); silver keycard is 100% GONE from her hands; her bare anatomical RIGHT hand (on VIEWER''S LEFT, clear
+    of her torso) gives a breezy playful two-finger good-luck wave/salute near chest height as she steps back into the
+    lobby ready to pull/push the dark walnut door shut from outside. Facial grooming & blush lock: warm cheerful coral-rose
+    anime blush across upper cheeks (Lv.2) with crimson lower-lash tail accents. Adopt the breezy two-finger salute and
+    cheeky shoulder tilt from depth_upper80v2_P021 with her bare right hand while her left wrist carries her metallic
+    silver-black Delta tech mini-pouch (silver keycard completely gone). Unreal Engine 5 theatrical Wuthering Waves cinematic
+    3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit
+    optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth
+    fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches,
+    crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight vertical portrait close-up. Catching a faint distant ceramic mug sound from inside the apartment,
+    Lynae flashes a cheeky knowing wink, delivers her breezy hushed good-luck tease, and smoothly pushes the outward-hinged
+    dark walnut door leaf forward across frame to swing it shut as she slips away.
+  sfx_prompt: Faint distant ceramic mug set down inside apartment, soft streetwear jacket rustle, smooth outward-hinged
+    security door leaf swinging toward shut
+  dialogue:
+  - speaker: lynae_casual
+    text: 漂泊者醒了，祝你好运咯！
+    emotion: breezy, teasing low whisper with a playful wink before slipping away
+  trim_start: 0.15
+  target_duration: 4.8
+  mute_native_audio: false
+  extra_ingredients:
+  - ../assets/poses/img/depth_upper80v2_P021_diag.png
+  performance_notes: Lynae gives a crisp cheeky one-eye wink (charadb P096/P233 energy) paired with a light conspiratorial
+    shoulder shrug and sly lopsided smirk, glancing mischievously toward the corridor sound before easing back behind
+    the door.
+- id: s06
+  act: 'Act 1: 外援玄关送卡'
+  title: 门落锁·偷瞄银卡俏皮潜行
+  scene: apt_foyer_v
+  scene_angle: doorway_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 waist-up medium close-up on 163cm Aemeath inside the now-closed, cleanly lit
+    mist-grey foyer (soft bokeh of the CLOSED dark walnut security door behind her on right with Lynae completely gone;
+    bathed in bright 5800K natural morning bounce light from the open hall on left, ALL ceiling lights 100% OFF): framed
+    waist-up in center-left (high ponytail crown y=12%-18%, delicate slender luminous cyan vertical ponytail halo-arc),
+    Aemeath turns in 3/4 front-left view toward SCREEN-LEFT (her near-camera LEFT temple cyan-white feathered hair clip
+    and glowing cyan-white wing ornament on the left side of her high ponytail are crystal clear!), glancing mischievously
+    down at the 8.56x5.4cm brushed silver keycard held in both slender bare hands at chest-waist height, poised to tiptoe
+    away from the closed front door toward the interior bedroom corridor (NEVER touching the front door lock!).'
+  prop_state: Closed dark walnut security door softly blurred behind on right (completely untouched); Aemeath holds the
+    8.56x5.4cm brushed silver master keycard in both slender bare hands turning toward screen-left corridor; ALL lights
+    OFF.
+  acceptance_criteria:
+  - 9:16 竖屏潜行神态锁：爱弥斯腰上中近景居中（马尾顶 y≈12%–18% 零削顶），低眸斜睨掌心银卡露出狡黠小恶魔坏笑，后景虚化露出已严丝合缝闭合的深胡桃木门（琳奈彻底退场，顶灯全关但晨光漫射明亮清透）。
+  - 朝左非对称硬锁：爱弥斯 3/4 朝左转身，近镜头侧左太阳穴青白羽毛小发夹与高马尾左侧发光青白羽翼饰清晰锐利、零镜像。
+  - 绝不刷入户门锁：双手捧信用卡大小银卡准备朝左踮脚溜走，与后方闭合入户门保持清晰距离。
+  continuity_refs:
+  - s04
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Intimate native 9:16 vertical waist-up medium close-up on 163cm Aemeath inside the matte light cool
+    mist-grey (#8E99A4) apartment foyer bathed cleanly in 5800K natural morning bounce daylight from screen-left (50mm
+    shallow depth of field, ALL ceiling lights 100% OFF): softly blurred behind her on screen-right is the CLOSED dark
+    walnut security front door (Lynae completely gone, door untouched); filling center frame waist-up (high rose-pink
+    ponytail crown cleanly at y=13%-18%, delicate slender luminous cyan vertical ponytail halo-arc) is 163cm Aemeath turning
+    in 3/4 front-left view toward SCREEN-LEFT — her near-camera LEFT temple cyan-white feathered hair clip, glowing wing
+    ornament on the left side of her ponytail, glowing cyan chest heart mark, and cozy off-shoulder fine-gauge ivory-white
+    combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold star charm)
+    over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt are crystal clear — smiling sneakily with gleaming
+    golden-amber starry eyes down at the credit-card-sized (8.56x5.4cm) brushed silver keycard held in both slender bare
+    hands at chest-waist height, leaning slightly leftward ready to tiptoe toward the interior bedroom corridor. Facial
+    grooming & blush lock: subtle natural morning peach-pink cheek tint (Lv.1). Adopt the compact chest-cradling tilted
+    posture from depth_upper80v2_P017 (strictly NO finger on lips!) as both slender bare hands cradle the silver keycard
+    at chest-waist height over her pearl-white voile bolero and starry navy top. Unreal Engine 5 theatrical Wuthering
+    Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning sunlight,
+    glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with
+    backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp
+    bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Smooth intimate vertical waist-up shot. Hearing the quiet latch click of the closed front door behind
+    her on the right, Aemeath glances mischievously down at the gleaming silver keycard in her slender bare hands, whispers
+    her sneaky test plan with a giggling smirk, and tiptoes playfully toward screen-left.
+  sfx_prompt: Quiet muffled metallic latch click of front door closing shut, soft tiptoe footsteps on matte porcelain
+    tile, light skirt rustle
+  dialogue:
+  - speaker: aemeath_home
+    text: 先去他房门偷偷试一下！
+    emotion: sneaky, playful self-whisper full of eager anticipation
+  trim_start: 0.15
+  target_duration: 4.7
+  mute_native_audio: false
+  extra_ingredients:
+  - ../assets/poses/img/depth_upper80v2_P017_diag.png
+  performance_notes: 'Aemeath''s bright spirited 17-year-old idol-girl charisma: playful tilted head, wide sparkling golden
+    starlight eyes peeking down sideways at the silver keycard, gossamer-thin muted rose-brown hairline micro-smile curling
+    gently upward at the right corner as her fingertips lightly tap the card edge (charadb P095 playful energy).'
+- id: s07
+  act: 'Act 2: 主卧刷锁抓包'
+  title: 雪绒破门协议启动·黑晶锁亮青环
+  scene: apt_corridor_v
+  scene_angle: door_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 chest-up close-up matching apt_corridor_v door_v (50mm shallow DOF, matte cool
+    dove-grey #9EA7B0 closed flush master bedroom door with slim 25mm charcoal-black frame on right, ALL ceiling lights
+    100% OFF, strictly ZERO dark walnut wood, ZERO brass hardware, ZERO shoe cabinet!): thanks to native 9:16 tall portrait
+    headroom, 163cm Aemeath on SCREEN-LEFT/CENTER (x=12%-68%, high rose-pink ponytail arc effortlessly inside y=12%-18%
+    with ample dove-grey door headroom above, delicate slender luminous cyan vertical ponytail halo-arc!) leans forward
+    playfully in 3/4 front- right view (bare near-camera RIGHT temple, cyan-white feathered clip on far-side left temple,
+    glowing cyan heart mark on upper chest), bringing the credit-card-sized (8.56x5.4cm) brushed silver master keycard
+    in her slender bare right hand (natural slender bare hand emerging from cozy off-shoulder fine-gauge ivory-white combed
+    cotton-knit lounge sweater cuff) 2cm close to the sleek compact black-glass electronic card-lock sensor mounted strictly
+    on the RIGHT edge of the dove-grey door leaf (x=72%-86%, y=52%-64%, brushed matte-silver lever handle below at y=68%-72%),
+    triggering a crisp luminous cyan-blue circular electronic scanning ring (80% glow) reflecting playfully in her starry
+    golden-amber eyes while the door remains tightly closed.'
+  prop_state: Matte cool dove-grey master bedroom door stays firmly closed; 8.56x5.4cm brushed silver keycard held 2cm
+    from the RIGHT-edge black-glass lock panel illuminates a crisp cyan-blue circular scanning ring; ALL corridor ceiling
+    lights 100% OFF.
+  acceptance_criteria:
+  - 9:16 竖屏防削顶与表情高光锁：爱弥斯胸上近景微前倾凑近锁屏，高马尾弧顶从容稳居 y≈12%–18%（头顶充裕鸽灰门面留白、绝不削顶），黑晶锁亮起的青蓝扫描环微光映在星芒瞳孔与得意坏笑上。
+  - 主卧门材质与右沿锁位硬锁：严格为浅冷鸽灰哑光平板主卧门配 25mm 黑窄门套（零深胡桃木、零黄铜、零鞋柜、顶灯全关）；黑晶锁（y≈52%–64%）与哑光银把手（y≈68%–72%）严格位于门扇右沿。
+  - 刷卡与门闭合锁：柔软乳白罗纹细针织袖口自然裸右手捏信用卡大小银卡距黑晶锁 2cm，锁屏亮起青蓝环形扫描光，门保持紧闭未开。
+  continuity_refs: []
+  extra_ingredients:
+  - ../assets/poses/img/depth_full_single_P069_diag.png
+  chain_from_prev_last_frame: false
+  transition_in: dissolve
+  transition_duration: 0.45
+  keyframe_prompt: 'Intimate native 9:16 vertical chest-up close-up strictly matching the attached apt_corridor_v door_v
+    empty plate (50mm shallow depth of field, soft 5800K morning daylight spilling from left, ALL ceiling lights 100%
+    OFF, strictly ZERO dark walnut wood, ZERO brass hardware, ZERO shoe cabinet). EXACT LEFT-TO-RIGHT DOOR HARDWARE TOPOLOGY
+    (CRITICAL!): the closed matte cool dove-grey (#9EA7B0) master bedroom door leaf spans x=28%-89%; mounted 100% INSIDE
+    the matte dove-grey door leaf panel near its right edge (STRICTLY TO THE LEFT OF the black doorframe!) are the compact
+    black-glass electronic card-lock sensor (x=73%-83%, y=52%-63%) lighting up with a crisp cyan-blue circular scanning
+    ring (80% glow) and the brushed matte-silver lever handle just below it (y=67%-73%); the slim vertical 25mm charcoal-black
+    doorframe strip runs cleanly to the RIGHT of the lock and handle at x=89%-93% against the solid corridor wall (STRICTLY
+    NEVER place any lock or handle outside/right of the black doorframe!). On SCREEN- LEFT/CENTER, 163cm Aemeath leans
+    playfully forward in 3/4 front-right view (ponytail crown safely inside y=12%-18%, delicate slender luminous cyan
+    vertical ponytail halo-arc). STRICT SAME-SIDE LEFT ASYMMETRY (strictly matching the attached in-game 3D model sheets!):
+    ZERO wing ornament on viewer''s left (x=0%-45%) dressed in her open cozy off-shoulder fine-gauge ivory-white combed
+    cotton-knit lounge sweater over starry midnight-navy strapless top (SPR-0063); her small left-temple feathered clip,
+    tall glowing cyan-white wing ornament on the left side of her ponytail, AND cozy off-shoulder fine-gauge ivory-white
+    combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold star charm)
+    over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt ALL sit strictly on VIEWER''S RIGHT (her anatomical
+    LEFT side); ONE glowing cyan ring per wrist ONLY (no extra upper-arm rings!). Her slender bare anatomical RIGHT hand
+    reaches smoothly forward holding the credit-card-sized (8.56x5.4cm) brushed silver keycard 2cm from the glowing cyan-ring
+    sensor with a gleaming mischievous grin while the door remains tightly closed. Facial grooming & blush lock: subtle
+    natural morning peach-pink cheek tint (Lv.1). Adopt the playful forward-leaning posture from depth_full_single_P069
+    as her bare right hand holds the silver keycard 2cm from the glowing cyan-ring black-glass lock. Unreal Engine 5 theatrical
+    Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning
+    sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill
+    fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain
+    skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight vertical close-up. Leaning mischievously close to the closed dove-grey bedroom door on screen-left,
+    Aemeath holds the gleaming 8.56x5.4cm silver keycard 2cm before the right-edge black-glass sensor as a crisp cyan-blue
+    circular scan ring pulses alive on the glass, casting cool cyan light across her beaming smirk as she whispers her
+    playful sci-fi breach command, door staying firmly shut.
+  sfx_prompt: Clean futuristic electronic card-reader scan beep, quiet digital pulse click, soft rustle of airy pearl-white
+    voile sleeves and clean bare hands
+  dialogue:
+  - speaker: aemeath_home
+    text: 嘿嘿，雪绒破门协议，启动！
+    emotion: playful, hushed chuunibyou sci-fi excitement, sparkling mischievous girl whisper
+  trim_start: 0.15
+  target_duration: 4.7
+  mute_native_audio: false
+  performance_notes: Aemeath leans in playfully with bright spirited starry eyes and a proud lopsided chuunibyou grin,
+    tiny nose-scrunch of excitement as cyan lock light gleams across her irises and sheer moist lips; a brief micro-glance down
+    the corridor before bringing the silver card close.
+- id: s08
+  act: 'Act 2: 主卧刷锁抓包'
+  title: 晨光入廊抓包·漂泊者冷幽默发问
+  scene: apt_corridor_v
+  scene_angle: door_v
+  shot_size: close_up
+  characters:
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Sharp vertical 9:16 chest-up portrait close-up on 178cm Male Rover standing in the sunlit corridor transition
+    (creamy shallow bokeh of crisp 5800K sunlit mist-grey wall & dining portal glow on left and soft dove-grey corridor
+    depth on right, ALL ceiling lights 100% OFF, ZERO empty wide hallway!): Rover fills center frame (head crown safely
+    at y=13%-19%, calm golden- amber eyes at y=28%-34%) in 3/4 front-right view looking down-right toward off-camera Aemeath
+    with one mildly amused raised eyebrow — messy jet-black short hair, thin low black nape rat- tail, small black stud
+    earrings on both ears, gold rectangular dog-tag hanging centered on his grey mock-turtleneck chest. CRITICAL ARM LOCK:
+    his NEAR-CAMERA outer anatomical RIGHT forearm has casually rolled matte charcoal sleeve with pale-grey cuff showing
+    100% BARE unbandaged forearm, wrist, and clean natural BARE right hand (ZERO combat gloves!); his inner/forward anatomical
+    LEFT wrist is neatly wrapped in narrow white cloth wrist-wrap & purple-crystal cord bracelet with clean natural BARE
+    left hand (ZERO combat glove!).'
+  prop_state: Male Rover stands empty-handed in calm composed posture catching Aemeath in the act; ALL interior ceiling
+    lights 100% OFF.
+  acceptance_criteria:
+  - 9:16 竖屏男主高颜值近景锁：178cm 男漂泊者胸上特写居中（发顶 y≈13%–19%），微乱黑短发、冷幽默微挑单眉与沉稳金琥珀眸清晰锐利，后景为浅冷雾灰自然晨光奶油虚化（顶灯全关）。
+  - 漂泊者左右臂铁律锁：3/4 正面朝右望向爱弥斯——近镜头外侧右小臂必须卷袖裸露健康皮肤（严格 0 白色绷带+黑手套），内侧左小臂严格缠白色绷带+黑手套，正胸垂挂金色长方形铭牌吊坠，双耳小黑耳钉清晰。
+  continuity_refs: []
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'TIGHT 55mm NATIVE 9:16 VERTICAL CHEST-UP PORTRAIT CLOSE-UP on 178cm Male Rover (framed from mid-chest/elbows
+    UP with head crown at y=13%-18% — DO NOT show waist, belt, hips, or thighs!). CAMERA ROTATED 90 DEGREES AWAY FROM
+    THE BEDROOM DOOR: STRICTLY ZERO BEDROOM DOOR, ZERO BLACK DOORFRAME, AND ZERO ELECTRONIC LOCK BEHIND MALE ROVER! Background
+    is ONLY a creamy shallow-DOF solid matte light cool mist-grey (#8E99A4) corridor plaster wall with bright 5800K natural
+    morning daylight spilling softly from an out-of-focus sunlit dining portal at far SCREEN-LEFT (ALL ceiling lights
+    100% OFF, ZERO shoe cabinet). Filling center frame in sharp portrait focus facing 3/4 front-right looking slightly
+    down-right toward off-camera Aemeath is 178cm Male Rover with a crisp deadpan amused single raised eyebrow, calm deep
+    golden-amber eyes, layered messy jet-black short hair with thin nape rat-tail, small black stud earrings, unbuttoned
+    minimalist matte charcoal-black brushed wool-twill casual overshirt-jacket with casually rolled pale-grey sleeve cuffs
+    (ZERO tactical ammo pockets, ZERO leather grain), gold rectangular dog-tag pendant centered on his grey gold-trimmed
+    mock-turtleneck — STRICT ARM ASYMMETRY: his NEAR-CAMERA outer anatomical RIGHT forearm (viewer''s left) shows bare
+    skin with STRICTLY ZERO white bandage, while his inner/forward anatomical LEFT wrist (viewer''s right) is neatly wrapped
+    in narrow white cloth wrist-wrap & purple-crystal cord bracelet with clean natural BARE left hand (ZERO combat glove!).
+    Male Rover wears his de-armed morning lounge casual outfit (unbuttoned matte charcoal-black brushed wool-twill overshirt-jacket
+    over pale cool-grey gold-clasp mock-turtleneck & gold dog-tag, clean bare hands with ZERO black combat gloves, neat
+    narrow white wrist-wrap ONLY on his anatomical LEFT wrist, bare unbandaged RIGHT forearm, ZERO tactical pouches or
+    holsters). Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows
+    sliced by crisp directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge
+    knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision
+    (translucent porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living
+    micro-expressions).'
+  video_prompt: Steady vertical portrait close-up. Stepping smoothly to a calm halt in the sunlit corridor morning rim
+    light, Male Rover tilts his chin slightly down-right with a deadpan mildly amused eyebrow raise and delivers his unhurried
+    morning question in a warm steady baritone.
+  sfx_prompt: Calm measured footsteps stopping on matte porcelain floor, subtle unbuttoned matte charcoal-black brushed
+    wool-twill casual lounge overshirt cloth rustle
+  dialogue:
+  - speaker: rover_home
+    text: 大清早守在我房门口做什么？
+    emotion: calm, deadpan mildly amused morning inquiry, steady unhurried low-mid baritone
+  trim_start: 0.15
+  target_duration: 4.6
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Rover''s grounded dry-humor presence: his calm olive-gold eyes linger slightly downward toward off-camera
+    Aemeath for a half-beat, one eyebrow lifting just 2mm in quiet deadpan amusement before the far corner of his mouth
+    softens into an almost imperceptible indulgent half-smile.'
+- id: s09
+  act: 'Act 2: 主卧刷锁抓包'
+  title: 主卧门前抓现行·慌忙背手嘴硬狡辩
+  scene: apt_corridor_v
+  scene_angle: door_v
+  shot_size: medium
+  characters:
+  - rover_home
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Crisp vertical 9:16 staggered-depth medium two-shot matching apt_corridor_v door_v (ZERO tiny distant
+    faces! Both characters framed waist/thigh-up with razor-sharp facial expressions!): in left foreground-midground (x=4%-46%,
+    crown y=14%-19%) stands taller 178cm Male Rover in 3/4 front-right view looking calmly at Aemeath (NEAR-CAMERA outer
+    anatomical RIGHT forearm bare skin with STRICTLY ZERO white bandage; inner anatomical LEFT wrist neatly wrapped in
+    narrow white cloth wrist-wrap & purple-crystal cord bracelet with clean natural BARE left hand (ZERO combat glove!);
+    gold chest dog-tag); standing right beside the closed matte cool dove- grey (#9EA7B0) master bedroom door on SCREEN-RIGHT
+    (x=42%-90%, crown y=24%-28% / ponytail y=22%-26%, TRUE 15cm half-head shorter than Rover!, right-edge dim standby
+    black-glass lock & matte-silver lever handle visible on far right edge of door leaf) is 163cm Aemeath ALREADY startled
+    half-turned toward SCREEN-LEFT caught red-handed (near-camera LEFT temple cyan-white feathered hair clip & left ponytail
+    glowing wing ornament crystal clear!), blushing furiously with wide startled starry eyes while her slender bare right
+    hand still holds the 8.56x5.4cm silver keycard at chest-waist height poised to whip behind her back.'
+  prop_state: Right-edge black-glass card lock returned to dim standby; Aemeath starts caught red-handed holding the 8.56x5.4cm
+    silver keycard at waist-chest height then whips both hands behind her back to hide it; ALL corridor lights 100% OFF.
+  acceptance_criteria:
+  - 9:16 竖屏双人抓现行大表情锁：前景左漂泊者（发顶 y≈14%–19%）与中右主卧门前爱弥斯（发顶 y≈24%–28%，真实 15cm 半头差）均呈腰上/大腿上高清特写，受惊涨红脸与冷静看戏反差喜剧感拉满。
+  - 主卧门右沿暗态锁：右侧清晰带出浅冷鸽灰主卧门与已退回暗态待机的右沿黑晶锁及哑光银把手（顶灯全关、零鞋柜零胡桃木）。
+  - 双人非对称硬锁：漂泊者近镜头外侧右小臂裸肤零绷带、内侧左小臂缠白绷带；爱弥斯首帧半回头朝左（近镜头左太阳穴青白羽夹与马尾左羽翼饰清晰），右手举银卡待慌忙藏至身后。
+  continuity_refs:
+  - s08
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Crisp native 9:16 vertical staggered-depth waist-up medium two-shot matching s08 and the attached
+    apt_corridor_v door_v backdrop (50mm shallow depth of field, matte light cool mist- grey #8E99A4 corridor lit by 5800K
+    morning daylight from left, ALL ceiling lights 100% OFF, ZERO shoe cabinet, ZERO dark walnut wood): on SCREEN-LEFT
+    (x=4%-46%, head crown y=14%-19%) stands taller 178cm Male Rover facing 3/4 front-right with calm deadpan amusement
+    (his NEAR- CAMERA outer anatomical RIGHT forearm has rolled sleeve showing 100% bare unbandaged forearm, wrist, and
+    clean natural BARE right hand (ZERO combat gloves!); his inner anatomical LEFT forearm is wrapped in white cloth bandage
+    + black glove; gold rectangular chest dog-tag); standing right in front of the closed matte cool dove-grey (#9EA7B0)
+    master bedroom door on SCREEN-RIGHT (x=42%-90%, head crown y=24%-28% / ponytail crown y=22%-26%, clearly 15cm half-head
+    shorter than Rover; slim black doorframe and dim standby right-edge black-glass card lock + brushed matte-silver handle
+    visible on right door edge) is 163cm Aemeath ALREADY startled half-turned toward SCREEN-LEFT caught red-handed — her
+    near-camera LEFT temple cyan-white feathered clip and left ponytail glowing wing ornament crystal clear, delicate
+    slender luminous cyan vertical ponytail halo-arc — cheeks flushing with wide panicked starry eyes, slender bare right
+    hand caught mid-air holding the small 8.56x5.4cm silver keycard at chest-waist height about to whip it behind her
+    back. Facial grooming & blush lock: vivid flustered rose-crimson anime blush across Aemeath''s cheeks and nose bridge
+    (Lv.3). Attached depth_full_single_P017 guides ONLY startled right-side Aemeath glancing back over her shoulder (clean
+    bare legs — STRICTLY ZERO white thigh-high stockings! — wearing her cozy off-shoulder fine-gauge ivory-white combed
+    cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny gold star charm) and tailored
+    matte deep midnight-navy ice-blue-trimmed box-pleated mini-skirt); left-side 178cm Male Rover stands 15cm taller in
+    his de-armed morning lounge casual outfit (unbuttoned matte charcoal-black brushed wool-twill lounge overshirt (cuffed
+    light-grey inner knit, zero combat pockets), finely-ribbed matte pale cool-grey cotton-knit mock-turtleneck with brushed-gold
+    collar clasp & hanging gold dog-tag, tailored matte dark-slate brushed wool-flannel lounge trousers, 100% clean natural
+    BARE hands with narrow white wrist-wrap STRICTLY ONLY on his inner anatomical LEFT wrist, near-camera outer anatomical
+    RIGHT forearm/wrist 100% BARE skin with ZERO bandage, STRICTLY ZERO combat gloves, ZERO DOC armor belt, ZERO thigh
+    gun holsters!). Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior
+    shadows sliced by crisp directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile
+    matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp
+    facial precision (translucent porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights,
+    authentic living micro-expressions).'
+  video_prompt: Steady vertical medium two-shot. Caught red-handed in front of the closed dove-grey bedroom door, Aemeath
+    jolts comically with wide panicked starry eyes, whips both slender bare hands swiftly behind her back to hide the
+    silver keycard, stiffens upright blushing to her ears, and stammers her faux-serious sci-fi excuse toward Male Rover
+    while taller Rover watches calmly from screen-left with quiet deadpan amusement.
+  sfx_prompt: Quick panicked swish of gloved hands whipping card behind back, flustered tiny shoe shuffle on matte tile
+  dialogue:
+  - speaker: aemeath_home
+    text: 没、没什么！我在检测门锁固件！
+    emotion: startled stammer immediately shifting into flustered, faux-serious sci-fi bluffing excuse
+  trim_start: 0.15
+  target_duration: 5.0
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Caught-red-handed two-beat comedy (charadb P235 over-shoulder flinch): Aemeath freezes mid-turn
+    looking back over her shoulder, wide trembling starry eyes darting nervously sideways before forcing guilty eye contact,
+    vivid rose-crimson flush blooming across cheeks and ear tips, parted glistening lips stammering while hastily trying
+    to tuck the card behind her soft ivory knit sweater; Rover stands calmly unhurried, deadpan eyes softening with quiet
+    amusement.'
+- id: s10
+  act: 'Act 2: 餐桌破功亮底牌'
+  title: 静搭杯旁盯视·心虚破功憋笑
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 over-the-shoulder dining-table medium two-shot matching apt_dining_v window_table_v
+    (50mm shallow DOF, radiant 5800K morning sunlight streaming through tall cool mist-grey sheer curtains behind, ALL
+    indoor lamps 100% OFF, ZERO cavernous room!): in lower- right foreground (x=54%-100%, soft foreground framing) sits
+    178cm Male Rover''s right shoulder and his anatomical LEFT wrist with neat narrow white cloth wrist-wrap & purple-crystal
+    cord bracelet + clean natural BARE left hand (ZERO combat gloves!) resting completely STILL on the dark charcoal-wood
+    tabletop right beside his deep charcoal-grey matte ceramic coffee mug (NEVER lifting mug!); across the sunlit tabletop
+    in razor-sharp portrait focus (center- left x=16%-74%, seated ponytail crown y=18%-24%, delicate slender luminous
+    cyan vertical ponytail halo-arc) sits 163cm Aemeath facing 3/4 front-right with hands hidden below the table edge
+    (bare near-camera right temple, cyan-white feathered clip on far-side left temple, cyan heart mark on upper chest,
+    open cozy off-shoulder fine-gauge ivory-white combed cotton-knit lounge sweater over starry midnight-navy strapless
+    top), eyes darting guiltily before cracking into an irrepressible playful little giggle-smile; between them on the sunlit matte
+    dark charcoal-wood tabletop sit ONLY her pure white ceramic milk mug (mid-left), the woven croissant bread basket
+    (center), and Rover''s dark charcoal-grey coffee mug (lower-right), strictly zero flower vase or plants.'
+  prop_state: Tabletop locked to STRICTLY THREE props (pure white ceramic milk mug + woven croissant bread basket + deep
+    charcoal-grey coffee mug), BOTH mugs untouched; Rover's clean bare left hand (narrow white wrap on left wrist) rests
+    still beside dark grey mug; Aemeath hides silver keycard beneath table edge.
+  acceptance_criteria:
+  - 9:16 竖屏跨桌过肩情绪张力锁：前景右下带出漂泊者左腕窄白护腕自然裸左手静搭深灰咖啡杯旁桌沿（严禁端杯），焦段死锁对面左椅爱弥斯高清大表情（心虚飘忽→憋笑破功），背景为高挑冷雾灰纱帘 5800K 晨光奶油虚化（全屋灯具全关）。
+  - 早餐 3 件套守恒锁：深炭木餐桌面清晰锁定【纯白小牛奶杯 + 藤编牛角包篮 + 深炭灰咖啡杯】，零花瓶绿植、零多余椅。
+  - 双人非对称锁：前景漂泊者搭桌侧为缠左腕窄白护腕+自然裸左手+黑手套；爱弥斯朝右近镜头右太阳穴裸露、左太阳穴青白羽夹与马尾左羽翼饰在远侧，双手藏桌下。
+  continuity_refs: []
+  chain_from_prev_last_frame: false
+  transition_in: dissolve
+  transition_duration: 0.45
+  keyframe_prompt: 'Intimate native 9:16 vertical over-the-shoulder dining-table medium two-shot matching the attached
+    apt_dining_v window_table_v plate (50mm shallow depth of field, tall south panoramic windows with luminous cool mist-grey
+    sheer curtains and crisp 5800K morning sunlight creating radiant hair rim-lighting behind, ALL indoor lamps 100% OFF,
+    ZERO cavernous empty walls): in lower-right foreground (x=56%-100%) is the blurred matte charcoal-black casual overshirt
+    shoulder of Male Rover and his anatomical LEFT wrist with neat narrow white wrist-wrap + clean natural BARE left hand
+    (ZERO combat glove!) resting still beside his deep charcoal-grey matte ceramic coffee mug (NEVER picking up mug!);
+    across the sunlit matte dark charcoal-wood tabletop in razor-sharp focus (x=16%-74%, high rose-pink ponytail crown
+    cleanly at y=18%-24%, delicate slender luminous cyan vertical ponytail halo-arc) sits 163cm Aemeath in 3/4 front-right
+    view with hands tucked below the table edge (bare near-camera right temple, small cyan-white feathered clip strictly
+    on far-side left temple, glowing cyan heart mark centered on upper chest, cozy off-shoulder fine-gauge ivory-white
+    combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold star charm)
+    over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt), glancing slightly sideways with cute guilty tension
+    just before cracking a bright playful giggle-smile; on the sunlit tabletop between them rest ONLY her small pure white ceramic milk
+    mug (left), the woven croissant bread basket (center), and Rover''s dark charcoal-grey coffee mug (lower-right), strictly
+    zero flower vase or plants. Facial grooming & blush lock: warm cheerful coral-rose anime blush across Aemeath''s upper
+    cheeks (Lv.2). Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior
+    shadows sliced by crisp directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile
+    matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp
+    facial precision (translucent porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights,
+    authentic living micro-expressions).'
+  video_prompt: Intimate steady vertical over-the-shoulder shot. With Rover's clean bare left hand (narrow white wrap
+    on left wrist) resting completely still beside the dark charcoal-grey coffee mug in lower-right foreground, Aemeath
+    squirms slightly across the sunlit breakfast table with darting guilty golden-amber eyes for a beat before giving
+    up her act and breaking into an irrepressible, playful teasing little grin; both mugs stay untouched, strictly zero dialogue.
+  sfx_prompt: Subtle shift on wooden dining chair, tiny held breath breaking into a quiet suppressed snicker in still
+    sunlit room tone
+  dialogue: []
+  trim_start: 0.15
+  target_duration: 4.7
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Natural cohabitation morning rhythm (charadb P037 seated table posture): Aemeath sits casually looking
+    up with a slight cheeky chin-tilt trying to play innocent while unconsciously fidgeting her fingers near her knit
+    cuff; Rover lowers his gaze briefly toward the tabletop before speaking with calm steady composure.'
+- id: s11
+  act: 'Act 2: 餐桌破功亮底牌'
+  title: 破罐破摔得意·提前宣判破防
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 chest-up portrait close-up on seated 163cm Aemeath matching s10 and apt_dining_v
+    window_table_v (55mm shallow DOF, radiant 5800K sunlit cool mist-grey sheer curtains & misty academy-city bokeh behind,
+    ALL lamps 100% OFF): Aemeath fills center frame (high rose-pink ponytail crown cleanly at y=12%-18%, delicate slender
+    luminous cyan vertical ponytail halo-arc) in open 3/4 front-right view tilting her chin up with a bright playful teasing grin
+    toward screen-right (bare near-camera right temple, small cyan-white feathered clip strictly on far-side left temple,
+    glowing wing ornament on left side of ponytail, glowing cyan heart mark centered on upper chest, cozy off-shoulder
+    fine-gauge ivory-white combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny
+    brushed-gold star charm) over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt); both hands stay tucked
+    below lower table edge (not showing card yet); bottom tabletop edge (y=72%-86%) subtly frames her pure white ceramic
+    milk mug and the edge of the woven croissant basket, strictly zero flower vase or plants.'
+  prop_state: Hands remain hidden below table edge (silver card not revealed yet); lower tabletop edge shows pure white
+    milk mug and woven croissant basket untouched.
+  acceptance_criteria:
+  - 9:16 竖屏小狐狸得意大特写锁：爱弥斯胸上特写居中（高马尾弧顶 y≈12%–18% 零削顶），扬下巴弯月星芒眼坏笑生动抓人，背景为 5800K 南窗冷雾灰纱帘通透晨光虚化（全屋灯具全关）。
+  - 角色非对称硬锁：近镜头右太阳穴裸露无发夹，左太阳穴青白羽夹、马尾左羽翼饰、正胸青蓝心形声痕（方案B一字露肩乳白细针织毛衣自然露出青蓝心形声痕）严正无镜像。
+  - 藏卡前奏锁：双手仍藏于画底桌沿下方未亮卡，画底桌沿可见纯白小牛奶杯与牛角包篮局部（零花瓶绿植）。
+  continuity_refs:
+  - s10
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Tight native 9:16 vertical chest-up portrait close-up on seated 163cm Aemeath matching s10 and the
+    attached apt_dining_v window_table_v backdrop (55mm creamy shallow depth of field, tall south cool mist-grey sheer
+    curtains glowing with 5800K morning sunlight and hair rim-lighting behind, ALL indoor lamps 100% OFF): Aemeath fills
+    center frame (high rose-pink ponytail crown cleanly inside y=12%-18%, delicate slender luminous cyan vertical ponytail
+    halo-arc) in 3/4 front-right view tilting her chin up proudly with a bright, spirited, playfully teasing grin and sparkling golden-amber
+    starry eyes looking toward screen-right (bare near-camera right temple, small cyan-white feathered hair clip strictly
+    on far-side left temple, glowing wing ornament on left side of ponytail, glowing cyan heart mark centered on upper
+    chest, cozy off-shoulder fine-gauge ivory-white combed cotton-knit lounge sweater (single thin midnight-navy right
+    shoulder strap with tiny brushed-gold star charm) over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt),
+    both hands still tucked out of sight below the dark charcoal-wood table edge; lower frame (y=74%-86%) shows the pure
+    white ceramic milk mug and woven croissant basket corner untouched, zero vase or plants. Facial grooming & blush lock:
+    warm cheerful coral-rose anime blush across upper cheeks (Lv.2). Unreal Engine 5 theatrical Wuthering Waves cinematic
+    3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit
+    optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth
+    fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches,
+    crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight vertical portrait close-up. Leaning slightly forward over the sunlit table edge with hands still
+    hidden below, Aemeath lets out a proud bubbly giggle and tilts her chin playfully toward screen-right to deliver her
+    teasing declaration while morning sunbeams glint in her starry eyes.
+  sfx_prompt: Light fabric rustle as she leans slightly forward on wooden dining chair
+  dialogue:
+  - speaker: aemeath_home
+    text: 哼哼，今晚你锁门也没用啦
+    emotion: proud, playful bubbly girl giggle, spirited teasing lilt unable to hide her secret
+  trim_start: 0.15
+  target_duration: 4.8
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: Aemeath leans gently on the table looking sideways through wispy bangs with a stubborn half-pouty,
+    half-playful expression, puffing one cheek slightly and glancing up from under her lashes to gauge Rover's reaction
+    (charadb P048).
+- id: s12
+  act: 'Act 2: 餐桌破功亮底牌'
+  title: 一眼看穿外援·从容顺水推舟
+  scene: apt_dining_v
+  scene_angle: west_wall_v
+  shot_size: close_up
+  characters:
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Sharp vertical 9:16 chest-up reverse portrait close-up on seated 178cm Male Rover matching apt_dining_v
+    west_wall_v (ONLY shot using west_wall_v! 55mm shallow DOF, crisp 5800K morning sunlight streaming from SCREEN-LEFT
+    across clean solid windowless light cool mist-grey #8E99A4/#A2ACB6 wall behind, STRICTLY NO windows, NO doorway, NO
+    pendant touching head, ALL indoor lamps 100% OFF): Male Rover sits angled 3/4 front-left looking toward Aemeath on
+    SCREEN-LEFT (head crown y=14%-20%, calm knowing golden-amber eyes at y=29%-35%, messy black short hair, small black
+    stud earrings, gold rectangular dog-tag centered on chest). STRICT VIEWER-SIDE ARM ANTI-MIRROR LOCK: Rover''s ANATOMICAL
+    LEFT ARM sits on VIEWER''S RIGHT (closer to camera) — ONLY this VIEWER''S-RIGHT forearm is wrapped in WHITE CLOTH
+    BANDAGE + black tactical glove, reaching smoothly forward onto the dark wood tabletop beside the deep charcoal-grey
+    coffee mug (lower-center/left y=70%-82%, NEVER lifting mug!); Rover''s ANATOMICAL RIGHT ARM sits on VIEWER''S LEFT
+    (farther side) with casually rolled matte charcoal sleeve with pale-grey cuff showing BARE SKIN and STRICTLY ZERO
+    WHITE BANDAGE!'
+  prop_state: Deep charcoal-grey matte ceramic coffee mug sits untouched at lower-left tabletop corner; Rover's clean
+    bare anatomical LEFT hand (narrow white wrap on left wrist) (on viewer's right) rests calmly beside the mug.
+  acceptance_criteria:
+  - 9:16 竖屏反打男主帅气特写锁：178cm 男漂泊者胸上反打特写居中（发顶 y≈14%–20%），受 5800K 左侧晨光勾勒轮廓，背景为干净无窗浅冷雾灰受光西实墙（严禁窗户、门洞或吊灯压头顶，全屋灯具全关）。
+  - 漂泊者左右臂与静杯锁：3/4 朝左看穿一切的温和微挑眉；观众右侧近镜头【左腕窄白护腕+自然裸左手（零黑手套）】自然搭在深炭灰咖啡杯旁桌面（严禁端杯），观众左侧【解剖右小臂卷袖100% 裸肤无绷带自然裸右臂】，正胸金铭牌吊坠与黑耳钉清晰。
+  continuity_refs:
+  - s08
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Sharp native 9:16 vertical chest-up reverse portrait close-up on seated 178cm Male Rover strictly
+    matching the attached apt_dining_v west_wall_v plate (55mm shallow depth of field, crisp 5800K morning daylight streaming
+    from SCREEN-LEFT across a clean solid windowless matte light cool mist-grey #8E99A4/#A2ACB6 interior wall behind,
+    strictly NO windows, NO doorway, NO overhead lamp behind head, ALL indoor lights 100% OFF): Male Rover fills center
+    frame (head crown cleanly at y=14%-20%) turned 3/4 toward SCREEN-LEFT looking calmly left at Aemeath with warm knowing
+    amusement in his deep golden-amber eyes, messy jet-black short hair, small black stud earrings, gold rectangular dog-tag
+    centered on his grey gold-trimmed mock-turtleneck. CRITICAL ANTI-MIRROR ARM PLACEMENT (matching s08!): on VIEWER''S
+    LEFT sits Rover''s anatomical RIGHT arm with casually rolled matte charcoal overshirt sleeve showing BARE SKIN and
+    STRICTLY ZERO white bandage; on VIEWER''S RIGHT (nearer camera) sits Rover''s anatomical LEFT wrist neatly wrapped
+    in narrow WHITE CLOTH WRIST-WRAP & purple-crystal cord bracelet with clean natural BARE left hand (ZERO combat gloves!),
+    reaching comfortably forward to rest his bare left hand on the matte dark charcoal-wood tabletop right beside the
+    untouched deep charcoal-grey matte ceramic coffee mug (lower-left y=70%-82%, NEVER lifting mug!). Unreal Engine 5
+    theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional
+    morning sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill
+    fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain
+    skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Steady vertical reverse close-up. Without picking up his dark charcoal-grey coffee mug, Male Rover raises
+    one eyebrow slightly with a calm knowing half-smile, lightly tapping one black- gloved left fingertip on the dark
+    wood tabletop beside the mug as he asks his unhurried question toward screen-left.
+  sfx_prompt: Subtle soft tap of bare fingertip resting lightly on matte dark wood tabletop
+  dialogue:
+  - speaker: rover_home
+    text: 哦？琳奈给你准备了什么
+    emotion: calm, warm knowing amusement, unhurried low-mid baritone with gentle dry humor
+  trim_start: 0.15
+  target_duration: 4.6
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: Rover sits composed in crisp side-morning sunlight, calm olive-gold eyes glinting with dry amusement,
+    holding a flat deadpan beat before one corner of his lips subtly curves upward as he delivers his understated counter-tease.
+- id: s13
+  act: 'Act 2: 餐桌破功亮底牌'
+  title: 亮出王牌底牌·高举万能门卡
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 chest-up close-up on seated 163cm Aemeath matching s11 against glowing 5800K south
+    sheer-curtain bokeh (ALL lamps 100% OFF): Aemeath beams triumphantly in 3/4 front- right view (high rose-pink ponytail
+    crown cleanly at y=11%-17%, delicate slender luminous cyan vertical ponytail halo-arc; bare near- camera right temple,
+    small cyan-white feathered clip strictly on far-side left temple, glowing wing ornament on left side of ponytail,
+    glowing cyan heart mark centered on upper chest, cozy off-shoulder fine-gauge ivory-white combed cotton-knit lounge
+    sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold star charm) over matte deep midnight-navy
+    ice-blue-trimmed pleated mini-skirt); both slender bare hands (glowing cyan wrist rings, deep- blue starry lined cozy
+    off-shoulder fine-gauge ivory-white combed cotton-knit lounge sweater cuffs) proudly raise the credit-card-sized (8.56x5.4cm)
+    brushed silver electronic master keycard with faint cyan edge glow cleanly beside her collarbone on screen-right (y=46%-58%,
+    100% clear of her mouth and facial features!).'
+  prop_state: 8.56x5.4cm brushed silver master keycard proudly presented in both of Aemeath's slender bare hands beside
+    her collarbone catching bright morning window highlights.
+  acceptance_criteria:
+  - 9:16 竖屏摊牌高光特写锁：爱弥斯胸上大特写居中（马尾顶 y≈11%–17% 零削顶），背景为南向冷雾灰纱帘 5800K 晨光奶油虚化（全屋灯具全关）。
+  - 亮卡尺寸与不挡脸锁：柔软乳白罗纹细针织袖口自然裸手双手将标准信用卡尺寸（8.56×5.4cm）拉丝银色冷青微光门卡神气高举在锁骨右侧（y≈46%–58%），100% 不遮挡嘴部口型与五官。
+  - 非对称硬锁：近镜头右太阳穴裸露、左太阳穴青白羽夹、马尾左羽翼饰、正胸青蓝心形声痕（方案B一字露肩乳白细针织毛衣自然露出青蓝心形声痕）严正无镜像。
+  continuity_refs:
+  - s11
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Tight native 9:16 vertical chest-up close-up on seated 163cm Aemeath matching s11 and the attached
+    apt_dining_v window_table_v lighting (55mm shallow depth of field, soft luminous bokeh of south cool mist-grey sheer
+    curtains and 5800K morning sunlight behind, ALL lamps 100% OFF): Aemeath beams with triumphant mischief in 3/4 front-right
+    view (full high rose-pink ponytail crown safely inside y=11%-17%, delicate slender luminous cyan vertical ponytail
+    halo-arc; bare near-camera right temple, small cyan-white feathered hair clip strictly on far-side left temple, glowing
+    wing ornament on left side of ponytail, glowing cyan heart mark centered on upper chest, cozy off-shoulder fine-gauge
+    ivory-white combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold
+    star charm) over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt); both slender bare hands (natural slender
+    bare hands emerging from soft matte ribbed ivory-white fine-knit sweater cuffs) proudly hold up the gleaming credit-card-sized
+    (8.56x5.4cm) brushed silver electronic master keycard with subtle cyan edge glow cleanly beside her collarbone on
+    screen-right (y=46%-58%) WITHOUT blocking her mouth or face. Facial grooming & blush lock: warm cheerful coral-rose
+    anime blush across upper cheeks (Lv.2). Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame:
+    moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit optical bloom &
+    floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic
+    shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches, crystalline
+    jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight vertical portrait close-up. Aemeath proudly lifts the gleaming credit-card-sized (8.56x5.4cm) brushed
+    silver master keycard beside her collarbone in both slender bare hands, giving it a triumphant little wiggle without
+    covering her beaming smile as she announces her secret weapon brightly toward screen-right.
+  sfx_prompt: Crisp light swish of slender bare hands raising sleek keycard into sunlit air
+  dialogue:
+  - speaker: aemeath_home
+    text: 特制万能门卡，专门治你锁门！
+    emotion: triumphant, bright spirited girl declaration with playful bragging emphasis
+  trim_start: 0.15
+  target_duration: 5.1
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: Aemeath breaks into an irrepressible bright spirited sparkle — head tilted playfully, large eyes brightening with
+    playful triumph, gossamer-thin muted rose-brown hairline smile lifting gently at the right corner as she
+    gets ready to reveal her trump card.
+- id: s14
+  act: 'Act 3: 温柔缴械与贴耳反杀'
+  title: 起身南侧绕桌·停步椅畔垂眸
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Crisp vertical 9:16 sunlit medium two-shot matching apt_dining_v window_table_v (Chain #1 Source Shot!
+    Tight vertical framing with tall glowing cool mist-grey sheer curtains behind and the 75cm dark charcoal-wood tabletop
+    spanning lower third y=66%-86%, ALL indoor lamps 100% OFF): seated on the left wooden chair on SCREEN-LEFT (x=8%-50%,
+    seated ponytail crown y=34%- 40%) is 163cm Aemeath tilting her head upward still holding up the gleaming 8.56x5.4cm
+    silver keycard in both slender bare hands; stepping calmly leftward along the sunlit south window- side BEHIND the
+    dark charcoal-wood table on SCREEN-RIGHT (x=46%-92%, standing head crown cleanly at y=13%-19%) is taller 178cm Male
+    Rover coming to a stop right beside seated Aemeath looking calmly down at her — CRITICAL ARM LOCK: his table-side/near-camera
+    anatomical LEFT wrist is neatly wrapped in narrow white cloth wrist-wrap & purple-crystal cord bracelet with clean
+    natural BARE left hand (ZERO combat glove!), while his window-side anatomical RIGHT forearm and wrist are 100% bare
+    unbandaged skin + clean natural BARE right hand (ZERO combat gloves!), gold rectangular chest dog-tag centered. Lower
+    tabletop clearly holds ONLY the pure white milk mug (left), woven croissant basket (center-left), and dark charcoal
+    coffee mug (right) with clean bare dark wood spot between basket and grey mug (x=54%-68%, y=71%-77%). ANTI-TELEPORT
+    END- FRAME RULE: at exact trimmed cut end, Rover stands calmly beside Aemeath with BOTH hands down at his sides —
+    NEVER reaching for the silver card or patting her head yet!'
+  prop_state: Tabletop holds STRICTLY THREE props (white milk mug + woven croissant basket + dark charcoal coffee mug,
+    clean empty spot right of basket ready for s15); Aemeath still holds silver keycard; Rover stops beside her with hands
+    at his sides; ALL lamps OFF.
+  acceptance_criteria:
+  - 9:16 竖屏紧凑双人立坐落差锁：左椅坐姿爱弥斯（马尾顶 y≈34%–40%）仰头举银卡，右侧 178cm 漂泊者沿餐桌靠窗南侧走至她椅畔停步（发顶 y≈13%–19%），背景为冷雾灰纱帘 5800K 晨光（零空旷墙面、灯具全关）。
+  - 桌面 3 件套与左右臂锁：下方深炭木桌面清晰锁定【纯白牛奶杯 + 牛角包篮 + 深灰咖啡杯】，篮右侧留干净落卡空位（零花瓶绿植）；漂泊者近桌面侧缠左腕窄白护腕+自然裸左手、靠窗侧裸肤无绷带右小臂。
+  - 尾帧链切点反瞬移硬红线（Phase 5 必审）：精确切点尾帧处漂泊者刚停步垂眸，双臂自然垂于身侧，严禁提前触卡或摸头！
+  continuity_refs:
+  - s10
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Crisp native 9:16 vertical sunlit medium two-shot matching s10 and the attached apt_dining_v window_table_v
+    plate (50mm shallow depth of field, tall south panoramic windows with luminous cool mist-grey sheer curtains and 5800K
+    morning daylight filling upper background, ALL indoor lamps 100% OFF, zero cavernous empty room): across lower third
+    (y=66%-86%) sits the matte dark charcoal-wood tabletop holding ONLY the small pure white ceramic milk mug (left),
+    woven croissant bread basket (center-left), and deep charcoal-grey coffee mug (right) with clean bare dark wood space
+    beside the basket (zero vase or plants). Seated on the left chair on SCREEN-LEFT (x=8%-50%, ponytail crown y=34%-40%,
+    delicate slender luminous cyan vertical ponytail halo-arc) is 163cm Aemeath tilting her head upward still holding
+    up the gleaming 8.56x5.4cm silver keycard in both slender bare hands with shrinking bravado; walking calmly leftward
+    along the sunlit south window-side BEHIND the dining table on SCREEN-RIGHT (x=48%-92%, standing head crown y=13%-19%)
+    is taller 178cm Male Rover facing 3/4 front-left looking calmly down at her — his table-side near-camera anatomical
+    LEFT wrist neatly wrapped in narrow white cloth wrist-wrap & purple-crystal cord bracelet with clean natural BARE
+    left hand (ZERO combat glove!), his window-side anatomical RIGHT forearm and wrist 100% bare unbandaged skin + clean
+    natural BARE right hand (ZERO combat gloves!), gold rectangular chest dog-tag, BOTH hands resting naturally down at
+    his sides. Standing 178cm Male Rover wears his de-armed Lahai-Roi morning lounge casual outfit (unbuttoned unbuttoned
+    matte charcoal-black brushed wool-twill lounge overshirt (cuffed light-grey inner knit, zero combat pockets), finely-ribbed
+    matte pale cool-grey cotton-knit mock-turtleneck with brushed-gold collar clasp & hanging gold dog-tag, tailored matte
+    dark-slate brushed wool-flannel lounge trousers, 100% natural BARE hands resting down at his sides with neat narrow
+    white wrist-wrap strictly on his table-side anatomical LEFT wrist ONLY, bare unbandaged RIGHT forearm, STRICTLY ZERO
+    combat gloves, ZERO DOC armor belt, ZERO thigh gun holsters!); seated Aemeath wears her cozy off-shoulder fine-gauge
+    ivory-white combed cotton-knit lounge sweater over starry navy strapless top and white/ice-blue pleated mini-skirt.
+    Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced
+    by crisp directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge
+    knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision
+    (translucent porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living
+    micro-expressions).'
+  video_prompt: Steady vertical medium two-shot. Walking unhurriedly leftward behind the sunlit south edge of the dark
+    charcoal-wood dining table, 178cm Male Rover comes to a calm smooth stop right beside seated Aemeath looking down
+    at her with quiet composure; seated Aemeath tilts her head upward still clutching the silver keycard as her proud bravado
+    melts; at the end frame Rover's arms remain cleanly at his sides WITHOUT touching the keycard or her hair yet, strictly
+    zero dialogue.
+  sfx_prompt: Soft slide of wooden dining chair on matte tile, calm measured footsteps behind dining table stopping beside
+    left chair
+  dialogue: []
+  trim_start: 0.15
+  target_duration: 4.6
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Sunlit morning showdown (charadb P037 seated look-up): Aemeath looks up proudly through backlit
+    wispy bangs with a teasing asymmetrical smile and sparkling starry eyes holding up the silver keycard; Rover stands
+    calmly bathed in backlit window bloom, eyes dropping to the card for half a beat before meeting her gaze with quiet
+    indulgent amusement.'
+- id: s15
+  act: 'Act 3: 温柔缴械与贴耳反杀'
+  title: 左手抽卡平放·右手轻揉发顶
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Seamless continuation from s14 exact trimmed cut frame (9:16 vertical medium two-shot, Chain #1 Child):
+    standing 178cm Male Rover beside left chair executes a clean TWO-BEAT ZERO-ARM- CROSSING action — Beat 1: his table-side
+    near-camera white-bandaged anatomical LEFT bare hand (neat narrow white wrist-wrap on left wrist ONLY, ZERO combat
+    gloves!) neatly plucks the 8.56x5.4cm silver keycard from seated Aemeath''s slender bare hands and lays it flat onto
+    the dark charcoal-wood tabletop right beside the woven croissant basket (target zone x=54%-68%, y=71%-77%); Beat 2:
+    his window-side bare-forearm unbandaged anatomical RIGHT warm natural bare hand (100% unbandaged bare wrist, ZERO
+    combat gloves!) gently pats the top of seated Aemeath''s rose-pink head (avoiding her left-temple feather clip). Both
+    arms stay cleanly on their own sides with ZERO crossing!'
+  prop_state: '8.56x5.4cm silver master keycard leaves Aemeath''s hands and lands flat on the lower-frame dark charcoal-wood
+    tabletop between the croissant basket and dark grey coffee mug: tabletop permanently upgrades to FOUR props (white
+    milk mug + croissant basket + flat silver keycard + dark grey coffee mug).'
+  acceptance_criteria:
+  - 尾帧无缝承接锁：首帧 100% 提取自 s14 精确切点尾帧，9:16 竖屏光影、窗帘与桌面 3 件套零跳变。
+  - 双臂顺位零交叉动作锁：第 1 拍漂泊者用近桌面侧【左腕窄白护腕自然裸左手】干脆抽走银卡并平放至面包篮右侧桌面；第 2 拍用靠窗侧【裸肤无绷带右手】温柔轻揉爱弥斯发顶，双臂零交叉穿模。
+  - 没收银卡落点硬门锁：本镜结束时 8.56×5.4cm 拉丝银卡稳稳平躺在下方深炭木桌面面包篮右侧空位上，桌面正式升级为 4 件套。
+  continuity_refs: []
+  chain_from_prev_last_frame: true
+  chain_frame_mode: trimmed_cut
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: Chained directly from s14 exact trimmed cut frame (no independent keyframe generated in Phase 4).
+  video_prompt: 'Steady vertical medium two-shot continuing seamlessly from s14 with ZERO arm crossing: first, standing
+    178cm Male Rover reaches smoothly with his table-side white-bandaged anatomical LEFT bare hand (neat narrow white
+    wrist-wrap on left wrist ONLY, ZERO combat gloves!) to neatly pluck the credit-card-sized (8.56x5.4cm) silver keycard
+    from seated Aemeath''s hands and lays the silver card flat on the dark charcoal-wood tabletop right beside the woven
+    bread basket; immediately after, he raises his window-side bare-forearm unbandaged anatomical RIGHT warm natural bare
+    hand (100% unbandaged bare wrist, ZERO combat gloves!) to affectionately pat the top of Aemeath''s rose-pink head
+    while speaking gently; seated Aemeath blinks in stunned disbelief at her empty slender bare hands.'
+  sfx_prompt: Soft crisp tap of silver keycard laid flat onto matte dark wood tabletop, gentle brush of warm bare palm
+    gently patting silky hair
+  dialogue:
+  - speaker: rover_home
+    text: 没收了，第三天可不能作弊
+    emotion: gentle, teasing affectionate authority, warm steady baritone with a faint fond smile
+  trim_start: 0.05
+  target_duration: 5.4
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Tender playful two-beat reversal (charadb P148 headpat): Rover smoothly slides the card flat onto
+    the dark wood table, then rests his warm bare hand gently atop Aemeath''s soft rose-pink hair with an unhurried affectionate
+    ruffle; Aemeath blinks rapidly in startled disbelief, cheeks flushing warmer as her pout melts.'
+- id: s16
+  act: 'Act 3: 温柔缴械与贴耳反杀'
+  title: 鼓腮炸毛抗议·委屈喊失眠
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Tight vertical 9:16 chest-up portrait close-up on seated 163cm Aemeath matching s11 against radiant
+    5800K south sheer-curtain bokeh (ALL lamps 100% OFF): Aemeath fills center frame (high rose-pink ponytail crown cleanly
+    inside y=12%-18%, delicate slender luminous cyan vertical ponytail halo-arc), cheeks puffed in a cute rosy indignant
+    pout looking steeply UP toward upper SCREEN-RIGHT (toward standing Rover off- camera), both slender bare hands balled
+    into tiny fists resting on the dark wood table edge (bare near-camera right temple, small cyan-white feathered clip
+    strictly on far-side left temple, glowing wing ornament on left side of ponytail, cyan heart mark centered on upper
+    chest, open cozy off-shoulder fine-gauge ivory-white combed cotton-knit lounge sweater over starry midnight-navy strapless
+    top); on the lower tabletop edge (y=72%-86%) sit her pure white ceramic milk mug (left), woven croissant bread basket
+    (center), AND the confiscated 8.56x5.4cm flat silver keycard lying cleanly beside the basket (right y=74%-80%), zero
+    vase.'
+  prop_state: Lower tabletop edge cleanly shows white milk mug + woven croissant basket + confiscated flat silver keycard
+    lying beside basket; Aemeath presses tiny slender bare fists on table edge in cute protest.
+  acceptance_criteria:
+  - 9:16 竖屏鼓腮萌态大特写锁：爱弥斯胸上近景居中（马尾顶 y≈12%–18% 零削顶），双颊气鼓鼓泛红、攥起可爱小拳头轻抵桌沿，大仰角朝右上方委屈抗议，萌感与情绪张力拉满。
+  - 桌沿没收银卡守恒锁：下方深炭木桌沿清晰同框露出【纯白小牛奶杯 + 牛角包篮 + 篮右侧平躺的被没收银色门卡】（零花瓶绿植，全屋灯具全关）。
+  - 非对称硬锁：近镜头右太阳穴裸露、左太阳穴青白羽夹、马尾左羽翼饰、正胸青蓝心形声痕（方案B一字露肩乳白细针织毛衣自然露出青蓝心形声痕）严正无镜像。
+  continuity_refs:
+  - s11
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Tight native 9:16 vertical chest-up close-up on seated 163cm Aemeath matching s11 and the attached
+    apt_dining_v window_table_v lighting (55mm shallow depth of field, glowing south cool mist-grey sheer curtains and
+    5800K morning sunlight bokeh behind, ALL indoor lamps 100% OFF): Aemeath fills center frame (high rose-pink ponytail
+    crown cleanly at y=12%-18%, delicate slender luminous cyan vertical ponytail halo-arc) looking steeply UP toward upper
+    SCREEN-RIGHT at standing off-camera Rover, rosy cheeks puffed in an indignant cute pout with expressive starry golden-amber
+    eyes, both slender bare hands balled into tiny fists pressed lightly on the dark wood table edge (bare near-camera
+    right temple, small cyan-white feathered hair clip strictly on far-side left temple, glowing wing ornament on left
+    side of ponytail, glowing cyan heart mark centered on upper chest, cozy off-shoulder fine-gauge ivory-white combed
+    cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny brushed-gold star charm) over
+    matte deep midnight-navy ice-blue-trimmed pleated mini-skirt); across the lower tabletop edge (y=72%-86%) sit her
+    pure white ceramic milk mug (left), the woven croissant bread basket (center), and the confiscated credit-card-sized
+    (8.56x5.4cm) brushed silver keycard lying flat right beside the basket (lower-right y=74%-80%), strictly zero flower
+    vase or plants. Facial grooming & blush lock: vivid flustered rose-crimson anime blush across puffed cheeks and nose
+    bridge (Lv.3). Inspired by depth_upper80v2_P006 clenched-fist cuteness, keep both tiny bare fists lowered cleanly
+    onto the dark wood table edge so her puffed Lv.3 crimson-blushing cheeks remain 100% uncovered. Unreal Engine 5 theatrical
+    Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning
+    sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill
+    fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain
+    skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Tight vertical portrait close-up. Aemeath puffs her rosy cheeks indignantly, presses her tiny slender
+    bare fists lightly against the wooden table edge, and looks steeply up-right toward standing Rover to protest with
+    animated, needy exasperation while the white milk mug, croissant basket, and flat silver keycard stay untouched on
+    the lower tabletop.
+  sfx_prompt: Tiny indignant breathy huff, light rustle of slender bare fists and cozy off-shoulder fine-gauge ivory-white
+    combed cotton-knit lounge sweater cuffs on wooden table edge
+  dialogue:
+  - speaker: aemeath_home
+    text: 喂！那我今晚又要失眠了！
+    emotion: pouty, flustered playful protest, bright animated girl voice tinged with cute needy complaint
+  trim_start: 0.15
+  target_duration: 4.8
+  mute_native_audio: false
+  extra_ingredients:
+  - ../assets/poses/img/depth_upper80v2_P006_diag.png
+  performance_notes: 'Living adorable pout (charadb P116/P226 puffy cheeks): Aemeath puffs both cheeks asymmetrically
+    with furrowed brows and cute tiny nose-scrunch, watery sparkling starry eyes peeking up through wispy bangs while
+    her bare fingers unconsciously tug at her cozy ivory knit sweater cuff in mock protest.'
+- id: s17
+  act: 'Act 3: 温柔缴械与贴耳反杀'
+  title: 左手撑桌俯身·拉平视线高度
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 medium two-shot matching s14 (building the true physical standing-to- eye-level
+    lean before s18 against glowing 5800K south sheer curtains, ALL lamps 100% OFF): seated on SCREEN-LEFT (x=6%-50%,
+    ponytail crown y=28%-34%) is 163cm Aemeath freezing mid-pout with widening starry eyes; beside her on SCREEN-RIGHT
+    (x=44%-94%), 178cm Male Rover braces his table-side near-camera white-bandaged anatomical LEFT bare hand (neat narrow
+    white wrist-wrap on left wrist ONLY, ZERO combat gloves!) lightly on the dark wood tabletop edge behind the white
+    milk mug, croissant basket, and flat confiscated silver keycard, rests his window-side bare-forearm unbandaged anatomical
+    RIGHT warm natural bare hand (100% unbandaged bare wrist, ZERO combat gloves!) gently on her wooden chair back (gold
+    rectangular chest dog-tag hanging smoothly), and leans his upper body calmly downward until his face draws close and
+    level with seated Aemeath (head crown dipping smoothly into y=22%-28%).'
+  prop_state: Lower tabletop edge cleanly displays white milk mug, woven croissant basket, and flat silver keycard untouched;
+    Rover completes physical standing-to-eye-level lean transition.
+  acceptance_criteria:
+  - 9:16 竖屏反瞬移俯身过渡锁：左椅爱弥斯怔住停下鼓腮，右侧漂泊者缓缓俯身弯腰将视线拉平至与她齐平（双人头部紧凑居中于 y≈22%–36%，氛围张力渐强，灯具全关）。
+  - 撑桌扶椅左右臂锁：漂泊者近桌面侧【左腕窄白护腕自然裸左手】轻撑深炭木桌沿，靠窗侧【裸肤无绷带右手】轻搭左椅背上缘，正胸金铭牌吊坠自然垂落。
+  - 桌沿 4 件套守恒锁：下方桌沿清晰带出纯白牛奶杯、牛角包篮与平躺银色门卡，零多余杂物。
+  continuity_refs:
+  - s14
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Intimate native 9:16 vertical medium two-shot matching s14 and the attached apt_dining_v window_table_v
+    lighting (50mm shallow depth of field, glowing south cool mist-grey sheer curtains and crisp 5800K morning sunlight
+    behind, ALL indoor lamps 100% OFF): on SCREEN-LEFT (x=6%-50%, ponytail crown y=28%-34%, delicate slender luminous
+    cyan vertical ponytail halo-arc) sits 163cm Aemeath freezing mid-pout with widening starry golden-amber eyes (bare
+    near-camera right temple, cyan-white feathered clip on far-side left temple, glowing cyan chest heart mark); right
+    beside her on SCREEN-RIGHT (x=44%- 94%), 178cm Male Rover braces his near-camera table-side white-bandaged anatomical
+    LEFT bare hand (neat narrow white wrist-wrap on left wrist ONLY, ZERO combat gloves!) lightly on the dark charcoal-wood
+    tabletop behind the pure white milk mug, woven croissant basket, and flat silver keycard (y=70%-82%), rests his window-side
+    bare-forearm unbandaged anatomical RIGHT warm natural bare hand (100% unbandaged bare wrist, ZERO combat gloves!)
+    gently on top of her wooden chair back (gold rectangular chest dog-tag hanging smoothly), and bends his upper body
+    smoothly downward toward her eye level (head crown entering y=22%-28%). Unreal Engine 5 theatrical Wuthering Waves
+    cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing
+    backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit
+    cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light
+    patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Intimate steady vertical medium two-shot. Supporting himself calmly with his clean bare left hand (narrow
+    white wrap on left wrist) on the dark wood tabletop edge and his bare-forearm unbandaged right hand on her chair back,
+    Male Rover leans smoothly and steadily down until his face reaches exact eye level close beside seated Aemeath; Aemeath
+    freezes mid-pout blinking wide-eyed as he draws close, strictly zero dialogue.
+  sfx_prompt: Soft gentle creak of wooden chair back, quiet steady breath as he leans smoothly down close
+  dialogue: []
+  trim_start: 0.15
+  target_duration: 4.4
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Rover''s calm unhurried shift from teasing to genuine gentleness: he leans subtly forward across
+    the sunlit table edge, his steady olive-gold gaze softening completely as the faint dry-humor smirk turns warmly sincere.'
+- id: s18
+  act: 'Act 3: 温柔缴械与贴耳反杀'
+  title: 齐平贴耳低语·温柔绝杀反问
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Iconic vertical 9:16 intimate eye-level close-up two-shot (THE CLIMAX HERO SHOT! 85mm creamy bokeh of
+    luminous south cool mist-grey sheer curtains & radiant 5800K morning rim light behind, ALL lamps 100% OFF): strictly
+    shared horizontal eye-level line at y=38%-42% filling the vertical frame with breathtaking facial detail — on SCREEN-LEFT
+    (x=4%-52%, ponytail crown y=18%-24%, delicate slender luminous cyan vertical ponytail halo-arc) sits Aemeath in 3/4
+    front-right view (bare near-camera right temple, cyan-white feathered clip strictly on far-side left temple, glowing
+    cyan heart mark on upper chest) frozen with dilating starry golden-amber eyes and a vivid rosy blush blooming across
+    her cheeks and ear tips; on SCREEN-RIGHT (x=48%-96%, head crown y=18%-24%) leans Male Rover at the EXACT same eye
+    level (messy jet-black short hair, thin low black nape rat-tail, small black stud earring, gold collar trim and top
+    edge of gold chest dog-tag) with a clean sunlit 12cm air gap clearly visible between his lips and Aemeath''s left
+    ear (NOT kissing, NOT blocking her cheek!), warm teasing half-smile.'
+  prop_state: Both faces held steady at identical horizontal eye level with a crisp sunlit 12cm gap; tabletop rests off-frame
+    below.
+  acceptance_criteria:
+  - 9:16 竖屏名场面贴耳高光特写锁：双人面部占满竖屏核心区（共享水平眼线 y≈38%–42%，双方发顶稳居 y≈18%–24% 零裁切），漂泊者唇角与爱弥斯左耳侧前方保持清晰 12cm 晨光透空缝隙（绝不穿模接吻），奶油纱帘逆光轮廓拉满心动氛围。
+  - 顶级微表情与细节锁：爱弥斯星芒瞳孔骤然放大、双颊到耳尖泛起绯红，右太阳穴裸露、左太阳穴青白羽夹无镜像；漂泊者黑短发、后颈细低马尾、小黑耳钉、金领边与金铭牌吊坠上缘清晰锐利。
+  continuity_refs:
+  - s17
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Breathtaking native 9:16 vertical intimate eye-level close-up two-shot inheriting s17 against creamy
+    backlit bokeh of tall south cool mist-grey sheer curtains and radiant 5800K morning sunlight rim lighting (85mm portrait
+    lens, ALL indoor lamps 100% OFF): strictly horizontal shared eye-level line at y=38%-42% — on SCREEN-LEFT (x=4%-52%,
+    ponytail crown cleanly at y=18%-24%, delicate slender luminous cyan vertical ponytail halo-arc) sits Aemeath in 3/4
+    front-right view (bare near-camera right temple, small cyan-white feathered clip strictly on far-side left temple,
+    glowing cyan chest heart mark) frozen with huge dilating starry golden-amber eyes and a vivid rosy blush blooming
+    across her cheeks and ear tips; on SCREEN-RIGHT (x=48%-96%, head crown cleanly at y=18%-24%) leans Male Rover at the
+    exact same eye level (messy jet-black short hair, thin black nape rat- tail, small black stud earring, gold collar
+    trim and upper edge of gold chest dog-tag) with a clean 12cm sunlit gap visible between his lips and her left ear
+    (NOT kissing, NOT overlapping her face), warm teasing half-smile curving his lips. Facial grooming & blush lock: intense
+    heart-fluttering crimson anime blush blooming across Aemeath''s cheeks all the way to glowing red ear tips (Lv.4).
+    Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced
+    by crisp directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge
+    knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision
+    (translucent porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living
+    micro-expressions).'
+  video_prompt: Intimate rock-steady vertical close-up. Holding effortlessly at her exact eye level with a clean 12cm
+    sunlit gap beside her left ear, Male Rover speaks in a low, warm magnetic whisper with a subtle fond curve at the
+    corner of his mouth; beside him, Aemeath's starry golden-amber pupils dilate wide and a vivid rosy blush blooms across
+    her cheeks and ear tips.
+  sfx_prompt: Very quiet close-up breath, faint rustle of silky hair ribbon in still morning air
+  dialogue:
+  - speaker: rover_home
+    text: 谁说今晚要锁门了？
+    emotion: low, intimate warm teasing whisper close to ear, calm magnetic baritone with gentle fondness
+  trim_start: 0.15
+  target_duration: 4.7
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Peak heart-fluttering whisper (charadb P151 ear whisper): Rover leans smoothly down to eye level
+    beside Aemeath''s ear, speaking softly with steady warm breath; Aemeath freezes mid-breath, starry pupils dilating
+    wide, eyelashes fluttering rapidly twice, tiny involuntary gulp as intense crimson blush blooms all the way to her
+    glowing ear tips.'
+- id: s19
+  act: 'Act 3: 温柔缴械与贴耳反杀'
+  title: 脸红星瞳暴击·惊喜确认防反悔
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Dazzling vertical 9:16 chest-up solo close-up on seated 163cm Aemeath matching s18 against luminous
+    5800K south sheer-curtain morning bokeh (ALL lamps 100% OFF): Aemeath fills the vertical portrait frame (high rose-pink
+    ponytail crown cleanly at y=11%-17%, delicate slender luminous cyan vertical ponytail halo-arc) in 3/4 front-right
+    view looking slightly up-right following Rover as he straightens up (bare near-camera right temple, small cyan-white
+    feathered clip strictly on far-side left temple, glowing wing ornament on left side of ponytail, cozy off-shoulder
+    fine-gauge ivory-white combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny
+    brushed-gold star charm) over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt); vivid rosy blush glowing
+    to her ear tips, starry golden-amber eyes sparkling with pure overwhelming joy, both slender bare hands (natural slender
+    bare hands with clean five-finger anatomy in cozy off-shoulder fine-gauge ivory-white combed cotton-knit lounge sweater
+    cuffs) clasped eagerly together in front of her glowing cyan chest heart mark (y=56%-68%).'
+  prop_state: Aemeath clasps both slender bare hands excitedly together at her chest; tabletop rests below frame.
+  acceptance_criteria:
+  - 9:16 竖屏心动暴击大特写锁：爱弥斯胸上大特写居中（马尾顶 y≈11%–17% 零削顶），满脸通红到耳尖、四角星芒大眼亮晶晶闪着惊喜，南窗冷雾灰纱帘逆光勾勒发丝（灯具全关）。
+  - 双手交握与非对称锁：柔软乳白罗纹细针织袖口自然裸手双手激动交握于胸口青蓝心形声痕前（手指结构自然无畸变）；近镜头右太阳穴裸露、左太阳穴青白羽夹、马尾左羽翼饰（方案B一字露肩乳白细针织毛衣自然露出青蓝心形声痕）严正锁定。
+  continuity_refs:
+  - s18
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Dazzling native 9:16 vertical chest-up solo close-up on seated 163cm Aemeath matching s18 and the
+    attached apt_dining_v window_table_v lighting (85mm creamy bokeh of luminous south cool mist-grey sheer curtains and
+    5800K morning sunbeams behind, ALL indoor lamps 100% OFF): Aemeath fills center frame (full high rose-pink ponytail
+    crown cleanly at y=11%-17%, delicate slender luminous cyan vertical ponytail halo-arc) in 3/4 front-right view looking
+    slightly up-right with a vivid rosy blush glowing across her cheeks and ear tips, jewel-like golden-amber eyes with
+    four-point starlight pupils sparkling brightly with overwhelming joy (bare near-camera right temple, small cyan-white
+    feathered hair clip strictly on far-side left temple, glowing wing ornament on left side of ponytail, cozy off-shoulder
+    fine-gauge ivory-white combed cotton-knit lounge sweater (single thin midnight-navy right shoulder strap with tiny
+    brushed-gold star charm) over matte deep midnight-navy ice-blue-trimmed pleated mini-skirt), both slender bare hands
+    (natural slender bare hands with clean five-finger anatomy emerging from soft matte ribbed ivory-white fine-knit sweater
+    cuffs) clasped eagerly together in front of her glowing cyan chest heart resonance mark (y=56%-68%). Facial grooming
+    & blush lock: intense heart-fluttering crimson anime blush blooming across cheeks all the way to glowing red ear tips
+    (Lv.4). Guided by depth_upper80v2_P016 shoulder/arm excitement, strictly lower both eagerly clasped bare hands to
+    y=58%-68% directly below her glowing cyan chest heart mark so her smiling mouth and lips stay 100% unobstructed. Unreal
+    Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp
+    directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit &
+    brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent
+    porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Dazzling vertical emotional close-up. Aemeath blinks twice in stunned rosy-cheeked shock before lighting
+    up with sparkling pure joy, clasping both slender bare hands eagerly to her chest and leaning slightly up-right to
+    exclaim breathlessly so he cannot take back his words.
+  sfx_prompt: Tiny startled gasp of happy surprise followed by soft brisk rustle of airy pearl-white voile sleeves and
+    clean bare hands clasping together
+  dialogue:
+  - speaker: aemeath_home
+    text: 真、真的吗？！你不许反悔哦！
+    emotion: flustered stammer instantly blooming into breathless sparkling joy, sweet urgent girl voice
+  trim_start: 0.15
+  target_duration: 5.1
+  mute_native_audio: false
+  extra_ingredients:
+  - ../assets/poses/img/depth_upper80v2_P016_diag.png
+  performance_notes: 'Disbelieving radiant joy (charadb P091 bashful glow): Aemeath turns quickly with sparkling wide
+    starry eyes, flushed crimson cheeks and glowing ear tips, moist parted lips breaking into an ecstatic breathless smile
+    as her fingers clasp excitedly below her glowing cyan chest heart mark.'
+- id: s20
+  act: 'Act 4: 轻快起身挽臂反将'
+  title: 轻快撑桌起身·站至窗前并立
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Bright vertical 9:16 waist-up standing medium two-shot matching apt_dining_v window_table_v (Chain #2
+    Source Shot! Luminous tall south panoramic windows with cool mist-grey sheer curtains filling upper background, crisp
+    5800K morning sunlight, ALL indoor lamps 100% OFF): across the lower foreground (y=72%-90%) sits the dark charcoal-wood
+    tabletop edge clearly showing the pure white milk mug (left), woven croissant basket (center-left), confiscated 8.56x5.4cm
+    flat silver keycard right beside the basket (center-right y=75%-81%), and dark charcoal coffee mug edge (far right).
+    Standing behind the table on SCREEN-RIGHT (x=46%-94%, head crown cleanly at y=13%-19%) is 178cm Male Rover facing
+    front-left with a warm fond gaze: CRITICAL ARM LOCK — his inner anatomical RIGHT arm (toward Aemeath on left) has
+    a casually rolled matte charcoal sleeve with pale-grey cuff showing BARE SKIN with STRICTLY ZERO WHITE BANDAGE; his
+    outer anatomical LEFT wrist (on right foreground) is neatly wrapped in narrow white cloth wrist-wrap & purple-crystal
+    cord bracelet with clean natural BARE left hand (ZERO combat glove!); gold chest dog-tag centered. On SCREEN-LEFT
+    (x=6%-52%, head crown rising into y=22%-26% / ponytail y=20%- 24%, TRUE 15cm half-head shorter than Rover!), 163cm
+    Aemeath springs briskly to her feet beside him with radiant delight. ANTI-TELEPORT END-FRAME RULE: at exact trimmed
+    cut end, Aemeath stands lightly beside him with hands drawn cleanly at her chest — NEVER linking his arm yet!'
+  prop_state: Lower tabletop edge permanently locks FOUR props (white milk mug + croissant basket + flat silver keycard
+    + dark charcoal coffee mug); Aemeath rises cleanly to standing beside Rover without linking his arm yet; ALL lamps
+    OFF.
+  acceptance_criteria:
+  - 9:16 竖屏窗前并立 15cm 半头差锁：冷雾灰纱帘落地窗晨光逆光下，右侧 178cm 漂泊者（发顶 y≈13%–19%）与左侧轻快起身的 163cm 爱弥斯（发顶 y≈22%–26%、马尾顶 y≈20%–24%）精准呈现真实
+    15cm 半头差，零空旷房间。
+  - 漂泊者左右臂与画底银卡锁：漂泊者靠左内侧右臂卷袖100% 裸肤无绷带自然裸右臂、靠右外侧左小臂仅左腕缠窄白护腕+紫晶细链、温暖自然裸手（零黑皮手套）；画底深炭木桌沿清晰露出白杯、面包篮与平躺银色门卡（灯具全关）。
+  - 尾帧链切点反瞬移硬红线（Phase 5 必审）：精确切点尾帧处爱弥斯刚在漂泊者左侧站定、双手收于胸前，严禁提前挽臂！
+  continuity_refs:
+  - s14
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Bright native 9:16 vertical waist-up standing medium two-shot matching s14 and the attached apt_dining_v
+    window_table_v plate (50mm shallow depth of field, tall luminous south cool mist- grey sheer curtains and 5800K morning
+    sunlight filling background, ALL indoor lamps 100% OFF): across lower foreground (y=72%-90%) sits the matte dark charcoal-wood
+    tabletop edge clearly holding the pure white ceramic milk mug (left), woven croissant bread basket (center-left),
+    confiscated credit-card-sized (8.56x5.4cm) brushed silver keycard lying flat right beside the basket (center-right
+    y=75%-81%), and dark charcoal coffee mug edge (far right), zero vase or plants. Standing behind the table on SCREEN-RIGHT
+    (x=46%-94%, head crown cleanly at y=13%-19%) is 178cm Male Rover facing front-left with a warm fond look — STRICT
+    ARM LOCK: his inner anatomical RIGHT arm (toward Aemeath on left) has casually rolled matte charcoal sleeve with pale-grey
+    cuff showing bare skin with STRICTLY ZERO white bandage; his outer anatomical LEFT wrist (on right foreground) is
+    neatly wrapped in narrow white cloth wrist-wrap & purple-crystal cord bracelet with clean natural BARE left hand (ZERO
+    combat glove!); gold rectangular chest dog-tag centered. On SCREEN-LEFT (x=6%-52%), 163cm Aemeath (ponytail crown
+    y=20%-24%, true 15cm half- head shorter than Rover, delicate slender luminous cyan vertical ponytail halo-arc) presses
+    briskly off the table edge rising joyfully onto her feet beside him, hands cleanly apart from Rover and NOT touching
+    his arm yet. Facial grooming & blush lock: warm cheerful coral-rose anime blush across Aemeath''s upper cheeks (Lv.2).
+    Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced
+    by crisp directional morning sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge
+    knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision
+    (translucent porcelain skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living
+    micro-expressions).'
+  video_prompt: Steady vertical standing medium two-shot with brisk, lively natural timing (zero slow-motion drag). On
+    screen-left, Aemeath springs lightly to her feet with a soft happy breathy giggle, stepping smoothly right beside
+    Male Rover in front of the glowing sheer curtains (her crown reaching 178cm Rover's eyebrow level) and drawing her
+    slender bare hands cleanly in front of her chest WITHOUT linking his arm yet at the end frame; lower tabletop props
+    including the flat silver keycard stay untouched, strictly zero spoken words.
+  sfx_prompt: Brisk light palm press on wooden tabletop, quick wooden chair slide on matte tile, lively skirt rustle and
+    soft happy breathy giggle
+  dialogue: []
+  trim_start: 0.15
+  target_duration: 4.3
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Sweet celebratory closeness (charadb P145 approaching arm-link): Aemeath springs up cheerfully beside
+    tall Rover in bright window backlight, beaming with rosy cheeks and lively swaying ponytail while Rover watches her
+    with a relaxed, openly tender smile.'
+- id: s21
+  act: 'Act 4: 轻快起身挽臂反将'
+  title: 一气呵成挽右臂·甜笑歪头贴肩
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Seamless continuation from s20 exact trimmed cut frame (9:16 vertical standing medium two- shot, Chain
+    #2 Child — STRICTLY ZERO DIALOGUE!): in one brisk continuous affectionate motion without pause, 163cm Aemeath on SCREEN-LEFT
+    glides half a step right, happily wraps both slender bare hands snugly around 178cm Male Rover''s adjacent inner anatomical
+    RIGHT arm (rolled sleeve, BARE SKIN with STRICTLY ZERO WHITE BANDAGE!), and tilts her rose-pink head warmly onto his
+    right shoulder (her left-temple cyan-white feathered clip and left ponytail wing ornament nestling cleanly beside
+    his right shoulder); Rover''s outer anatomical LEFT wrist (neatly wrapped in narrow white cloth wrist-wrap + purple-crystal
+    cord bracelet) with clean natural BARE left hand (ZERO combat glove!) hangs clearly visible on SCREEN-RIGHT foreground;
+    true 15cm half-head height difference and lower tabletop flat silver keycard locked.'
+  prop_state: Aemeath links both slender bare hands snugly around Rover's bare-forearm unbandaged RIGHT arm resting her
+    head against his right shoulder; lower tabletop 4 props unchanged; STRICTLY ZERO dialogue.
+  acceptance_criteria:
+  - 尾帧无缝承接与硬门 0 台词锁：首帧 100% 提取自 s20 精确切点尾帧；本镜严格保持 0 台词纯动作呼吸留白（4.3s 轻快连贯无慢动作卡顿）。
+  - 解剖学挽右臂与外露左绷带锁：左侧爱弥斯横跨半步，珠光白轻纱袖口自然裸手双手欢快紧挽漂泊者内侧【裸肤无白绷带右臂】并歪头甜笑靠上他右肩；漂泊者右侧前景外侧【缠白色绷带左小臂+黑手套】全程清晰外露（严禁左右臂互换！）。
+  - 身高差与画底银卡守恒锁：维持 15cm 半头差与画底桌沿平躺银色门卡、冷雾灰纱帘晨光不变。
+  continuity_refs: []
+  chain_from_prev_last_frame: true
+  chain_frame_mode: trimmed_cut
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: Chained directly from s20 exact trimmed cut frame (no independent keyframe generated in Phase 4).
+  video_prompt: 'Steady vertical standing medium two-shot flowing briskly and seamlessly from s20 (zero slow- motion lag,
+    strictly zero spoken words): 163cm Aemeath on screen-left glides half a step closer, happily wraps both slender bare
+    hands snugly around 178cm Male Rover''s adjacent unbandaged bare-forearm RIGHT arm, and nestles her rose-pink head
+    affectionately against his right shoulder smiling up radiantly; Rover''s outer left-wrist white-wrapped bare anatomical
+    LEFT arm remains clearly visible on screen-right foreground as he relaxes warmly and meets her gaze; lower tabletop
+    flat silver keycard remains untouched.'
+  sfx_prompt: Crisp cheerful rustle of airy cozy off-shoulder fine-gauge ivory-white combed cotton-knit lounge sweater
+    sleeves linking snugly around unbuttoned matte charcoal-black brushed wool-twill casual lounge overshirt arm, soft
+    contented happy breath
+  dialogue: []
+  trim_start: 0.05
+  target_duration: 4.3
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Playful negotiation beat: Rover holds up a calm steady finger with gentle amused solemnity laying
+    down the ground rules, while Aemeath leans in eagerly listening with sparkling twinkling eyes and an irrepressible
+    happy grin.'
+- id: s22
+  act: 'Act 4: 轻快起身挽臂反将'
+  title: 垂眸约法三章·同盖一床被子
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Seamless continuation from s21 exact trimmed cut frame (9:16 vertical standing medium two- shot, Chain
+    #2 Grandchild, very subtle push-in): exact arm-linked shoulder-nestled posture preserved — 163cm Aemeath on SCREEN-LEFT
+    clings snugly with both slender bare hands to 178cm Male Rover''s bare-forearm unbandaged RIGHT arm resting her head
+    against his right shoulder; 178cm Male Rover on SCREEN-RIGHT (outer left-wrist white-wrapped bare anatomical LEFT
+    arm clearly visible on right foreground, gold rectangular chest dog-tag centered) lowers his golden-amber gaze toward
+    her and sets his calm deadpan bedtime rule clearly in Mandarin while Aemeath blinks up attentively.'
+  prop_state: Arm-linked shoulder-nestled posture locked throughout; lower tabletop 4 props unchanged.
+  acceptance_criteria:
+  - 三级尾帧链无缝锁定：首帧 100% 提取自 s21 精确切点尾帧，9:16 竖屏双人挽臂贴肩站姿、冷雾灰纱帘晨光与画底平躺银卡零跳变。
+  - 左右臂与配饰守恒锁：爱弥斯双手紧挽漂泊者无绷带右臂（左太阳穴青白羽夹贴近他右肩侧），漂泊者外侧左腕窄白护腕+自然裸左手稳居右侧前景，正胸金铭牌吊坠清晰。
+  - 口型与表演锁：漂泊者垂眸看向肩畔爱弥斯一本正经立规矩（14 字金句口型自然，无抢拍吞字），爱弥斯仰脸眨眼乖巧倾听。
+  continuity_refs: []
+  chain_from_prev_last_frame: true
+  chain_frame_mode: trimmed_cut
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: Chained directly from s21 exact trimmed cut frame (no independent keyframe generated in Phase 4).
+  video_prompt: 'Very subtle gentle push-in continuing seamlessly from s21: 178cm Male Rover (outer white- bandaged LEFT
+    forearm clearly visible on screen-right, gold chest dog-tag centered, Aemeath clinging snugly to his bare-forearm
+    unbandaged RIGHT arm on screen-left) lowers his golden- amber eyes fondly toward Aemeath resting against his right
+    shoulder and delivers his calm deadpan bedtime rule clearly in Mandarin while Aemeath blinks up at him attentively.'
+  sfx_prompt: Subtle soft cloth shift as she stays nestled warmly against his jacket shoulder
+  dialogue:
+  - speaker: rover_home
+    text: 不过只准盖同一条被子，不许乱动
+    emotion: calm, deadpan affectionate rule-setting tone, warm steady baritone hiding a tiny fond smile
+  trim_start: 0.05
+  target_duration: 5.5
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Living mischievous comeback: Aemeath nods enthusiastically with exaggerated innocence, eyes curving
+    into sly sparkling crescents and one corner of her glistening mouth curling into a cheeky ''definitely going to break
+    that rule'' smirk.'
+- id: s23
+  act: 'Act 4: 轻快起身挽臂反将'
+  title: 歪头狡黠反将·俏皮拉长尾音
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 tight close-up favoring 163cm Aemeath nestled against Male Rover''s right shoulder
+    against creamy 5800K sunlit cool mist-grey sheer-curtain bokeh (ALL lamps 100% OFF): Aemeath fills SCREEN-LEFT/CENTER
+    (high rose-pink ponytail crown cleanly at y=12%-18%, delicate slender luminous cyan vertical ponytail halo-arc; small
+    cyan-white feathered clip strictly on her left temple right beside Rover''s shoulder, glowing wing ornament on left
+    side of ponytail, glowing cyan heart mark centered on upper chest); on SCREEN-RIGHT appears Male Rover''s unbuttoned
+    matte charcoal-black brushed wool-twill casual lounge overshirt right shoulder, gold dog-tag edge, and the upper portion
+    of his bare-forearm UNBANDAGED anatomical RIGHT arm (STRICTLY ZERO white bandage!) tightly hugged by both of Aemeath''s
+    slender bare hands; cheeky head tilt, rosy cheeks, and sparkling playful wink looking up-right.'
+  prop_state: Aemeath hugs Rover's bare-forearm unbandaged RIGHT arm snugly with both slender bare hands and finishes
+    with a delighted extra snug squeeze so there is zero static dead air.
+  acceptance_criteria:
+  - 9:16 竖屏狡黠眨眼大特写锁：窗前冷雾灰纱帘 5800K 晨光奶油虚化背景（灯具全关），爱弥斯近景大特写稳居画面中左（马尾顶 y≈12%–18% 零削顶），歪头眨眼甜萌反将感染力拉满。
+  - 挽右臂非对称细节锁：右侧带出漂泊者哑光炭黑极简开领便装右肩与被自然裸手双手紧挽的【无白绷带右臂局部】；爱弥斯左太阳穴青白羽夹、马尾左羽翼饰与胸口青蓝心形声痕严正无镜像。
+  - 尾端防呆滞锁：说完 7 字金句后顺势得意轻蹭/收紧手臂，消除尾端静态发呆。
+  continuity_refs:
+  - s20
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Intimate native 9:16 vertical close-up favoring 163cm Aemeath nestled against Male Rover''s right
+    shoulder matching s20 and the attached apt_dining_v window_table_v lighting (85mm creamy bokeh of glowing south cool
+    mist-grey sheer curtains and 5800K morning sunbeams behind, ALL indoor lamps 100% OFF): on SCREEN-LEFT/CENTER fills
+    163cm Aemeath (high rose-pink ponytail crown cleanly inside y=12%-18%, delicate slender luminous cyan vertical ponytail
+    halo-arc; small cyan-white feathered hair clip strictly on her left temple near Rover''s shoulder, glowing wing ornament
+    on left side of ponytail, glowing cyan chest heart mark) hugging Male Rover''s charcoal-black right shoulder and bare-
+    forearm UNBANDAGED anatomical RIGHT arm (strictly ZERO white bandage!) visible on SCREEN-RIGHT with both slender bare
+    hands; Aemeath tilts her head cheekily with rosy cheeks and a sparkling mischievous wink looking up-right at him.
+    Facial grooming & blush lock: warm cheerful coral-rose anime blush across upper cheeks (Lv.2). Unreal Engine 5 theatrical
+    Wuthering Waves cinematic 3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning
+    sunlight, glowing backlit optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill
+    fabrics with backlit cloth fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain
+    skin, crisp bang light patches, crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Intimate vertical portrait close-up. Hugging Male Rover's unbandaged right arm snugly on screen-right,
+    Aemeath tilts her head with a cheeky sparkling grin, winks playfully up at him as she draws out her sweet teasing
+    reply on the final syllable, and immediately gives his arm a delighted snug squeeze so there is zero static dead air.
+  sfx_prompt: Light playful shift of slender bare hands hugging his jacket arm tighter, tiny cheerful giggle breath
+  dialogue:
+  - speaker: aemeath_home
+    text: 那我可不保证哦～
+    emotion: cheeky, sweet playful teasing drawl on the final syllable, sparkling mischievous girl charm
+  trim_start: 0.15
+  target_duration: 4.7
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Iconic affectionate triumph (charadb P145 locked arms): Aemeath hugs Rover''s right arm snugly against
+    her soft ivory knit shoulder, tilting her head with a playful wink and cheeky asymmetrical grin — finishing with a
+    tiny split-second mischievous lip-press/lip-corner lick full of living idol-girl vitality!'
+- id: s24
+  act: 'Act 4: 轻快起身挽臂反将'
+  title: 无奈失笑兜底·温柔催吃早餐
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: close_up
+  characters:
+  - rover_home
+  - aemeath_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Intimate vertical 9:16 tight close-up favoring 178cm Male Rover against luminous 5800K south cool mist-grey
+    sheer-curtain bokeh (STRICTLY window_table_v sheer curtains behind — NEVER west_wall_v solid wall!, ALL lamps 100%
+    OFF): Male Rover fills SCREEN-CENTER/RIGHT (head crown cleanly inside y=12%-18%, messy jet-black short hair, small
+    black stud earrings, gold rectangular chest dog-tag centered) looking down fondly with a genuine warm helpless smile;
+    in lower SCREEN-LEFT foreground appears beaming Aemeath''s rose-pink head and left-temple cyan- white feathered clip
+    leaning happily against his unbandaged right arm. CRITICAL FOREGROUND ARM LOCK: Rover''s outer anatomical LEFT wrist
+    (neatly wrapped in narrow white cloth wrist-wrap + purple-crystal cord bracelet) with clean natural BARE left hand
+    (ZERO combat gloves!) lifts naturally in lower-right foreground as his warm bare forefinger gives a gentle affectionate
+    air-tap gesture toward her nose.'
+  prop_state: Standing arm-linked posture preserved before glowing south sheer curtains; Rover's white- bandaged outer
+    LEFT forearm + black glove clearly raised in right foreground for affectionate air-tap.
+  acceptance_criteria:
+  - 9:16 竖屏宠溺失笑特写与机位锁：必须锁死南向冷雾灰纱帘 5800K 晨光背景（严禁串台到无窗西实墙！灯具全关）；漂泊者发顶稳居 y≈12%–18%，左下前景带出靠肩甜笑的爱弥斯粉发顶与左太阳穴青白羽夹。
+  - 前景白绷带左手虚点锁：漂泊者内侧右臂继续被爱弥斯挽住（无白绷带），画面右侧前景外侧【左腕窄白护腕+自然裸左手（彻底去黑皮手套）】自然抬起，食指隔空轻点鼻尖方向，正胸金铭牌吊坠与双耳黑耳钉清晰。
+  continuity_refs:
+  - s20
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Intimate native 9:16 vertical close-up favoring 178cm Male Rover matching s20 and the attached apt_dining_v
+    window_table_v lighting strictly against glowing creamy bokeh of tall south cool mist-grey sheer curtains and 5800K
+    morning sunlight behind (STRICTLY NO solid west wall!, ALL indoor lamps 100% OFF): Male Rover fills SCREEN-CENTER/RIGHT
+    (head crown cleanly at y=12%-18%, messy jet-black short hair, small black stud earrings, gold rectangular dog-tag
+    centered on chest) looking down with helplessly fond warm golden-amber eyes and a genuine gentle smile; in lower SCREEN-LEFT
+    foreground appears beaming Aemeath''s rose-pink hair and left-temple cyan- white feathered clip nestled happily against
+    his unbandaged right arm; in SCREEN-RIGHT foreground, Rover raises his outer anatomical LEFT wrist (neatly wrapped
+    in narrow white cloth wrist-wrap + purple-crystal cord bracelet) with clean natural BARE left hand (ZERO combat gloves!)
+    poised for a gentle fond air-tap toward her nose. Unreal Engine 5 theatrical Wuthering Waves cinematic 3D anime film
+    frame: moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit optical bloom
+    & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth fuzz (zero plastic
+    shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches, crystalline
+    jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Intimate vertical portrait close-up against glowing south sheer curtains. Male Rover lets out a quiet
+    helplessly fond chuckle, shakes his head slightly with a genuine warm smile, gives a gentle affectionate air-tap gesture
+    toward her nose with his warm natural bare left forefinger (neat white wrist-wrap on left wrist), and speaks warmly
+    while Aemeath beams happily against his shoulder.
+  sfx_prompt: Quiet warm exhale of a soft fond chuckle, faint rustle of unbuttoned matte charcoal-black brushed wool-twill
+    casual lounge overshirt sleeve
+  dialogue:
+  - speaker: rover_home
+    text: 拿你没办法，先吃早餐吧
+    emotion: helpless, deeply fond soft chuckle warming into calm everyday tenderness
+  trim_start: 0.15
+  target_duration: 5.0
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'Warm quiet indulgence (charadb P149 gentle cheek/nose poke): Rover gazes down softly and reaches
+    his bare index finger to lightly tap the tip of Aemeath''s nose/cheek, lingering half a beat with genuine warmth as
+    Aemeath scrunches her nose slightly in giggling delight.'
+- id: s25
+  act: 'Act 4: 轻快起身挽臂反将'
+  title: 晨光桌角余韵·被遗忘的万能门卡
+  scene: apt_dining_v
+  scene_angle: window_table_v
+  shot_size: medium
+  characters:
+  - aemeath_home
+  - rover_home
+  generation_mode: frames_to_video
+  blocking_axis: 'Serene native 9:16 vertical hero finale medium two-shot matching apt_dining_v window_table_v and s20
+    (STRICTLY ZERO DIALOGUE! NO empty wide walls — intimate vertical composition uniting both emotional finale AND forgotten
+    keycard payoff in one breathtaking frame!): across lower- third foreground (y=68%-88%) in crisp golden-cool 5800K
+    morning sunlight lies the matte dark charcoal-wood dining tabletop displaying ALL FOUR final props cleanly: left pure
+    white ceramic milk mug, center-left woven croissant bread basket, center-right the forgotten credit-card- sized (8.56x5.4cm)
+    brushed silver master keycard lying flat catching soft morning window glint, and right deep charcoal-grey matte ceramic
+    coffee mug (strictly zero flower vase or plants!). Standing behind the sunlit table against tall glowing cool mist-grey
+    sheer curtains swaying faintly in morning breeze (ALL indoor lamps 100% OFF): 163cm Aemeath on SCREEN-LEFT (ponytail
+    crown y=22%-26%, delicate slender luminous cyan vertical ponytail halo-arc) warmly links her slender bare hands around
+    178cm Male Rover''s (SCREEN-RIGHT, crown y=14%-19%, true 15cm half-head taller) bare-forearm unbandaged RIGHT arm
+    while Rover''s outer left-wrist white-wrapped bare LEFT arm stays clearly visible on right, both sharing a quiet affectionate
+    smile as they prepare to sit down for breakfast.'
+  prop_state: Final tabletop state locked to FOUR props (pure white ceramic milk mug + woven croissant bread basket +
+    forgotten flat silver master keycard gleaming softly in morning sunlight + deep charcoal-grey coffee mug), zero flower
+    vase or plants, ALL indoor lamps 100% OFF, STRICTLY ZERO dialogue.
+  acceptance_criteria:
+  - 9:16 竖屏双焦点收束名场面锁：严守 0 台词留白；上方南向冷雾灰纱帘 5800K 晨光里双人挽臂相视浅笑（真实 15cm 半头差，漂泊者右内裸臂被挽、左外白绷带清晰），下方深炭木桌面清晰同框呈现 4 件套【白牛奶杯 + 牛角包篮
+    + 被彻底遗忘平躺反射晨光的银色门卡 + 深灰咖啡杯】，零花瓶绿植、全屋灯具全关。
+  - 竖屏底部字幕安全余韵锁：整体画面干净克制无杂物，最后缓慢微拉轻呼应全片“秘密武器再也派不上用场”的温暖主题。
+  continuity_refs:
+  - s20
+  chain_from_prev_last_frame: false
+  transition_in: cut
+  transition_duration: 0.0
+  keyframe_prompt: 'Serene native 9:16 vertical cinematic finale medium two-shot matching s20 and the attached apt_dining_v
+    window_table_v plate (50mm shallow depth of field, tall south panoramic windows with luminous cool mist-grey sheer
+    curtains glowing with crisp 5800K morning sunlight and dreamy misty futuristic academy-city skyline bokeh behind,
+    ALL indoor lamps 100% OFF, zero empty wide walls): across lower third (y=68%-88%) sits the sunlit matte dark charcoal-wood
+    dining tabletop displaying ALL FOUR final props clearly — pure white ceramic handled milk mug (left), woven croissant
+    bread basket (center-left), the forgotten credit-card-sized (8.56x5.4cm) brushed silver master keycard lying flat
+    right beside the basket catching morning sunlight, and deep charcoal-grey matte ceramic coffee mug (right), strictly
+    zero flower vase or plants. Standing together behind the sunlit table in front of the glowing sheer curtains: 163cm
+    Aemeath on SCREEN-LEFT (ponytail crown y=22%-26%, delicate slender luminous cyan vertical ponytail halo-arc) warmly
+    links both white- gloved hands around 178cm Male Rover''s (SCREEN-RIGHT, head crown y=14%-19%, true 15cm half- head
+    taller) bare-forearm unbandaged RIGHT arm while Rover''s outer left-wrist white-wrapped bare LEFT arm remains clearly
+    visible on screen-right, both exchanging a quiet, tender morning smile. Facial grooming & blush lock: warm cheerful
+    coral-rose anime blush across Aemeath''s upper cheeks (Lv.2). Unreal Engine 5 theatrical Wuthering Waves cinematic
+    3D anime film frame: moody underexposed interior shadows sliced by crisp directional morning sunlight, glowing backlit
+    optical bloom & floating dust motes, tactile matte fine-gauge knit & brushed wool-twill fabrics with backlit cloth
+    fuzz (zero plastic shine), and Day 2 razor-sharp facial precision (translucent porcelain skin, crisp bang light patches,
+    crystalline jewel eyes, moist lip catchlights, authentic living micro-expressions).'
+  video_prompt: Very slow, serene vertical cinematic pull-back with subtle focus breath across the sunlit dark charcoal-wood
+    tabletop featuring the pure white milk mug, woven croissant basket, forgotten flat silver keycard gleaming softly
+    in morning light, and dark grey coffee mug; behind the table before the glowing south sheer curtains swaying faintly
+    in the morning breeze, Aemeath and Male Rover share a warm fond smile and gently turn toward their chairs to sit down
+    for breakfast, strictly zero spoken words.
+  sfx_prompt: Gentle morning breeze brushing sheer window curtain, soft quiet footsteps beside wooden dining table, peaceful
+    sunlit room tone
+  dialogue: []
+  trim_start: 0.15
+  target_duration: 5.5
+  mute_native_audio: false
+  extra_ingredients: []
+  performance_notes: 'High-sweetness sunlit finale: Aemeath beams triumphantly beside the silver card resting flat on
+    the table, tilting her head with sparkling starry eyes, rosy glow, and a playful cheeky wink as warm morning dust
+    motes drift across both of them.'

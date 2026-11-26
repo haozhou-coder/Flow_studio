@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Flow Film Studio A5 Forensic QC Report",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "target_type",
+    "target_id",
+    "inspected_artifact",
+    "overall_verdict",
+    "summary",
+    "items"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "5.0"
+    },
+    "target_type": {
+      "type": "string",
+      "enum": ["canon_card", "plates_batch", "keyframes_batch", "video_strips", "asset_curation"]
+    },
+    "target_id": {
+      "type": "string",
+      "description": "Character tag (e.g. lynae_canon_v01) or episode batch id (e.g. day03_batchA)"
+    },
+    "inspected_artifact": {
+      "type": "string",
+      "description": "Absolute path to the single compact <=220KB JPEG inspected"
+    },
+    "overall_verdict": {
+      "type": "string",
+      "enum": ["PASS", "NG"]
+    },
+    "soul_score_10": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 10,
+      "description": "Canon card soul & craftsmanship score out of 10. PASS requires >= 8.8 and 0 blockers."
+    },
+    "soul_veto_triggered": {
+      "type": "boolean",
+      "description": "True if aura, proportions, color temp, or rendering lag behind official 3D canon (caps score <= 7.4)."
+    },
+    "ruler_measurements": {
+      "type": ["object", "null"],
+      "properties": {
+        "head_body_ratio": { "type": "string" },
+        "lower_limb_ratio_pct": { "type": "string" },
+        "crown_y_pct": { "type": "string" },
+        "chin_y_pct": { "type": "string" },
+        "crotch_or_hem_y_pct": { "type": "string" },
+        "knee_y_pct": { "type": "string" },
+        "sole_y_pct": { "type": "string" },
+        "alignment_verdict": { "type": "string" }
+      }
+    },
+    "summary": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["item_id", "verdict", "defects", "pose_leakage_detected", "non_blocking_minor_notes"],
+        "properties": {
+          "item_id": { "type": "string" },
+          "verdict": { "type": "string", "enum": ["PASS", "NG"] },
+          "pose_leakage_detected": { "type": "boolean" },
+          "asymmetry_verified": { "type": "boolean" },
+          "defects": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["severity", "category", "evidence", "root_cause_hint"],
+              "properties": {
+                "severity": { "type": "string", "enum": ["blocker", "major", "minor"] },
+                "category": {
+                  "type": "string",
+                  "enum": [
+                    "soul_aura",
+                    "proportions_ruler",
+                    "asymmetry_mirror",
+                    "costume_fidelity",
+                    "micro_texture_lineart",
+                    "lighting_color_temp",
+                    "anatomy_hands",
+                    "spatial_physics",
+                    "prop_continuity",
+                    "pose_leakage",
+                    "cut_point_chain"
+                  ]
+                },
+                "coordinate_hint": { "type": "string" },
+                "evidence": { "type": "string" },
+                "root_cause_hint": { "type": "string" }
+              }
+            }
+          },
+          "non_blocking_minor_notes": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

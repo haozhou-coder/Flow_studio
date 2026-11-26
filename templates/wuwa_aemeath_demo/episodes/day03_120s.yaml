@@ -1,0 +1,1307 @@
+# 《Day 3｜爱弥斯掏出秘密武器准备破门，结果……（120s 完整版）》防穿帮分镜脚本
+# 剧组版本：Phase 2 摄影组编译定稿（唯一真值：episodes/day03_120s_script.md 含总导演 7 处终审精修）
+# 规格：4 幕 · 25 镜 · 原始总长 120.0s（扣减 s10 跨场叠化 0.4s 后成片净长 119.6s）· 2 场景 8 机位无人空景底图
+# 资产与成本：8 张无人空景底图 (0 点数) + 22 张独立关键帧 (0 点数) + 25 镜 720p 视频 (~600 点数定剪)
+
+episode_id: "day03_120s"
+title: "Day 3｜爱弥斯掏出秘密武器准备破门，结果……（120s 完整版）"
+series_config: "../series.yaml"
+logline: >-
+  连续两天被锁在卧室门外的爱弥斯，大清早请来外援琳奈送上“星炬预科特调万能门卡”并在玄关偷偷实测，
+  不料被漂泊者当场抓包、餐桌缴械，最终却在漂泊者一句温柔反问中破防反杀，迎来脸红心跳的同被约法三章。
+hook_note: >-
+  四幕递进轻喜剧高甜结构（外援密谋 → 实测抓包 → 温柔缴械 → 起身反杀）：补齐 Day 2 神秘电话后琳奈实体送卡与玄关刷锁被抓包的喜剧前因，
+  原味保留旧版 9 句经典高甜金句，以 s09 转身 / s14 迈步 / s17 俯身 / s20 推椅起身四处物理过渡镜与 s15/s21/s22 三处精准尾帧链实现零瞬移、零镜像。
+target_duration_sec: 120
+
+continuity_rules:
+  - "全员锁定常态造型（aemeath / rover / lynae）与实体同框模式，严禁混穿学院校服或 OOC 称呼。"
+  - "玄关场（s01~s09）摄影机恒定位于南侧机位区：Act 1 爱弥斯恒定 SCREEN-LEFT 朝右、琳奈恒定 SCREEN-RIGHT 朝左；Act 2 s08~s09 漂泊者 SCREEN-LEFT 朝右、爱弥斯在 SCREEN-RIGHT 当镜向左转身。"
+  - "餐桌场（s10~s25）180° 轴线零越轴：爱弥斯恒定 SCREEN-LEFT 视线朝右，漂泊者恒定 SCREEN-RIGHT 视线朝左（全景/中景锁定 three-quarter front view angled toward screen-left）；挂画灰墙与落地灯恒在左侧，高挑落地窗与冷灰纱帘恒在后景偏右。"
+  - "三大角色解剖学非对称外观绝对锁定：爱弥斯左太阳穴青白羽毛发夹与高马尾左侧羽翼饰（严禁水平悬浮光环）；漂泊者左小臂缠白绷带配黑战术手套（与官方 3D 立绘一致）、右小臂卷袖裸露严禁白绷带；琳奈左太阳穴小银骷髅夹与左耳青色四角星耳环。"
+  - "四大受控道具全程守恒：① 银色发光万能门卡 s03 出袋 → s04 交接爱弥斯 → s07 刷锁 → s09~s12 藏匿 → s13~s14 高举 → s15 漂泊者右手抽走并当镜平放桌面面包篮右侧 → s16~s25 静置桌面；② 粉色泡泡糖与涂鸦手提袋随 s06 关门彻底退场；③ 智能门锁仅 s07 亮青蓝扫描环与星芒，s09 起恢复暗态闭合；④ 餐桌仅单只米灰陶瓷杯与藤编面包篮，严禁花瓶绿植及拿杯喝水。"
+  - "体态物理过渡与尾帧链锁死：s09 当镜转身、s14 迈步停步且右手距卡 15cm 不提前触卡、s15 二段式无交叉抽卡落桌+摸头、s17 缓缓俯身拉平视高、s20 撑桌推椅起身站直且不提前挽臂、s21 挽臂贴肩闭眼收束直连 s22；仅 s15/s21/s22 启用 chain_from_prev_last_frame=true (trimmed_cut)，且严禁在 continuity_refs 中引用尾帧链镜头。"
+  - "原生音频纯净度红线：25 镜 sfx_prompt 与 23 句 emotion 严禁出现 music/soundtrack/melody/singing/chime/shimmer 等词，仅保留纯动作拟音与室内环境底噪，统一交由后期 compose 挂载 BGM 并启用人声闪避。"
+
+crew_notes:
+  director_signoff: >-
+    STATUS: APPROVED FOR PRODUCTION（总导演终审签发，7 处精修已 100% 落盘：1. s14→s15→s16 二段式无交叉抽卡落桌摸头；
+    2. s10 台词精修呼应叠化时间感；3. s14 台词修正为门口偷偷试卡；4. s03/s13 统一万能门卡口语命名；
+    5. s10/s14/s20/s21/s25 锁死漂泊者 3/4 正侧左右臂与 s05 眨左眼/s09 转身左鬓前景/s12 单眉微挑；
+    6. s20→s21→s22 尾帧收束边界；7. s06/s07/s23 音效与情绪词极致去敏）。
+  screenwriter_signoff: >-
+    25 镜 120.0s（扣减 s10 0.4s 叠化后净长 119.6s），23 句单人中文对白（纯汉字 7~14 字 / 含标点 8~15 字）+ 2 镜留白（s21、s25），
+    9 句旧版经典金句一字不差保留，对标原版中配王雅欣 / 马洋 / 朱婧声线气口。
+  cinematography_compile: >-
+    Phase 2 摄影组防穿帮编译完成：已扩充 series.yaml 至 2 场景 8 机位无人空景底图（严禁复用带穿帮背影与花瓶的旧 scene_dining.png），
+    全片 22 张独立关键帧 + 3 处 trimmed_cut 尾帧链（s15/s21/s22，trim_start=0.05s），Phase 4 默认按 series.yaml 720p 省点数定剪。
+  phase5_4k_candidates: "s03,s11,s13,s15,s18,s19,s22,s23"
+
+shots:
+  # ============================================================================
+  # 第一幕｜Act 1：外援驾到·玄关密谋（s01 ~ s06｜0.0s ~ 28.0s｜共 6 镜｜28.0s）
+  # ============================================================================
+
+  - id: "s01"
+    act: "Act 1: 外援驾到·玄关密谋"
+    title: "外援清晨上门"
+    scene: "apartment_door"
+    scene_angle: "entry_wide"
+    characters: ["aemeath", "lynae"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side entryway master axis: minimalist slate-grey wall and clear-top shoe
+      cabinet on SCREEN-LEFT, dark walnut wood front door on SCREEN-RIGHT (hinges on far right edge,
+      smart lock on left edge of door leaf). Aemeath (standing) on SCREEN-LEFT inside entryway facing
+      SCREEN-RIGHT toward the door gap (left-temple cyan-white feathered clip and left ponytail wing
+      ornament on her far/inner side); Lynae (standing) in the 25cm ajar doorway gap on SCREEN-RIGHT
+      facing SCREEN-LEFT (left-temple silver skull clip and left-ear glowing cyan star earring facing
+      camera foreground).
+    prop_state: >-
+      Door ajar ~25cm with black-glass smart-lock screen in dim standby; silver smart keycard hidden
+      inside Lynae's mini holographic graffiti-sticker tote bag held in her left hand; Lynae starts
+      blowing a small translucent pink bubblegum bubble then pops it back in to speak; Aemeath's
+      white-gloved hands rest lightly on the inner door edge.
+    continuity_refs: []
+    chain_from_prev_last_frame: false
+    transition_in: "fade_black"
+    transition_duration: 0.35
+    keyframe_prompt: >-
+      Wide cinematic 3D-NPR UE5 cutscene establishing two-shot in modern slate-grey apartment entryway:
+      Aemeath standing on screen-left inside the room, cautiously pulling open the dark walnut wood
+      front door on screen-right by a 25cm gap; Lynae standing in the brightly lit exterior hallway
+      gap on screen-right facing screen-left, tiny silver skull hairpin on her left temple and glowing
+      cyan four-point star earring on her left ear clearly visible on the camera-facing foreground
+      side, left hand holding a white-and-mint holographic mini streetwear tote bag with a street
+      graffiti sticker, blowing a small translucent pink bubblegum bubble; minimalist shoe cabinet on
+      far left, brushed brass smart-lock panel in dim standby, crisp cool-neutral morning light.
+    video_prompt: >-
+      Subtle slow cinematic push-in. Lynae in the lit doorway gap on screen-right pops her small pink
+      bubblegum bubble cleanly back in with a breezy confident grin and waves her right hand briskly
+      toward Aemeath on screen-left while holding her mini graffiti tote bag in her left hand; inside
+      the doorway on screen-left, Aemeath's starry golden-amber eyes light up eagerly as she welcomes
+      her rescue ally.
+    sfx_prompt: >-
+      Soft wooden door creak opening slightly, tiny bubblegum pop, light streetwear jacket rustle,
+      quiet morning hallway room tone
+    dialogue:
+      - speaker: "lynae"
+        text: "早啊爱弥斯，救援物资准时送达！"
+        emotion: "breezy, upbeat, streetwise confident greeting"
+    trim_start: 0.2
+    target_duration: 4.5
+    mute_native_audio: false
+
+  - id: "s02"
+    act: "Act 1: 外援驾到·玄关密谋"
+    title: "爱弥斯心虚诉苦"
+    scene: "apartment_door"
+    scene_angle: "entry_reverse"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side entryway reverse-angle looking toward interior hallway on SCREEN-LEFT
+      (shoe cabinet against back-left wall, diagonal morning daylight from dining room on far left).
+      Aemeath (standing) positioned SCREEN-LEFT-CENTER angled toward SCREEN-RIGHT (off-screen Lynae),
+      glancing briefly back toward SCREEN-LEFT interior hallway then turning right again; cyan-white
+      feathered hair clip strictly on her left temple (inner right profile), glowing cyan heart mark
+      centered on upper chest, tiny gold star emblem on left bodice cup.
+    prop_state: >-
+      Aemeath's white-gloved hands empty and pressed together pleadingly beneath her chin (keycard
+      not handed over yet); minimalist shoe cabinet top completely clean and empty behind her.
+    continuity_refs: ["s01"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Medium close-up reverse-angle 3D-NPR UE5 cutscene shot inside modern slate-grey apartment
+      entryway: Aemeath standing on screen-left angled toward screen-right, pressing both empty
+      white-gloved hands together pleadingly beneath her chin with an adorably aggrieved look, small
+      cyan-white feathered clip strictly on her left temple and glowing cyan heart resonance mark
+      centered on upper chest, minimalist dark-wood shoe cabinet and sunlit interior hallway softly
+      blurred on far screen-left.
+    video_prompt: >-
+      Steady cinematic medium close-up with gentle breathing realism. Aemeath glances furtively over
+      her shoulder toward the sunlit interior hallway on screen-left for a split second to check if
+      the coast is clear, then turns right back toward screen-right whispering with adorably puffed
+      cheeks and expressive starry golden-amber eyes as her high rose-pink ponytail sways lightly.
+    sfx_prompt: >-
+      Soft hushed shushing breath, delicate white glove fabric rub, quiet indoor apartment ambience
+    dialogue:
+      - speaker: "aemeath"
+        text: "嘘，漂泊者都把我锁门外两天啦！"
+        emotion: "hushed, cute pleading whisper, slightly aggrieved playful tone"
+    trim_start: 0.2
+    target_duration: 4.5
+    mute_native_audio: false
+
+  - id: "s03"
+    act: "Act 1: 外援驾到·玄关密谋"
+    title: "琳奈掏出秘密武器"
+    scene: "apartment_door"
+    scene_angle: "door_threshold"
+    characters: ["lynae"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side entryway looking toward ajar dark walnut front door on SCREEN-RIGHT;
+      blurred dark wood door edge and brushed brass smart-lock side frame left-foreground. Lynae
+      (standing) in lit exterior hallway gap on SCREEN-RIGHT facing SCREEN-LEFT toward off-screen
+      Aemeath; tiny silver skull hairpin on her left temple, glowing cyan four-point star dangle
+      earring on her left ear, and thin left side braid all prominently on the camera-facing
+      foreground side.
+    prop_state: >-
+      First reveal of the credit-card-sized brushed metallic-silver smart keycard with faint cyan
+      glowing circuit trim: Lynae holds her mini graffiti-sticker tote bag in her left hand at waist
+      height and smoothly draws the silver smart keycard out between two fingers of her right hand
+      to chest height; bubblegum tucked away while speaking; smart lock on door edge in dim standby.
+    continuity_refs: ["s01"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Medium close-up 3D-NPR UE5 cutscene shot looking from inside slate-grey entryway toward the
+      slightly ajar dark walnut wood front door on screen-right: Lynae standing in the lit doorway
+      gap facing screen-left with a confident raised eyebrow, tiny silver skull hairpin on her left
+      temple and glowing cyan four-point star earring on her left ear clearly on the camera-facing
+      foreground side, left hand holding her mini white-and-mint graffiti-sticker tote bag while her
+      right hand draws out a credit-card-sized brushed metallic-silver smart keycard with delicate
+      cyan glowing circuit trim along its edges.
+    video_prompt: >-
+      Subtle cinematic push-in medium close-up. Lynae smoothly pulls the gleaming brushed-silver
+      smart keycard up to chest height from her mini graffiti tote bag and wiggles it playfully
+      between two fingers toward screen-left with a proud, street-smart grin as crisp cool light
+      glints cleanly along the metallic card surface and cyan circuit edge.
+    sfx_prompt: >-
+      Crisp metallic slide of smart keycard from small bag, faint futuristic electronic hum, subtle
+      jacket rustle
+    dialogue:
+      - speaker: "lynae"
+        text: "拿去，星炬预科特调的万能门卡！"
+        emotion: "proud, snappy, cheeky street-smart confidence"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s04"
+    act: "Act 1: 外援驾到·玄关密谋"
+    title: "万能门卡当面交接"
+    scene: "apartment_door"
+    scene_angle: "entry_wide"
+    characters: ["aemeath", "lynae"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side entryway wide two-shot matching s01: Aemeath (standing) on SCREEN-LEFT
+      facing SCREEN-RIGHT reaching forward with both cupped white-gloved hands; Lynae (standing) in
+      the ajar doorway gap on SCREEN-RIGHT facing SCREEN-LEFT extending her right hand forward to
+      deliver the card (left-ear glowing cyan star earring visible on foreground side).
+    prop_state: >-
+      Ownership handover on camera: the brushed metallic-silver cyan-trimmed smart keycard passes
+      directly from Lynae's right hand into Aemeath's cupped white-gloved hands, where Aemeath
+      cradles it near her chest; Lynae keeps her mini graffiti tote bag in her left hand; door
+      remains ajar ~25cm with smart lock in dim standby.
+    continuity_refs: ["s01", "s03"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Medium-wide 3D-NPR UE5 cutscene two-shot in slate-grey apartment entryway matching s01 layout:
+      Lynae standing in the 25cm ajar dark walnut doorway gap on screen-right (left-ear cyan star
+      earring and left-temple skull clip on camera-facing side, mini graffiti tote bag in left hand)
+      handing the credit-card-sized brushed metallic-silver smart keycard with faint cyan circuit trim
+      into Aemeath's cupped white-gloved hands on screen-left, neat empty shoe cabinet on far left.
+    video_prompt: >-
+      Clean steady cinematic two-shot. Lynae smoothly places the gleaming silver smart keycard into
+      Aemeath's white-gloved palms and pulls her empty right hand back with a cool smirk; Aemeath
+      cradles the card delightedly near her chest as her starry golden-amber eyes sparkle brightly
+      and she beams gratefully toward Lynae on screen-right.
+    sfx_prompt: >-
+      Light metallic card tap onto gloved palm, cheerful tiny gasp, soft clothing movement
+    dialogue:
+      - speaker: "aemeath"
+        text: "哇，不愧是琳奈，这下稳赢啦！"
+        emotion: "bright, bubbly, excited gratefulness"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s05"
+    act: "Act 1: 外援驾到·玄关密谋"
+    title: "察觉动静促狭拱火"
+    scene: "apartment_door"
+    scene_angle: "door_threshold"
+    characters: ["lynae"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side doorway close-up matching s03: Lynae (standing) in the lit doorway gap on
+      SCREEN-RIGHT facing SCREEN-LEFT, weight shifting half a step backward into the exterior hallway;
+      left-temple silver skull hairpin, left-ear cyan star earring, and her camera-facing left eye
+      clearly oriented toward foreground.
+    prop_state: >-
+      Lynae's right hand is now completely empty (card already handed to Aemeath) as she waves
+      playfully; left hand holds her mini graffiti-sticker tote bag; she blows a small translucent
+      pink bubblegum bubble at the opening beat then pops it cleanly back in before speaking.
+    continuity_refs: ["s03"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Solo medium close-up 3D-NPR UE5 cutscene shot matching s03 exact doorway layout and camera
+      angle (strictly ONLY Lynae in frame, zero Aemeath back or shoulder in foreground): dark walnut
+      wood door leaf edge with brushed brass lever handle and dim-standby black-glass smart lock
+      positioned in LEFT-MIDGROUND (x=30-42%, hinges on far right frame), lit exterior apartment
+      hallway gap on SCREEN-RIGHT; Lynae standing in the doorway gap on screen-right facing
+      screen-left with sharp alert violet-blue eyes glancing left past the door edge, blowing a
+      small translucent pink bubblegum bubble at her lips, tiny silver skull clip on her left temple
+      and glowing cyan four-point star earring on her left ear facing camera foreground, left hand
+      holding her mini holographic tote bag at waist height, right hand raised empty in a playful
+      wave.
+    video_prompt: >-
+      Subtle pull-back medium close-up. Sensing a faint sound inside the apartment, Lynae perks up
+      playfully, pops her tiny pink bubble back in, winks her camera-facing left eye cheekily, waves
+      her empty right hand toward screen-left as she delivers her teasing warning, and shifts half a
+      step back into the exterior hallway.
+    sfx_prompt: >-
+      Faint distant indoor footstep, tiny crisp bubblegum pop, light sneaker scuff in hallway
+    dialogue:
+      - speaker: "lynae"
+        text: "屋里有动静，被抓包可别供出我！"
+        emotion: "alert yet cheeky, playful teasing whisper-snappy tone"
+    trim_start: 0.2
+    target_duration: 4.5
+    mute_native_audio: false
+
+  - id: "s06"
+    act: "Act 1: 外援驾到·玄关密谋"
+    title: "潇洒退门合锁留人"
+    scene: "apartment_door"
+    scene_angle: "entry_wide"
+    characters: ["aemeath", "lynae"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side entryway wide shot matching s01/s04: Lynae (standing then exiting) on
+      SCREEN-RIGHT backing smoothly into the hallway and closing the dark walnut front door behind
+      her; Aemeath (standing) on SCREEN-LEFT facing SCREEN-RIGHT, stepping eagerly toward the closed
+      door's smart lock on SCREEN-RIGHT after Lynae exits.
+    prop_state: >-
+      Aemeath grips the brushed metallic-silver smart keycard in her white-gloved right hand; Lynae
+      takes her mini graffiti tote bag and bubblegum completely out of the apartment as she closes
+      the door (zero items left behind); door latches fully shut with smart-lock screen flashing one
+      faint cool-white standby dot.
+    continuity_refs: ["s01", "s04"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Wide 3D-NPR UE5 cutscene shot in modern slate-grey apartment entryway matching s01 and s04:
+      Lynae on screen-right stepping briskly backward out through the ajar dark walnut doorway gap
+      with a breezy wave while holding her mini graffiti tote bag in her left hand; Aemeath standing
+      inside on screen-left facing screen-right holding the gleaming silver smart keycard securely in
+      her white-gloved right hand.
+    video_prompt: >-
+      Steady cinematic wide shot. Speaking briskly before leaving, Lynae finishes waving and smoothly
+      pulls the dark walnut wood front door fully shut from outside with a crisp latch click, exiting
+      the scene completely with her tote bag; alone inside the entryway, Aemeath glances down at the
+      gleaming silver keycard in her right hand with a mischievous grin and turns briskly toward the
+      interior hallway on screen-left to head straight for Rover's bedroom door.
+    sfx_prompt: >-
+      Smooth wooden door closing softly, crisp metallic smart-lock latch click, light eager tiptoeing
+      footsteps heading inward down apartment hallway
+    dialogue:
+      - speaker: "lynae"
+        text: "我先溜咯，祝你破门顺利！"
+        emotion: "brisk, breezy, carefree parting tone"
+    trim_start: 0.2
+    target_duration: 4.5
+    mute_native_audio: false
+
+  # ============================================================================
+  # 第二幕｜Act 2：卧室门外试卡抓包·餐桌炫耀（s07 ~ s13｜28.0s ~ 64.0s｜共 7 镜｜36.0s）
+  # ============================================================================
+
+  - id: "s07"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "卧室门外刷卡实测"
+    scene: "bedroom_corridor"
+    scene_angle: "bedroom_lock_close"
+    shot_size: "close_up"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side close-up in the cool slate-grey interior bedroom corridor (exact same
+      apartment palette & natural-daylight-only exposure as s01-s06 and s10-s25, ALL interior lights
+      OFF) facing SCREEN-RIGHT toward the closed matte cool-ash / dove-grey bedroom door's left edge:
+      black-glass OLED smart-lock touch panel and brushed matte-silver lever handle at
+      SCREEN-CENTER-RIGHT, blurred muted cool slate-grey interior corridor wall on SCREEN-LEFT
+      (strictly ZERO dark walnut front door, strictly ZERO shoe cabinet, strictly ZERO warm yellow
+      ceiling lights). Aemeath (standing and leaning slightly downward/forward to inspect the waist-
+      to-chest height smart lock) at SCREEN-LEFT-CENTER in three-quarter profile facing SCREEN-RIGHT,
+      extending her white-gloved right hand toward the bedroom smart lock.
+    prop_state: >-
+      Aemeath holds the credit-card-sized brushed metallic-silver smart keycard between two
+      white-gloved fingers of her right hand 2cm from the bedroom door's black-glass smart-lock touch
+      panel; the OLED screen illuminates with a glowing cyan circular scan ring and twinkling
+      four-point star icon (~80% progress); the matte cool-ash bedroom door remains firmly closed.
+    acceptance_criteria:
+      - "必须与玄关/餐厅保持 100% 同套公寓极简冷板岩灰装修与自然晨光亮度（室内灯带全关、严禁暖黄奶油风）"
+      - "门扇为哑光浅灰/冷白蜡木现代室内卧室门（与深胡桃木入户防盗门清晰区隔、无玄关鞋柜）"
+      - "智能锁装在卧室门外侧（走廊面）左沿、哑光银色把手在下，黑玻璃屏亮青色扫描环"
+      - "爱弥斯微微俯身靠近门锁刷卡，银色门卡为标准信用卡尺寸，左额小羽饰与高马尾正确无多余光环"
+    continuity_refs: []
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Medium close-up 3D-NPR UE5 cutscene shot in the EXACT SAME cool slate-grey modern apartment
+      interior bedroom corridor (matching the muted cool slate-grey walls, calm natural-daylight-only
+      brightness, and zero-lights-on daytime lighting of the attached plate — strictly ZERO warm
+      yellow ceiling cove lights, ZERO beige/cream walls, ZERO dark walnut front door, ZERO shoe
+      cabinet): closed sleek matte dove-grey minimalist interior bedroom door with slim matte-black
+      trim frame on screen-right, muted cool slate-grey corridor wall with crisp diagonal daylight on
+      screen-left; Aemeath on screen-left in a cute sneaky cat-burglar crouch (bending slightly at the
+      knees and leaning her torso forward to peek closely at the smart lock — keeping her waist/hips
+      aligned cleanly with the silver door handle at mid-lower height and her head crown & high
+      rose-pink ponytail tucked safely well below the top 15% frame border so 2.05:1 cinema letterbox
+      never clips her ponytail!), pinching the credit-card-sized brushed metallic-silver smart keycard
+      in her white-gloved right hand 2cm in front of the sleek black-glass OLED touch panel just above
+      the brushed matte-silver lever handle, the OLED screen illuminating with a glowing cyan circular
+      scan ring and twinkling four-point star icon reflecting softly on her cheek and starry
+      golden-amber eyes.
+    video_prompt: >-
+      Slow cinematic push-in close-up. Outside Male Rover's closed matte dove-grey interior bedroom
+      door in the cool slate-grey natural-daylight corridor (all lights off), Aemeath leans close
+      holding the silver smart keycard steady 2cm before the smart-lock panel on screen-right; the
+      glowing cyan circular scan ring advances to eighty percent with a twinkling star icon, casting
+      cool cyan reflections across her sparkling golden-amber starry eyes as she whispers with geeky,
+      mischievous pride while the bedroom door stays firmly closed.
+    sfx_prompt: >-
+      Clean futuristic smart-lock electronic scan beep, subtle high-tech digital pulse click, quiet
+      interior apartment corridor ambience
+    dialogue:
+      - speaker: "aemeath"
+        text: "嘿嘿，飞行雪绒破门协议，启动！"
+        emotion: "hushed, mischievous, geeky-playful excitement"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s08"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "漂泊者走廊背后抓包"
+    scene: "bedroom_corridor"
+    scene_angle: "corridor_reverse"
+    shot_size: "medium"
+    characters: ["rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side cool slate-grey interior corridor reverse-angle looking toward the
+      matching cool slate-grey sunlit dining room doorway on SCREEN-LEFT (strictly ZERO shoe cabinet,
+      muted cool slate-grey plaster corridor walls, cool-grey tile floor, ALL artificial ceiling
+      lights strictly OFF, lit solely by cool-neutral diagonal morning daylight matching s01-s06 and
+      s10-s25). Tall Male Rover (178cm, standing fully upright in upper-thigh-up medium framing with
+      natural tall architectural proportion) walks calmly from the sunlit dining room on SCREEN-LEFT
+      facing SCREEN-RIGHT toward off-screen Aemeath at his bedroom door; on far right edge the matte
+      dove-grey bedroom door handle sits strictly at Rover's HIP/BELT height (100cm, NEVER at chest
+      height); white cloth forearm bandage strictly ONLY on his farther LEFT forearm/wrist (matching
+      official canon), unbandaged bare skin below rolled jacket sleeve on his camera-near RIGHT
+      forearm above his black glove, hanging gold rectangular dog-tag pendant centered on chest.
+    prop_state: >-
+      Male Rover's hands are completely empty and relaxed at his sides (no mug, no phone); corridor
+      behind him is clean and unobstructed leading back to the matching cool slate-grey sunlit dining
+      room.
+    acceptance_criteria:
+      - "同宅极简冷板岩灰装修 + 白天纯自然光不开灯（色温亮度与玄关/餐厅 100% 和谐统一，严禁暖黄奶油墙或亮灯带）"
+      - "远景左侧可见同套深木餐桌冷灰餐厅门洞，严禁出现玄关鞋柜或深胡桃木入户门"
+      - "男漂泊者 178cm 高挑正常比例：右缘哑光浅灰卧室门把手严格落在漂泊者胯/腰带高度"
+      - "男漂泊者严格仅左小臂缠白绷带+黑手套、右小臂完全光臂+黑手套、胸前狗牌吊坠与双耳黑钉精准"
+    continuity_refs: []
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Tighter waist/mid-thigh-up medium close-up (strictly NO full body and NEVER showing shoes or
+      feet at the bottom edge — deliberately tighter framing than s09 to prevent same-axis jump cut!)
+      3D-NPR UE5 cutscene shot inside the EXACT SAME cool slate-grey modern apartment interior bedroom
+      corridor looking left toward the sunlit open doorway of the matching dark-table dining room
+      (muted cool slate-grey walls, framed monochrome prints, ALL artificial ceiling lights strictly
+      OFF — lit solely by crisp cool-neutral diagonal morning daylight matching the attached plate,
+      strictly ZERO warm yellow lights, ZERO shoe cabinet): Male Rover (178cm tall stature) walking
+      calmly forward at center-left facing three-quarter toward screen-right, cropped cleanly around
+      upper-thigh/hip height so his belt/waist aligns naturally with the 100cm brushed matte-silver
+      bedroom door handle barely visible on the far right edge, white cloth forearm bandage wrapped
+      STRICTLY ONLY around his farther left forearm/wrist above his black tactical glove (bare
+      unbandaged skin below rolled sleeve on his camera-near right forearm above his fitted black
+      tactical glove, strictly zero white bandage on right arm), black stud earrings, grey
+      mock-turtleneck with gold trim and hanging gold rectangular dog-tag pendant on front chest, calm
+      composed deadpan expression, balanced headroom for 2.05:1 letterbox.
+    video_prompt: >-
+      Steady cinematic medium shot. Male Rover takes one calm unhurried step forward down the cool
+      slate-grey natural-daylight interior corridor (all lights off) from screen-left and stops
+      cleanly with both empty hands relaxed at his sides, gazing steadily toward screen-right with a
+      composed, gently deadpan expression as crisp diagonal morning daylight from the dining room
+      behind catches his jet-black hair and deep golden-amber eyes.
+    sfx_prompt: >-
+      Two calm steady footsteps on cool apartment corridor floor stopping cleanly, quiet morning
+      apartment ambience
+    dialogue:
+      - speaker: "rover"
+        text: "爱弥斯，大清早在我房门口忙什么？"
+        emotion: "calm, steady, deadpan curious low-mid male tone"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s09"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "卧室门外人赃并获藏卡"
+    scene: "bedroom_corridor"
+    scene_angle: "corridor_wide"
+    shot_size: "wide"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree south-side cool slate-grey interior bedroom corridor wide two-shot matching s08
+      exact muted cool slate-grey walls, ALL artificial lights OFF, crisp cool-neutral morning natural
+      daylight only (BOTH characters standing upright on the exact same floor plane, framed from
+      mid-thigh up): Male Rover (178cm) on SCREEN-LEFT facing SCREEN-RIGHT (white cloth forearm
+      bandage strictly ONLY on his farther LEFT forearm matching s08, bare unbandaged right forearm
+      above black glove); Aemeath (163cm, standing upright on SCREEN-RIGHT beside/in front of the
+      closed matte cool-ash / dove-grey interior bedroom door with slim matte-black frame — STRICTLY
+      ZERO shoe cabinet, ZERO dark walnut front door, ZERO warm yellow cove lights) already jolted
+      half-turned three-quarter toward SCREEN-LEFT looking startled at Rover. CRITICAL PHYSICAL HEIGHT
+      LOCK: the 100cm matte-silver bedroom door lever handle and dimmed compact black-glass smart lock
+      sit strictly LOW at Aemeath's WAIST/ELBOW level (and Rover's hip/belt level), BOTH characters'
+      shoulders and heads rise WELL ABOVE the smart lock, and Aemeath's head crown reaches Male
+      Rover's eye/eyebrow level (~15cm / natural half-head height difference).
+    prop_state: >-
+      Caught red-handed holding the standard credit-card-sized silver smart keycard in her
+      white-gloved hands near waist height; in video she swiftly pulls the card behind her back; the
+      bedroom door's black-glass smart-lock OLED screen stays dim on the closed matte dove-grey
+      bedroom door; Rover's hands remain completely empty.
+    acceptance_criteria:
+      - "同宅极简冷板岩灰装修 + 白天纯自然晨光不开灯（色温/亮度与玄关和餐厅 100% 和谐统一，严禁暖黄奶油墙或亮灯带）"
+      - "哑光浅灰/冷白蜡木室内卧室门（与深胡桃木入户门清晰区隔、绝对无玄关鞋柜）"
+      - "物理比例硬核过关：门把手严格落在爱弥斯腰部/手肘高度，爱弥斯头顶齐平漂泊者眼眉（正常半个头身高差）"
+      - "漂泊者严格对齐 s08：仅左小臂白绷带+黑手套、右小臂完全光臂无任何白绷带+黑手套、胸前狗牌精准、无腰后长发"
+      - "爱弥斯呈听声受惊半侧身望向漂泊者、双手抓银卡于腰间准备藏卡的初态"
+    continuity_refs: ["s08"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Full-length wide 3D-NPR UE5 cutscene two-shot in the EXACT SAME cool slate-grey modern apartment
+      interior bedroom corridor matching the attached empty corridor plate and s08 (muted cool
+      slate-grey matte walls, cool-grey floor tiles, dark baseboard, matching monochrome framed prints
+      and dark-table sunlit dining room visible down the corridor on far left, closed matte dove-grey
+      minimalist flush interior bedroom door with slim matte-black frame on screen-right; ALL
+      artificial ceiling lights strictly OFF, lit solely by calm cool-neutral morning natural daylight,
+      strictly ZERO warm yellow lights, ZERO shoe cabinet): CRITICAL PIXEL-ACCURATE ARCHITECTURAL
+      SCALE LOCK — BOTH characters stand upright on the exact same foreground corridor floor plane
+      (feet/shins near the lower 90% floor line — NEVER push Rover deep into the distant corridor):
+      on SCREEN-LEFT standing right at the foreground corridor corner facing screen-right, 178cm Male
+      Rover's head crown rises tall to the upper quarter (~y=25%) matching s08's exact outfit, gloves,
+      and arms (BARE UNBANDAGED SKIN on his right forearm/wrist above his fitted black tactical glove
+      with STRICTLY ZERO white bandage on right wrist, white cloth bandage STRICTLY ONLY on his left
+      forearm above his black glove, gold dog-tag pendant centered on front chest, neat short black
+      hair with NO long tail hanging past belt, empty relaxed hands); on SCREEN-RIGHT standing upright
+      right beside the closed matte dove-grey bedroom door, 163cm Aemeath's head crown rises naturally
+      to Rover's eye/eyebrow level (~y=31%, level with the upper third of the hallway framed prints —
+      natural half-head height difference!), keeping the 100cm brushed matte-silver bedroom door
+      handle and dimmed black-glass smart lock locked strictly LOW at Aemeath's WAIST/NAVEL height
+      (well below her chest and shoulders!), as she stands half-turned three-quarter toward Rover in
+      flustered caught-red-handed surprise clutching the credit-card-sized silver smart keycard in her
+      white-gloved hands near her waist ready to hide it behind her back, wearing ONLY her canonical
+      cyan-white wing ornament on her high rose-pink ponytail and single small feather clip on her
+      left temple (STRICTLY NO floating halo ring).
+    video_prompt: >-
+      Clean steady wide cinematic two-shot maintaining exact cool-neutral natural-daylight-only 3D-NPR
+      lighting (all interior lights off), tall-to-short natural height ratio, and cool slate-grey
+      bedroom corridor geometry from the starting frame. Caught red-handed outside Rover's matte
+      dove-grey bedroom door, Aemeath on screen-right flinches in startled cat-like panic, widening
+      her golden-amber starry eyes as she swiftly whips both white-gloved hands and the silver keycard
+      completely behind her back to conceal the card, puffing up with a flustered rosy blush as she
+      delivers her stuttering excuse while Male Rover watches calmly with deadpan amusement from
+      screen-left (the bedroom smart-lock panel staying dim on the closed door).
+    sfx_prompt: >-
+      Tiny startled gasp, quick crisp sleeve and skirt rustle hiding hands behind back, faint
+      smart-lock standby power-down click
+    dialogue:
+      - speaker: "aemeath"
+        text: "没、没什么，我在检测门锁固件！"
+        emotion: "startled stutter, flustered, adorably defensive excuse"
+    trim_start: 0.2
+    target_duration: 5.5
+    mute_native_audio: false
+
+  - id: "s10"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "叠化落座平静追问"
+    scene: "apartment_dining"
+    scene_angle: "master_wide"
+    characters: ["aemeath", "rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room master axis established for Act 2-4: two framed art prints and standing
+      floor lamp permanently on SCREEN-LEFT, tall floor-to-ceiling city windows with cool grey sheer
+      curtains permanently in BACK-CENTER/RIGHT, matte dark wood dining table centered with STRICTLY
+      ONLY TWO CHAIRS total. Aemeath sits DIRECTLY IN the single left dining chair on SCREEN-LEFT
+      facing SCREEN-RIGHT with BOTH hands hidden under tabletop; Male Rover stands in three-quarter
+      FRONT-LEFT view on SCREEN-RIGHT facing SCREEN-LEFT with white forearm bandage strictly ONLY on
+      his outer LEFT forearm (matching official canon) and bare unbandaged INNER right forearm.
+    prop_state: >-
+      Aemeath keeps both white-gloved hands and the silver smart keycard hidden underneath the dark
+      wood table edge (card not visible above table yet); tabletop strictly holds ONLY one woven
+      bread basket with croissants (center-left) and one single matte ceramic coffee mug
+      (center-right) — strictly ZERO flower vase, ZERO plants, ZERO extra cups, ONLY two chairs.
+    continuity_refs: []
+    chain_from_prev_last_frame: false
+    transition_in: "dissolve"
+    transition_duration: 0.4
+    keyframe_prompt: >-
+      Wide cinematic 3D-NPR UE5 cutscene establishing two-shot in sunlit modern slate-grey apartment
+      dining room with balanced top headroom above both characters: matte dark wood dining table in
+      center holding ONLY one woven bread basket (center-left) and one single matte ceramic coffee
+      mug (center-right), strictly zero flower vase or plants, and STRICTLY ONLY TWO DINING CHAIRS IN
+      THE ENTIRE ROOM (zero third chair); Aemeath sits DIRECTLY IN the single left dining chair
+      pulled close to the left end of the table facing screen-right (NO empty chair back visible
+      between Aemeath and the table), keeping BOTH white-gloved hands completely hidden underneath
+      the dark wood tabletop out of sight; on screen-right, Male Rover stands in three-quarter
+      FRONT-LEFT view angled toward screen-left (front torso and gold rectangular dog-tag chest
+      pendant clearly visible on his chest, NOT flat side profile), with white cloth bandage wrapped
+      STRICTLY ONLY on his OUTER LEFT forearm (matching official canon) and bare unbandaged skin
+      below the rolled sleeve on his INNER RIGHT forearm closer to the table (strictly zero white
+      bandage on right arm); two framed prints and grey floor lamp on screen-left, tall city windows
+      with cool grey sheer curtains behind.
+    video_prompt: >-
+      Subtle slow cinematic push-in across the sunlit apartment dining room as micro dust motes drift
+      through hard diagonal window beams. Male Rover standing in three-quarter front-left view on
+      screen-right glances calmly down toward Aemeath's hands still hidden beneath the table edge and
+      questions her with dry composure, while seated Aemeath on screen-left shifts playfully in her
+      chair suppressing a smug grin.
+    sfx_prompt: >-
+      Subtle wooden chair creak, soft clothing rustle beneath table, quiet sunlit morning apartment
+      room tone
+    dialogue:
+      - speaker: "rover"
+        text: "手一直藏桌下，又是在检测什么？"
+        emotion: "calm, steady, deadpan curious low-mid male tone"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s11"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "经典钩子得意放话"
+    scene: "apartment_dining"
+    scene_angle: "angle_left_seat"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room left-seat seated close-up: Aemeath (seated in left chair) positioned
+      SCREEN-LEFT-CENTER angled toward SCREEN-RIGHT looking slightly upward toward off-screen Rover;
+      blurred cool grey sheer curtains and tall bright window behind her right-inner shoulder,
+      slate-grey wall with crisp diagonal daylight on left; cyan-white feathered hair clip strictly
+      on her left temple (inner window-facing side, never mirrored to left frame edge).
+    prop_state: >-
+      Aemeath remains seated with both hands and the silver smart keycard still out of frame beneath
+      the table edge (building suspense for s13 reveal); no clutter or plants in background.
+    continuity_refs: ["s10"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Intimate cinematic medium close-up 3D-NPR UE5 cutscene shot of Aemeath seated DIRECTLY IN the
+      single left wooden chair right up at the left edge of the matte dark wood dining table on
+      screen-left angled toward screen-right (occupying that single chair — STRICTLY NO empty second
+      chair visible between her chest and the table or behind her arm, only the standing grey floor
+      lamp and cool grey sheer window curtains softly blurred behind), both hands hidden below the
+      tabletop edge, crisp diagonal daylight casting delicate hair-bang shadows across her cheek,
+      small cyan-white feathered clip strictly on her inner window-facing left temple, glowing cyan
+      heart mark centered on upper chest, confident playful cat-like half-smile looking slightly up
+      toward screen-right, comfortable top headroom for 2.05:1 cinema letterbox.
+    video_prompt: >-
+      Slow cinematic push-in close-up maintaining exact UE5 3D-NPR cutscene shading and lighting.
+      Aemeath tilts her head slightly with a proud, mischievous smirk, narrowing her luminous starry
+      golden-amber eyes playfully toward screen-right as faint dust motes drift slowly through the
+      diagonal window light.
+    sfx_prompt: >-
+      Playful soft nasal hum, subtle hair ribbon sway, quiet sunlit morning apartment room tone
+    dialogue:
+      - speaker: "aemeath"
+        text: "哼哼，今晚你锁门也没用啦"
+        emotion: "smug, playful, teasing cat-like cadence"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s12"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "漂泊者挑眉看穿外援"
+    scene: "apartment_dining"
+    scene_angle: "angle_right_side"
+    characters: ["rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room reverse-angle close-up facing SCREEN-RIGHT: bright tall window daylight
+      streams strictly from the SCREEN-LEFT frame edge across Rover's face, with muted cool
+      slate-grey interior wall and blurred chandelier behind him (strictly NO windows on right).
+      Male Rover (standing) positioned SCREEN-RIGHT-CENTER looking slightly downward toward
+      SCREEN-LEFT at seated Aemeath; small black stud earrings on both ears, gold-trimmed grey
+      mock-turtleneck collar and gold rectangular chest pendant clearly visible.
+    prop_state: >-
+      Chest-up close-up with no handheld props; Rover remains standing calmly on the right side of
+      the table.
+    continuity_refs: ["s10"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Intimate reverse-angle close-up 3D-NPR UE5 cutscene shot of Male Rover standing on screen-right
+      looking slightly downward toward screen-left in the apartment dining room, bright architectural
+      window daylight streaming from the left frame edge across his cheekbone and nose bridge, small
+      black stud earrings, gold-trimmed grey mock-turtleneck collar, hanging gold dog-tag pendant,
+      and charcoal tactical jacket, one eyebrow slightly raised with a calm amused half-smile, soft
+      blurred slate-grey interior wall behind with strictly no window on the right.
+    video_prompt: >-
+      Steady cinematic close-up maintaining exact 3D-NPR cutscene shading. Male Rover blinks slowly,
+      raising one eyebrow slightly as his calm expression warms into a knowing, gently amused
+      half-smile while speaking toward screen-left.
+    sfx_prompt: >-
+      Soft amused breath exhale, subtle leather jacket collar rustle, quiet apartment room ambience
+    dialogue:
+      - speaker: "rover"
+        text: "哦？琳奈给你准备了什么"
+        emotion: "calm, amused, knowingly teasing"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s13"
+    act: "Act 2: 实测抓包·餐桌炫耀"
+    title: "高举门卡亮出底牌"
+    scene: "apartment_dining"
+    scene_angle: "angle_left_seat"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room left-seat medium close-up matching s11: Aemeath (seated in left chair)
+      on SCREEN-LEFT angled toward SCREEN-RIGHT looking slightly upward; left-temple feathered clip,
+      left ponytail wing ornament, and left-cup gold star emblem accurately on inner window-facing
+      side, glowing cyan chest heart mark centered.
+    prop_state: >-
+      Aemeath raises her white-gloved right hand above the table and triumphantly holds up the
+      credit-card-sized brushed metallic-silver smart keycard with cyan circuit trim between two
+      fingers beside her cheek; partial corner of the woven bread basket visible at lower-right table
+      edge, strictly zero flower vase or plants.
+    continuity_refs: ["s10", "s11"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Medium close-up 3D-NPR UE5 cutscene shot of Aemeath seated at the matte dark wood dining table
+      on screen-left facing screen-right, triumphantly holding up the credit-card-sized brushed
+      metallic-silver smart keycard with faint cyan circuit trim between two white-gloved right
+      fingers beside her cheek, radiant proud grin, small cyan-white feathered clip on her inner left
+      temple and glowing cyan chest heart mark accurate, partial edge of woven bread basket at lower
+      right tabletop (strictly no flower vase or plants), blurred cool grey curtains and bright city
+      window behind.
+    video_prompt: >-
+      Medium close-up with subtle cinematic camera arc maintaining exact 3D-NPR cutscene shading.
+      Aemeath proudly wiggles the gleaming silver smart keycard beside her cheek toward screen-right
+      with a triumphant, lively grin, crisp diagonal window rim-light glinting off the metallic card
+      surface as her rose-pink ponytail sways gently.
+    sfx_prompt: >-
+      Crisp metallic card flick in air, light white-gloved finger movement, subtle ruffled sleeve
+      rustle
+    dialogue:
+      - speaker: "aemeath"
+        text: "特制万能门卡，专门治你锁门！"
+        emotion: "proud, cheerful, triumphant lively delivery"
+    trim_start: 0.2
+    target_duration: 5.5
+    mute_native_audio: false
+
+  # ============================================================================
+  # 第三幕｜Act 3：温柔缴械·贴耳反杀（s14 ~ s19｜64.0s ~ 94.0s｜共 6 镜｜30.0s）
+  # ============================================================================
+
+  - id: "s14"
+    act: "Act 3: 温柔缴械·贴耳反杀"
+    title: "绕桌迈步从容逼近"
+    scene: "apartment_dining"
+    scene_angle: "master_wide"
+    shot_size: "wide"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room spatial movement transition matching s10 EXACTLY (Camera Tree parent = s10,
+      strictly ONLY TWO chairs total in the entire room, ZERO empty chair between Aemeath and the table,
+      ZERO dark foreground counter bar at bottom frame edge): Aemeath sits DIRECTLY IN the single left
+      wooden chair pulled right up to the left end of the dark wood table on SCREEN-LEFT facing
+      SCREEN-RIGHT, proudly holding up the credit-card-sized brushed silver smart keycard beside her
+      cheek. Male Rover (standing in clear THREE-QUARTER FRONT-LEFT VIEW on SCREEN-RIGHT angled toward
+      SCREEN-LEFT, chest pendant visible in front) stands at the right side of the table beginning his
+      calm unhurried step toward Aemeath — BOTH arms still relaxed at his sides at the starting frame
+      (his unbandaged INNER RIGHT forearm does NOT reach across the table yet until he steps closer in
+      video; his OUTER SCREEN-RIGHT LEFT forearm keeps its canonical white cloth forearm bandage).
+    prop_state: >-
+      Aemeath holds the brushed metallic-silver smart keycard up in her white-gloved right hand
+      throughout the shot (untouched at final frame so s15 chains the snatch cleanly); tabletop holds
+      ONLY the woven bread basket (center-left) and single matte ceramic mug (center-right), zero
+      plants or vase.
+    acceptance_criteria:
+      - "严格复制 s10 干净双椅空间：全屋严格仅 2 把餐椅（爱弥斯坐入唯一左椅、右侧 1 把右椅），桌下严禁出现第 3 把空椅"
+      - "画面最底部干净无深色虚化前景横条（对齐 s10/s25 底部清爽构图）"
+      - "男漂泊者正面 3/4 视角胸前狗牌清晰、仅外侧左小臂缠白绷带、内侧右小臂光臂自然下垂待步近"
+      - "桌面严格仅【面包篮 + 单只陶瓷杯】，爱弥斯高举标准信用卡大小银色门卡"
+    continuity_refs: ["s10", "s12"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Clean unobstructed wide 3D-NPR UE5 cutscene two-shot in the sunlit apartment dining room matching
+      s10's exact clean room layout, chair count, and bottom framing (STRICTLY ONLY TWO DINING CHAIRS
+      IN THE ENTIRE ROOM — one left chair directly occupied by Aemeath, one right chair beside Rover;
+      STRICTLY ZERO extra empty chair or extra chair legs anywhere under or beside the table; STRICTLY
+      ZERO blurry dark foreground bar or counter edge across the bottom of the frame): on screen-left,
+      Aemeath sits DIRECTLY IN the single left wooden chair pulled close up to the left end of the
+      matte dark wood dining table, smiling proudly while raising her white-gloved hand beside her
+      cheek holding up the credit-card-sized brushed metallic-silver smart keycard; on screen-right,
+      Male Rover stands tall (178cm) in a clear THREE-QUARTER FRONT-LEFT VIEW angled toward Aemeath
+      (front chest, gold-trimmed grey mock-turtleneck collar, and hanging gold rectangular dog-tag
+      pendant clearly visible on front chest), taking his first calm measured step along the far edge
+      of the table toward her with BOTH arms relaxed naturally at his sides (unbandaged bare skin
+      below rolled sleeve on his INNER RIGHT forearm with STRICTLY ZERO white bandage, canonical white
+      cloth bandage strictly ONLY on his OUTER SCREEN-RIGHT LEFT forearm); dark wood tabletop holds
+      ONLY the woven bread basket (center-left) and single matte grey ceramic mug (center-right),
+      strictly zero vase or plants, two framed prints and grey floor lamp on screen-left, tall city
+      windows with cool grey sheer curtains behind.
+    video_prompt: >-
+      Smooth cinematic push-in from medium-wide to medium two-shot. Male Rover walks calmly from
+      screen-right and stops cleanly beside Aemeath's chair on her right side in three-quarter
+      front-left view, speaking with composed dry humor and raising his unbandaged inner right hand
+      halfway toward the silver keycard — stopping cleanly 15cm short without touching or snatching
+      the card yet at the final frame, with his white-bandaged outer left arm relaxed at his side —
+      while seated Aemeath on screen-left still holds the silver card up beaming.
+    sfx_prompt: >-
+      Three calm measured footsteps on wooden apartment floor, soft tactical jacket rustle, quiet
+      room tone
+    dialogue:
+      - speaker: "rover"
+        text: "难怪一大早，就在门口偷偷试卡。"
+        emotion: "composed, dryly humorous, unhurried"
+    trim_start: 0.2
+    target_duration: 4.8
+    mute_native_audio: false
+
+  - id: "s15"
+    act: "Act 3: 温柔缴械·贴耳反杀"
+    title: "无缝抽卡摸头没收"
+    scene: "apartment_dining"
+    scene_angle: "master_wide"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      Exact trimmed-cut continuation from s14: Aemeath remains SEATED on SCREEN-LEFT facing
+      SCREEN-RIGHT; Male Rover stands closely on SCREEN-RIGHT in three-quarter front-left view.
+      Strict two-beat non-crossing hand sequence: Beat 1 (0.0-2.6s) Rover's unbandaged INNER right
+      hand smoothly plucks the silver card and places it flat on the tabletop beside the bread
+      basket; Beat 2 (2.6-5.2s) his white-bandaged OUTER left hand rises naturally to pat Aemeath's
+      rose-pink hair crown without crossing arms.
+    prop_state: >-
+      On-camera confiscation and tabletop placement: silver smart keycard passes from Aemeath's right
+      fingers into Rover's unbandaged inner right hand and is placed flat onto the dark wood tabletop
+      right beside the woven bread basket by mid-shot; at final frame BOTH characters' hands are
+      completely empty and the tabletop now holds [bread basket + flat silver keycard + single mug]
+      seamlessly matching s16.
+    continuity_refs: []
+    chain_from_prev_last_frame: true
+    chain_frame_mode: "trimmed_cut"
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Exact continuation from s14 trimmed-cut end frame: medium two-shot beside the sunlit dark wood
+      dining table with Aemeath seated on screen-left holding up the silver smart keycard and Male
+      Rover standing closely on screen-right in three-quarter front-left view with his unbandaged
+      inner right hand raised 15cm from the card and white-bandaged outer left arm relaxed.
+    video_prompt: >-
+      Seamless medium two-shot maintaining exact 3D-NPR UE5 cutscene lighting, framing, and character
+      asymmetry from the starting frame. First (0-2.6s), Male Rover smoothly plucks the silver smart
+      keycard from Aemeath's white-gloved fingers with his unbandaged inner right hand and sets the
+      card flat onto the dark wood tabletop right beside the woven bread basket; next (2.6-5.2s),
+      without crossing arms, he gently pats the crown of her silky rose-pink hair with his
+      white-bandaged outer left hand while seated Aemeath lowers her empty hands blinking in stunned,
+      adorable surprise.
+    sfx_prompt: >-
+      Light crisp snatch of metallic card from gloved fingers, soft crisp tap of metallic card placed
+      flat onto wooden table, gentle hand patting soft hair
+    dialogue:
+      - speaker: "rover"
+        text: "没收了，第三天可不能作弊"
+        emotion: "gentle, playful, warmly doting"
+    trim_start: 0.05
+    target_duration: 5.2
+    mute_native_audio: false
+
+  - id: "s16"
+    act: "Act 3: 温柔缴械·贴耳反杀"
+    title: "门卡落桌鼓嘴抗议"
+    scene: "apartment_dining"
+    scene_angle: "angle_left_seat"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room left-seat close-up matching s11: Aemeath (seated in left chair, leaning
+      slightly forward) on SCREEN-LEFT looking upward toward SCREEN-RIGHT at standing off-screen
+      Rover; left-temple feathered clip and left ponytail wing ornament accurately on inner
+      window-facing side.
+    prop_state: >-
+      Confiscated silver smart keycard lies flat on the right-foreground dark wood tabletop right
+      beside the woven bread basket (permanently resting on table from s16 through s25, strictly
+      never returning to anyone's hands); Aemeath's white-gloved hands are completely empty near the
+      table edge; strictly zero flower vase or plants.
+    continuity_refs: ["s11", "s13"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Medium close-up 3D-NPR UE5 cutscene shot matching s13 exact table-side seating position:
+      Aemeath seated DIRECTLY IN the single left wooden chair pulled right up to the matte dark wood
+      dining table on screen-left (occupying that single chair — STRICTLY NO empty beige chair back
+      visible behind her arm or between her and the window/floor lamp), leaning slightly forward and
+      looking upward toward screen-right with adorably puffed rosy pouting cheeks and indignant
+      starry golden-amber eyes, empty white-gloved hands resting near the table edge, small
+      cyan-white feathered clip on her inner left temple and glowing cyan chest heart mark; on the
+      dark wood tabletop in right-foreground, the confiscated brushed metallic-silver smart keycard
+      lies flat right beside the woven bread basket (strictly zero flower vase or plants), blurred
+      grey floor lamp and cool grey curtains behind.
+    video_prompt: >-
+      Expressive 3D-NPR cinematic close-up with subtle push-in. Aemeath pouts adorably with puffed
+      cheeks, eyebrows knitting together playfully as she leans slightly forward and upward toward
+      screen-right to protest, silky rose-pink hair strands bouncing softly in crisp window rim-light
+      while the silver smart keycard stays untouched on the foreground tabletop.
+    sfx_prompt: >-
+      Cute exasperated little huff, slight wooden dining chair creak leaning forward, quiet room tone
+    dialogue:
+      - speaker: "aemeath"
+        text: "喂！那我今晚又要失眠了！"
+        emotion: "pouting, adorably indignant, playful whining"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s17"
+    act: "Act 3: 温柔缴械·贴耳反杀"
+    title: "眼神转柔俯身靠近"
+    scene: "apartment_dining"
+    scene_angle: "angle_right_side"
+    characters: ["rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room reverse-angle posture transition (standing -> leaning down to seated eye
+      level): Male Rover on SCREEN-RIGHT facing SCREEN-LEFT with bright tall window daylight from the
+      SCREEN-LEFT edge and blurred cool slate-grey interior wall behind (strictly no windows on
+      right). Starts standing looking downward (0-1.5s), then smoothly bends his torso forward and
+      downward toward lower SCREEN-LEFT so camera tracks down to Aemeath's seated height.
+    prop_state: >-
+      Male Rover's hands remain completely empty (silver smart keycard stays flat on the tabletop out
+      of frame).
+    continuity_refs: ["s12"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Tight chest-up reverse-angle medium close-up 3D-NPR UE5 cutscene shot of Male Rover on
+      screen-right matching s12 exact framing and lighting (cropped cleanly at mid-chest above both
+      elbows so forearms and hands remain completely out of frame below bottom edge): bright morning
+      window daylight streaming strictly from the left frame edge across his jet-black hair, black
+      stud earrings, thin low rat-tail at nape, gold-trimmed grey mock-turtleneck collar, hanging
+      gold rectangular dog-tag chest pendant, and charcoal tactical jacket shoulders as his upper
+      torso leans gently forward and downward toward lower screen-left, his teasing look softening
+      into warm tender fondness, soft shallow-bokeh slate-grey interior wall and modern chandelier
+      behind with strictly no window on the right, balanced top headroom for 2.05:1 cinema frame.
+    video_prompt: >-
+      Smooth downward-tilting tracking close-up maintaining exact 3D-NPR cutscene shading. Hearing
+      Aemeath's protest, Male Rover's gaze softens with warm affection; speaking gently in a low
+      reassuring voice, he slowly bends forward and leans down toward lower screen-left to bring
+      himself down to her seated eye level as his charcoal tactical jacket shifts softly.
+    sfx_prompt: >-
+      Soft gentle breath, quiet tactical jacket fabric rustle leaning down, hushed warm room ambience
+    dialogue:
+      - speaker: "rover"
+        text: "小爱，我有那么不近人情吗？"
+        emotion: "softening, warm, tenderly reassuring low voice"
+    trim_start: 0.2
+    target_duration: 5.0
+    mute_native_audio: false
+
+  - id: "s18"
+    act: "Act 3: 温柔缴械·贴耳反杀"
+    title: "齐平贴耳温柔反杀"
+    scene: "apartment_dining"
+    scene_angle: "angle_left_seat"
+    characters: ["rover", "aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room intimate eye-level two-shot: Aemeath (seated) on SCREEN-LEFT frozen
+      breathless facing SCREEN-RIGHT (left-temple cyan-white feathered clip on inner window-facing
+      side); Male Rover (bent down from s17 to her exact seated eye level) on SCREEN-RIGHT facing
+      SCREEN-LEFT less than 20cm away; crisp window daylight behind them carves luminous cool-white
+      rim light along both silhouettes.
+    prop_state: >-
+      Tight shoulder-and-face intimate close-up; both characters' hands are completely empty and out
+      of frame (silver smart keycard stays conserved flat on the tabletop below).
+    continuity_refs: ["s11", "s12"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Intimate cinematic close-up two-shot in dramatic sunlit 3D-NPR UE5 apartment daylight: Aemeath
+      seated on screen-left facing screen-right, Male Rover leaning closely down on screen-right to
+      her exact seated eye level facing screen-left, crisp bright window rim-light outlining her
+      rose-pink hair (small cyan-white feathered clip strictly on her inner left temple) and his
+      jet-black hair, black stud earrings, and gold-trimmed collar; Aemeath freezes breathless with
+      wide starry golden eyes as Rover gazes warmly into her eyes with a fond half-smile, blurred
+      cool grey sheer curtains behind.
+    video_prompt: >-
+      Slow intimate cinematic push-in maintaining exact 3D-NPR UE5 cutscene texture and lighting.
+      Male Rover on screen-right leans a breath closer at eye level, speaking in a hushed, warm,
+      teasingly tender voice with a gentle smile while seated Aemeath on screen-left freezes
+      wide-eyed, eyelashes fluttering as delicate rosy blush spreads across her cheeks.
+    sfx_prompt: >-
+      Subtle close-up jacket rustle, tiny caught breath, hushed intimate morning room tone
+    dialogue:
+      - speaker: "rover"
+        text: "谁说今晚要锁门了？"
+        emotion: "intimate, hushed, low and teasingly tender"
+    trim_start: 0.2
+    target_duration: 5.5
+    mute_native_audio: false
+
+  - id: "s19"
+    act: "Act 3: 温柔缴械·贴耳反杀"
+    title: "星眸地震破防脸红"
+    scene: "apartment_dining"
+    scene_angle: "angle_left_seat"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room ultra-close facial shot matching s11/s18: Aemeath (seated) positioned
+      SCREEN-LEFT-CENTER gazing directly toward SCREEN-RIGHT at close-range Rover; small cyan-white
+      feathered hair clip strictly on her left temple (inner right side of face), luminous four-point
+      starlight pupils wide and vivid.
+    prop_state: >-
+      Pure facial close-up with zero props in frame; Aemeath remains seated in the left chair.
+    continuity_refs: ["s13", "s18"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Tight cinematic collarbone-up facial close-up 3D-NPR UE5 cutscene shot of Aemeath on
+      screen-left looking eagerly toward screen-right matching s18 close-range framing and crisp
+      diagonal window rim-light (strictly NO empty wooden chair back visible anywhere in background,
+      only softly blurred cool slate-grey sheer curtains and floating micro dust motes behind, with
+      safe vertical headroom above her ponytail starlight ornament for 2.05:1 letterbox): jewel-like
+      golden-amber four-point starry eyes widened in sparkling delighted shock, vivid rosy blush
+      across her cheeks and nose bridge, slightly parted glossy lips, small cyan-white feathered
+      clip strictly on her inner window-facing left temple, glowing cyan heart mark tip at lower
+      neck/upper chest.
+    video_prompt: >-
+      Intimate 3D-NPR anime cutscene close-up. Aemeath's stunned wide-eyed blink melts instantly into
+      a bright, blushing, overjoyed smile as her four-point starry golden-amber eyes sparkle vividly,
+      leaning slightly toward screen-right to confirm eagerly with fluttering rosy excitement.
+    sfx_prompt: >-
+      Tiny delighted breathy gasp, soft joyful exhale, quiet sunlit room ambience
+    dialogue:
+      - speaker: "aemeath"
+        text: "真、真的吗？！你不许反悔哦！"
+        emotion: "breathless surprised stutter, blushing, overjoyed tender eagerness"
+    trim_start: 0.2
+    target_duration: 4.5
+    mute_native_audio: false
+
+  # ============================================================================
+  # 第四幕｜Act 4：起身相拥·高甜反将（s20 ~ s25｜94.0s ~ 120.0s｜共 6 镜｜26.0s）
+  # ============================================================================
+
+  - id: "s20"
+    act: "Act 4: 起身相拥·高甜反将"
+    title: "推椅起身欢跃过渡"
+    scene: "apartment_dining"
+    scene_angle: "window_standing_medium"
+    characters: ["aemeath", "rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree standing-height (approx. 1.55m) seated-to-standing transition shot (eliminating
+      seated-to-standing teleportation): dark wood dining table edge barely visible along bottom
+      frame, standing floor lamp in back-left, tall bright city windows and cool grey sheer curtains
+      behind. Aemeath on SCREEN-LEFT pushes her left chair slightly back with empty white-gloved
+      hands on the table edge and springs upright to full standing height facing SCREEN-RIGHT; Male
+      Rover on SCREEN-RIGHT straightens synchronously into full standing height in three-quarter
+      FRONT-LEFT view (white forearm bandage strictly ONLY on his OUTER LEFT forearm matching
+      official canon, bare unbandaged INNER right forearm closer to Aemeath). Final frame cleanly
+      holds BOTH standing upright face-to-face half a step apart before the sunlit window with hands
+      NOT touching or hooking arms yet.
+    prop_state: >-
+      Along the bottom foreground dark wood table edge sit the woven bread basket, the confiscated
+      brushed metallic-silver smart keycard lying flat right beside it, and the single ceramic mug;
+      Aemeath stands up with completely empty white-gloved hands (never picks up the card); strictly
+      zero flower vase or plants.
+    continuity_refs: ["s12", "s18"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Eye-level standing medium 3D-NPR UE5 cutscene two-shot matching the window_standing_medium
+      plate (dark wood dining table surface visible along the bottom foreground edge, standing grey
+      floor lamp in back-left, tall misty city windows and cool slate-grey sheer curtains behind,
+      strictly zero extra chairs): on screen-left, Aemeath is in mid-rise pushing up from her single
+      left chair to stand upright facing screen-right with both empty white-gloved hands pressing
+      lightly on the table edge; along the bottom foreground tabletop sit the woven bread basket, the
+      confiscated brushed metallic-silver smart keycard lying flat right beside it, and the single
+      ceramic mug (strictly zero flower vase or plants); on screen-right, Male Rover stands upright
+      in THREE-QUARTER FRONT-LEFT VIEW facing Aemeath (front chest and gold rectangular dog-tag
+      pendant clearly visible on chest), with white cloth bandage wrapped STRICTLY ONLY on his OUTER
+      LEFT forearm (matching official canon) and bare unbandaged skin below the rolled sleeve on his
+      INNER RIGHT forearm closer to Aemeath (strictly zero white bandage on right arm), balanced top
+      headroom for 2.05:1 letterbox.
+    video_prompt: >-
+      Smooth upward-adjusting medium two-shot maintaining exact 3D-NPR UE5 cutscene lighting. Aemeath
+      on screen-left cheerfully pushes her wooden dining chair slightly back and springs gracefully
+      to full upright standing height as her rose-pink high ponytail and cyan ribbons bounce, leaving
+      the silver smart keycard untouched on the table; Male Rover on screen-right straightens to full
+      standing height with a warm welcoming smile, holding cleanly at the final frame with both
+      standing upright face-to-face half a step apart before the sunlit window, Aemeath's empty hands
+      near her chest and NOT touching Rover's arm yet.
+    sfx_prompt: >-
+      Light wooden dining chair sliding gently on floor, cheerful standing movement, soft ribbon and
+      clothing rustle
+    dialogue:
+      - speaker: "aemeath"
+        text: "太好啦，这下用不上秘密武器咯！"
+        emotion: "cheerful, carefree, bubbly relief"
+    trim_start: 0.2
+    target_duration: 4.2
+    mute_native_audio: false
+
+  - id: "s21"
+    act: "Act 4: 起身相拥·高甜反将"
+    title: "无缝挽臂贴肩撒娇"
+    scene: "apartment_dining"
+    scene_angle: "window_standing_medium"
+    characters: ["aemeath", "rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      Exact trimmed-cut continuation from s20 standing end frame: Aemeath (standing) on SCREEN-LEFT
+      steps happily half a pace closer and hooks both white-gloved hands affectionately around Male
+      Rover's unbandaged INNER right arm/elbow, settling her rosy cheek sweetly against his right
+      shoulder (left-temple feathered clip and left ponytail wing ornament accurate); Male Rover
+      (standing in three-quarter front-left view) on SCREEN-RIGHT accepts her hug warmly with his
+      white-bandaged OUTER left forearm relaxed on outer SCREEN-RIGHT. Final frame holds still with
+      Aemeath's cheek nestled on his shoulder and eyes contentedly closed for seamless s22 chaining.
+    prop_state: >-
+      Both characters' hands remain completely empty (Aemeath's white-gloved hands clasped around
+      Rover's inner right arm); silver smart keycard stays untouched on the tabletop out of frame
+      below.
+    continuity_refs: []
+    chain_from_prev_last_frame: true
+    chain_frame_mode: "trimmed_cut"
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Exact continuation from s20 trimmed-cut standing end frame: eye-level medium two-shot before
+      tall sunlit apartment windows and cool slate-grey sheer curtains with Aemeath standing upright
+      on screen-left and Male Rover standing upright in three-quarter front-left view on screen-right
+      half a step apart.
+    video_prompt: >-
+      Seamless romantic 3D-NPR UE5 cutscene medium two-shot with subtle gentle push-in. Aemeath on
+      screen-left steps happily half a pace closer, hooks both white-gloved hands affectionately
+      around Male Rover's unbandaged inner right arm (his outer left forearm retaining its canonical
+      white cloth bandage), and settles her rosy cheek sweetly against his right shoulder with a soft
+      nuzzle, holding still at the final frame with contented closed eyes while Rover looks down
+      fondly at her in drifting sunlit micro dust motes.
+    sfx_prompt: >-
+      Light happy step closer, soft warm hug fabric rustle against jacket sleeve, contented tiny sigh
+    dialogue: []
+    trim_start: 0.05
+    target_duration: 4.5
+    mute_native_audio: false
+
+  - id: "s22"
+    act: "Act 4: 起身相拥·高甜反将"
+    title: "垂眸宠溺约法三章"
+    scene: "apartment_dining"
+    scene_angle: "window_standing_medium"
+    characters: ["aemeath", "rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      Exact trimmed-cut continuation from s21 nestled end frame: Aemeath (standing) on SCREEN-LEFT
+      holding Male Rover's unbandaged INNER right arm with her cheek resting on his shoulder; Male
+      Rover (standing in three-quarter front-left view) on SCREEN-RIGHT gazing fondly down to lower
+      SCREEN-LEFT at her (white-bandaged OUTER left forearm on outer SCREEN-RIGHT), tall sunlit
+      windows and cool grey sheer curtains glowing behind them.
+    prop_state: >-
+      No handheld props; Aemeath stays linked onto Rover's inner right arm while the silver smart
+      keycard remains untouched on the tabletop below.
+    continuity_refs: []
+    chain_from_prev_last_frame: true
+    chain_frame_mode: "trimmed_cut"
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Exact continuation from s21 trimmed-cut end frame: romantic eye-level medium two-shot before
+      tall sunlit apartment windows and cool grey sheer curtains with Aemeath on screen-left hugging
+      Male Rover's inner right arm and resting her cheek contentedly against his right shoulder with
+      closed eyes.
+    video_prompt: >-
+      Gentle cinematic micro-orbit medium two-shot maintaining exact 3D-NPR UE5 cutscene rendering.
+      Male Rover on screen-right looks down fondly at Aemeath snuggled on his unbandaged inner right
+      arm (his outer left forearm retaining its canonical white bandage) and speaks with warm, softly
+      teasing indulgence; hearing his condition, Aemeath flutters her lashes and opens her sparkling
+      golden-amber starry eyes with a hint of playful mischief.
+    sfx_prompt: >-
+      Warm subtle chuckle breath, soft sleeve fabric shift, quiet sunlit apartment ambience
+    dialogue:
+      - speaker: "rover"
+        text: "不过只准盖同一条被子，不许乱动"
+        emotion: "fond, softly teasing, indulgent warmth"
+    trim_start: 0.05
+    target_duration: 4.8
+    mute_native_audio: false
+
+  - id: "s23"
+    act: "Act 4: 起身相拥·高甜反将"
+    title: "猫系甜笑狡黠反将"
+    scene: "apartment_dining"
+    scene_angle: "window_standing_medium"
+    characters: ["aemeath"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree standing-height tight close-up: Aemeath (standing) positioned SCREEN-LEFT-CENTER
+      lifting her chin slightly from Male Rover's blurred charcoal tactical shoulder edge on far
+      SCREEN-RIGHT, gazing upward toward SCREEN-RIGHT; small cyan-white feathered hair clip strictly
+      on her left temple (inner window-facing side) and left ponytail wing ornament glowing in crisp
+      diagonal window rim light.
+    prop_state: >-
+      Tight face-and-shoulder standing close-up with zero props in frame; Rover's dark charcoal
+      shoulder edge anchors spatial proximity on far right.
+    continuity_refs: ["s20"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Tight radiant cinematic close-up 3D-NPR UE5 cutscene shot of Aemeath standing on screen-left
+      lifting her chin slightly from Male Rover's blurred charcoal tactical jacket shoulder edge on
+      far screen-right, looking playfully upward toward screen-right with a victorious, irresistibly
+      sweet cat-like smile and subtle translucent lip-gloss highlight, delicate rosy cheeks,
+      jewel-like golden-amber starry eyes glowing under crisp diagonal window rim-light, small
+      cyan-white feathered clip strictly on her left temple, sunlit cool grey sheer curtains blurred
+      behind.
+    video_prompt: >-
+      Slow subtle zoom-in close-up maintaining exact 3D-NPR cutscene shading. Aemeath tilts her chin
+      playfully upward toward screen-right, narrowing her luminous starry golden-amber eyes into
+      crescent moons with a sweetly triumphant, teasing cat-like smile as fine micro dust motes drift
+      softly around her backlit rose-pink hair.
+    sfx_prompt: >-
+      Sweet playful tiny giggle breath, delicate silk hair ribbon and sleeve rustle, warm room tone
+    dialogue:
+      - speaker: "aemeath"
+        text: "那我可不保证哦～"
+        emotion: "playful, sweetly triumphant, softly teasing upward lilt"
+    trim_start: 0.2
+    target_duration: 4.5
+    mute_native_audio: false
+
+  - id: "s24"
+    act: "Act 4: 起身相拥·高甜反将"
+    title: "定海神针失笑认栽"
+    scene: "apartment_dining"
+    scene_angle: "angle_right_side"
+    characters: ["rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room standing reverse-angle close-up matching s12: Male Rover (standing) on
+      SCREEN-RIGHT-CENTER looking fondly downward toward lower SCREEN-LEFT at Aemeath; bright warm-cool
+      tall window daylight streams strictly from the SCREEN-LEFT frame edge, muted cool slate-grey
+      interior wall blurred behind him (strictly no windows on right).
+    prop_state: >-
+      Shoulder-up standing close-up with zero handheld props.
+    continuity_refs: ["s12", "s20"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Reverse-angle close-up 3D-NPR UE5 cutscene shot of Male Rover standing on screen-right looking
+      fondly downward toward screen-left matching s12 lighting, crisp morning window daylight
+      streaming from the left frame edge across his jet-black hair, black stud earrings, and
+      gold-trimmed grey collar, expression pausing for half a beat in amused affectionate defeat,
+      soft blurred cool slate-grey interior wall behind with strictly no window on the right.
+    video_prompt: >-
+      Steady cinematic close-up maintaining exact 3D-NPR cutscene shading. After a half-second
+      amused pause, Male Rover lets out a quiet, helplessly fond chuckle, shaking his head ever so
+      slightly as his deep golden-amber eyes fill with gentle indulgence while speaking softly toward
+      screen-left.
+    sfx_prompt: >-
+      Quiet warm male chuckle exhale, subtle collar movement, peaceful morning room ambience
+    dialogue:
+      - speaker: "rover"
+        text: "真是拿你一点办法都没有。"
+        emotion: "helplessly fond chuckle, warm affectionate sigh"
+    trim_start: 0.2
+    target_duration: 4.0
+    mute_native_audio: false
+
+  - id: "s25"
+    act: "Act 4: 起身相拥·高甜反将"
+    title: "晨光银卡相依余韵"
+    scene: "apartment_dining"
+    scene_angle: "master_wide"
+    characters: ["aemeath", "rover"]
+    generation_mode: "frames_to_video"
+    blocking_axis: >-
+      180-degree dining-room master wide closing composition matching s10 with STRICTLY ONLY TWO
+      CHAIRS total: two framed minimalist art prints and standing floor lamp on SCREEN-LEFT, tall
+      floor-to-ceiling city windows and cool grey sheer curtains in BACK-CENTER/RIGHT, matte dark
+      wood dining table in lower foreground (the single left wooden chair pushed slightly back at an
+      angle matching s20 stand-up trace, strictly NO third chair). In sunlit midground before the
+      tall window, Aemeath (standing) on SCREEN-LEFT and Male Rover (standing in three-quarter
+      front-left view) on SCREEN-RIGHT face inward: Aemeath lovingly holds Rover's unbandaged INNER
+      right arm (his outer SCREEN-RIGHT LEFT forearm wrapped in his canonical white cloth bandage)
+      and leans her head softly against his shoulder.
+    prop_state: >-
+      Complete prop conservation finale: resting undisturbed in a crisp diagonal sunbeam on the
+      foreground matte dark wood tabletop sit ONLY three items — the woven bread basket (center-left),
+      the confiscated brushed metallic-silver smart keycard lying flat right beside it, and the
+      single matte beige-grey ceramic coffee mug (center-right) — strictly ZERO flower vase, ZERO
+      plants, ZERO extra cups; neither character holds any prop.
+    continuity_refs: ["s10", "s20"]
+    chain_from_prev_last_frame: false
+    transition_in: "cut"
+    transition_duration: 0.0
+    keyframe_prompt: >-
+      Cinematic wide 3D-NPR UE5 cutscene closing shot in sunlit modern slate-grey apartment dining
+      room matching s10 architecture with STRICTLY ONLY TWO DINING CHAIRS IN THE ENTIRE ROOM (one
+      single wooden chair on the left pushed slightly back from the table end, and one single dark
+      chair on the right — STRICTLY NO third chair beside the table): in crisp foreground sunbeam on
+      the matte dark wood dining table sit ONLY three items — the woven bread basket (center-left),
+      the confiscated brushed metallic-silver smart keycard lying flat right beside it, and the
+      single matte ceramic coffee mug (center-right), strictly zero flower vase or plants; two
+      framed prints and grey floor lamp on screen-left; in sunlit midground before the tall misty
+      city windows and cool grey sheer curtains, Aemeath stands on screen-left happily holding Male
+      Rover's unbandaged INNER RIGHT arm (strictly zero white bandage on his inner right arm) and
+      leaning her head against his right shoulder, while Male Rover stands on screen-right in
+      three-quarter front-left view (gold dog-tag pendant on front chest) with his canonical white
+      cloth forearm bandage wrapped STRICTLY ONLY on his OUTER SCREEN-RIGHT LEFT forearm.
+    video_prompt: >-
+      Slow poetic pull-back wide shot with softly drifting sunlit micro dust motes. In the warm
+      midground before the tall city windows, Aemeath leans blissfully against Male Rover's right
+      shoulder holding his unbandaged inner right arm (his outer left forearm retaining its canonical
+      white bandage) with her rose-pink ponytail swaying gently while Rover gazes down beside her
+      with a quiet fond smile, as in the crisp foreground sunbeam the forgotten silver smart keycard
+      rests peacefully beside the woven bread basket and single ceramic mug.
+    sfx_prompt: >-
+      Peaceful sunlit morning apartment room tone, very faint gentle breeze against window sheer
+      curtain
+    dialogue: []
+    trim_start: 0.2
+    target_duration: 4.0
+    mute_native_audio: false

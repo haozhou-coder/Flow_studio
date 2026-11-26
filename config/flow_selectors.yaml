@@ -1,0 +1,107 @@
+# Google Flow 实时校准后的页面选择器配置（2026-11-23 已对接 flow.google.com 实机验证）
+# 同时兼容简体中文与英文界面，Playwright CDP 与 T3 内置浏览器双后端共用。
+
+meta:
+  flow_url: "https://flow.google.com"
+  calibrated: true
+  calibrated_at: "2026-11-23"
+  notes: >-
+    实机验证于 flow.google.com (Google AI ULTRA)：统一设置触发器、contenteditable 提示框、
+    素材选择器 ([role='dialog'] button[role='option'])、首尾帧槽位 (开始/结束)、
+    Nano Banana 2.1 (0点数生图) 与 Omni 1.2 Flash (720p x1)。
+
+login_check:
+  sign_in_buttons:
+    - "button:has-text('Sign in')"
+    - "a:has-text('Sign in')"
+    - "button:has-text('登录')"
+    - "button:has-text('Create with Flow')"
+  workspace_ready:
+    - "button:has-text('新建项目')"
+    - "button:has-text('New project')"
+    - "div[role='textbox'][contenteditable='true']"
+
+project:
+  new_project_button:
+    - "button:has-text('新建项目')"
+    - "button:has-text('New project')"
+
+composer:
+  prompt_input:
+    - "div[role='textbox'][contenteditable='true']"
+    - "div[aria-label='您希望创作什么？']"
+    - "[role='textbox'][contenteditable='true']"
+
+  submit_button:
+    - "button[aria-label='开始生成']"
+    - "button[type='submit']:has-text('arrow_forward')"
+    - "button[aria-label*='Generate' i]"
+
+  settings_button:
+    - "button[aria-label='设置触发器']"
+    - "button[aria-label*='Settings' i]"
+
+  clear_prompt_button:
+    - "button[aria-label='清除提示']"
+    - "button[aria-label*='Clear prompt' i]"
+
+  remove_chip_buttons:
+    - "button[aria-label='素材']:has-text('cancel')"
+    - "button[aria-label='图片素材']:has-text('cancel')"
+    - "button[aria-label*='Remove' i]:has-text('cancel')"
+
+  start_frame_slot:
+    - "button:text-is('开始')"
+    - "button:text-is('Start')"
+    - "button:has-text('首帧')"
+
+  end_frame_slot:
+    - "button:text-is('结束')"
+    - "button:text-is('End')"
+    - "button:has-text('尾帧')"
+
+  add_asset_button:
+    - "button[aria-label='在提示框中添加素材']"
+    - "button[aria-label*='Add' i][type='button']"
+
+  upload_media_button:
+    - "button[aria-label='上传媒体']"
+    - "[role='dialog'] button:has-text('upload')"
+    - "button[aria-label*='Upload' i]"
+
+  model_dropdown:
+    - "button[aria-label='选择模型系列']"
+    - "button[aria-label*='Model' i]"
+
+  file_input:
+    - "input[type='file']"
+
+results:
+  video_elements:
+    - "flow-grid-tile-container img[alt*='视频']"
+    - "flow-grid-tile-container img[alt*='video' i]"
+    - "video[src]"
+  download_media_button:
+    - "button[aria-label='下载媒体内容']"
+    - "button[aria-label='下载']"
+    - "button[aria-label*='Download' i]"
+  back_to_project_button:
+    - "button[aria-label='返回按钮，用于前往上一页']"
+    - "button[aria-label*='Back' i]"
+  image_elements:
+    - "img[src*='/asb/']"
+    - "img[src*='storage.googleapis.com']"
+    - "img[src*='googleusercontent.com']"
+  error_indicators:
+    - "生成失败"
+    - "无法生成"
+    - "违反政策"
+    - "点数不足"
+    - "自动化"
+    - "无法验证"
+    - "人机验证"
+    - "automated"
+    - "reCAPTCHA"
+    - "Something went wrong"
+    - "Failed to generate"
+    - "out of credits"

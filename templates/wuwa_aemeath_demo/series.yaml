@@ -1,0 +1,1160 @@
+# 系列圣经（Series Bible）—— 《鸣潮》星炬学院·爱弥斯 / 漂泊者 / 琳奈 120s 连续漫剧资产库
+# 已结合官方 3D 模型、拉海洛主线设定与原版中文 CV（王雅欣 / 马洋 / 朱婧）完成全面校准，
+# 同时支持「常态造型」与「星炬学院校服造型」，并内置多机位无人空景底图配置（0点数预生成）。
+
+series_id: "wuwa_aemeath_7days"
+title: "鸣潮·星炬学院连续漫剧系列（爱弥斯 / 漂泊者 / 琳奈）"
+language: "zh-CN"
+
+visual_style:
+  art_style: >-
+    High-budget Wuthering Waves semi-lineless painterly 3D-NPR theatrical anime movie frame (museum-grade
+    cinematic cutscene key-art craftsmanship), shot on 50mm-85mm anamorphic cinema lenses with understated
+    filmic color grading: moody cool charcoal-slate interior shadows carved by sculptural directional light
+    and crisp graphic hair-bang cast shadows rather than flat studio fill; every facial and hair contour
+    rendered semi-lineless with hair-thin (~0.5px) dissolving colored edges (NEVER thick black outlines and
+    NEVER flat TV-anime cel shading); luminous translucent cool porcelain skin with whisper-soft natural blush
+    (ZERO blush hatch-lines) and warm peach subsurface edges along shadow boundaries; radiant liquid-amber
+    crystalline eyes with deep dark burgundy-mahogany upper shadow contrasting against fiery molten honey-gold
+    below, razor-sharp cream-gold starlight pupils finely rimmed in warm orange-crimson, prominent moist white
+    catchlight, and painterly feathery crimson-maroon eyelashes; gossamer-thin muted rose-brown hairline lips
+    with tiny varied dust-like specular glints; velvety matte-silky layered hair ribbons with deep occlusion
+    crevices and zero chunky white highlight blobs; refined breathable matte woven fabrics (fine cotton-knit,
+    brushed wool-twill, matte canvas, raw-hem denim) with natural understated folds; true slender 7.5-to-7.8-head
+    proportions across every shot size with vivid 17-year-old living candid micro-expressions
+  aspect_ratio: "16:9"
+  style_anchor_images:
+    - "assets/lookdev/aemeath_face_v09_master.png"
+    - "assets/lookdev/rover_home_face_v09_master.png"
+  negative_guidance: >-
+    no thick black cartoon outlines, no flat TV-anime cel shading, no chunky zig-zag white hair highlights,
+    no lace or scalloped dot halo artifacts on hair, no plastic vinyl or PVC clothing shine, no glossy
+    synthetic fabric glare, no bright flat studio fill washout, no bobblehead or chibi proportions, no blurry
+    doll faces, no dead blank NPC stares, no mature cold squinting scowls on teenage characters, no combat
+    holsters indoors, no tactical gloves at breakfast, no office handbag, no sheer office pantyhose, no
+    mirrored asymmetrical accessories, no game UI icons, no background music, no singing, no subtitles, no
+    watermark, no deformed fingers
+
+flow_defaults:
+  flow_url: "https://flow.google.com"
+  cdp_url: "http://127.0.0.1:9222"
+  # 复用同一 Google Flow 项目地址，保证同一系列共享角色/空景素材库
+  project_url: "https://flow.google.com/project/4fa0ce47-20fa-45db-97c1-51dd855abc7d"
+  image_model: "Nano Banana 2.1"
+  image_thinking: "deep"
+  video_model: "Omni 1.2 Flash"
+  video_resolution: "720p"
+  # 推荐省点数定剪流程：默认 720p 试跑全片定剪，定稿后仅对精选高光镜头设 download_quality_override: "4k"
+  download_quality: "720p"
+  aspect_ratio: "16:9"
+  outputs_per_prompt: 1
+  generation_timeout_sec: 360
+  cooldown_sec: 15.0
+
+characters:
+  aemeath:
+    id: "aemeath"
+    name: "爱弥斯"
+    height_cm: 163
+    canonical_cv: "王雅欣（鸣潮官方中配）"
+    personality: >-
+      外在活泼元气、古灵精怪的星炬学院传奇隧者适格者与虚拟歌姬“飞行雪绒”，爱恶作剧与分享快乐；
+      内里细腻珍视陪伴，对漂泊者有着深厚依恋与双向信任，嘴硬心软、被温柔反杀时容易脸红害羞。
+    asymmetry_lock: >-
+      small cyan-white feathered hair clip STRICTLY on character's LEFT temple (viewer's right when facing camera);
+      tall glowing cyan-white wing ornament on character's LEFT side of her slender vertical cyan ponytail halo-arc;
+      glowing crystalline cyan heart resonance mark centered on upper chest; tiny gold four-point star emblem
+      on her LEFT bodice cup; true slender 7.5-head realistic-anime 3D in-game proportions (small refined head, NOT bobblehead); NEVER mirror
+    appearance: >-
+      young anime woman (Aemeath from Wuthering Waves, real in-game 3D CG character model with
+      slender 7.5-head realistic-anime 3D proportions, small delicate sculpted 3D face and narrow
+      refined shoulders) with long silky rose-pink hair tied in a high flowing ponytail framed by
+      her delicate luminous cyan vertical halo-arc with a tall glowing cyan-white wing ornament on
+      her left side and a small white-cyan feathered hair clip on her left temple, fine layered
+      bangs casting crisp 3D shadows on her brow, refined golden-amber eyes with four-point
+      starlight pupils, pearl-white and deep-navy futuristic sleeveless bodysuit with fine metallic
+      gold filigree, glowing crystalline cyan heart resonance mark centered on upper chest, tiny
+      gold four-point star on her left bodice cup, ruby-pink heart gem with dark navy bow below the
+      bust, detached translucent iridescent starry sleeves with ruffled white tops, luminous cyan
+      wrist rings and fitted white gloves (NO weapon sword in casual apartment scenes)
+    voice_style: >-
+      bright, lively, crystal-clear sweet young Mandarin Chinese female anime voice matching Wuthering Waves
+      Aemeath's original CN actress (Wang Yaxin): playful, bubbly, mischievous idol-girl sparkle with light
+      teasing cadence when joking, softening into tender airy sincerity in heartfelt moments
+    reference_images:
+      - "assets/ingame_3d/aemeath_3d_turnaround.png"
+      - "assets/ingame_3d/aemeath_3d_face.png"
+
+  aemeath_home:
+    id: "aemeath_home"
+    name: "爱弥斯"
+    height_cm: 163
+    canonical_cv: "王雅欣（鸣潮官方中配）"
+    personality: >-
+      同居第三天清晨居家日常态爱弥斯（星辉晨羽·方案B软糯露肩细针织版）：卸下战斗服换上软糯微露锁骨的一字肩乳白细针织毛衣与深海蓝冰青镶边百褶短裙，
+      清透软萌又古灵精怪，嘴硬心软、藏不住小得意，被温柔反杀时耳尖瞬间绯红。
+    acting_habits: >-
+      vibrant 17-year-old teenage idol-girl living micro-habits (preserve fresh short mid-face, petite delicate
+      nose, and softly rounded youthful cheeks tapering to a refined V-chin — never mature cold squinting!):
+      energetic playful head-tilts (~25-35 degrees) leaning into personal space, bright open sparkling golden
+      starlight eyes glancing playfully from beneath wispy diagonal bangs, effortless gossamer-thin gently
+      upturned closed micro-smile holding back a clever giggle (no heavy lips or dark corner dimples), quick
+      flustered eye-darts sideways before trying to act innocent when caught red-handed, unconsciously tugging
+      her cozy knit sleeve cuffs when pouting, rapid double eyelash flutters and soft rose-pink ear-tip blush
+      when teased back, lively bouncy ponytail sway matching emotional beats
+    asymmetry_lock: >-
+      sleek vertical metallic champagne-gold and warm-ivory geometric winged-shield hair brooch STRICTLY on
+      character's LEFT temple (viewer's right when facing camera, right temple 100% bare); sculpted translucent
+      ice-cyan and pearlescent-white architectural crescent star-tiara arching above her crown with sharp spiky
+      4-point crystal star apex and sweeping layered translucent crystal wing fins on character's LEFT side of her
+      high ponytail base (ZERO opaque white cartoon feathers); beveled metallic gold four-point star button with
+      compact short pale-cyan ribbon tab strictly on her anatomical LEFT skirt waist; single thin midnight-navy
+      shoulder strap with tiny beveled gold 4-point star charm strictly on her anatomical RIGHT shoulder (viewer's
+      left, matching her v3.5 Lookdev master card, with anatomical left shoulder 100% smooth bare skin); gem-faceted
+      translucent cyan crystalline heart resonance mark 100% unobstructed centered on bare upper chest; natural
+      slender bare hands and shapely bare legs (ZERO combat gloves, ZERO stockings); true 7.4-head Kuro voluptuous
+      hourglass proportions; NEVER mirror
+    appearance: >-
+      young anime woman (Aemeath from Wuthering Waves, matching her attached v3.5 semi-lineless painterly 3D-NPR
+      Lookdev hero stills with true 7.4-head Kuro voluptuous hourglass proportions — small refined head, slender
+      narrow shoulders, full rounded bust softly sculpting her knit, sharply cinched high wasp-waist, curvy hips,
+      and 55% ultra-long plush shapely bare legs — razor-sharp theatrical facial refinement, luminous translucent
+      creamy-porcelain skin with delicate cherry-peach blush, hyper-detailed deep burgundy-to-molten-amber
+      crystalline four-point starlight eyes with orange-rimmed stars and painterly crimson-maroon lashes, and
+      gossamer-thin rose-brown hairline lips with sheer juicy gloss glints) with luminous backlit pastel sakura-rose
+      pink hair (#E88EA4) styled in a softly flowing high ponytail cascading visibly past her waist with airy wispy
+      bangs, crowned by her sculpted translucent ice-cyan and pearlescent-white crescent star-tiara with spiky
+      4-point crystal star apex and sweeping translucent crystal wing fins wrapping her ponytail base, plus her sleek
+      vertical metallic champagne-gold and warm-ivory winged-shield hair brooch strictly on her left temple (viewer's
+      right) and her gem-faceted translucent aqua-cyan crystalline heart resonance mark unobstructed centered on her
+      bare upper chest; dressed in her flattering lightweight tactile morning homewear: a whisper-light fitted
+      stretch fine-ribbed ivory-white combed cotton-knit off-shoulder lounge top draping smoothly across her bare
+      collarbones and sculpting her feminine curves (with strictly ONE thin midnight-navy shoulder strap + tiny
+      beveled gold 4-point star charm on viewer's left, leaving viewer's right shoulder 100% clean bare skin), tucked
+      cleanly into a high-waisted tailored matte heavyweight brushed wool-twill deep midnight-navy (#24334F)
+      box-pleated mini-skirt trimmed with soft ice-blue (#A6D4F0) along the bottom hem and a beveled metallic gold
+      4-point star button with neat compact short pale-cyan satin ribbon tab on her left waist, natural slender bare
+      hands and plush long bare legs indoors wearing dainty matte ivory cotton house slippers (strictly NO plastic
+      vinyl sheen, NO combat gloves, NO stockings, NO heels, NO handbag, NO weapon)
+    voice_style: >-
+      bright, lively, crystal-clear sweet young Mandarin Chinese female anime voice matching Wuthering Waves
+      Aemeath's original CN actress (Wang Yaxin): playful, bubbly, mischievous idol-girl sparkle with light
+      teasing cadence when joking, softening into tender airy sincerity in heartfelt moments
+    reference_images:
+      - "assets/lookdev/aemeath_home_lookdev.png"
+      - "assets/lookdev/aemeath_face_v09_master.png"
+    face_reference_image: "assets/lookdev/aemeath_face_v09_master.png"
+
+  aemeath_school:
+    id: "aemeath_school"
+    name: "爱弥斯"
+    height_cm: 163
+    canonical_cv: "王雅欣（鸣潮官方中配）"
+    personality: >-
+      星炬学院校服日常态爱弥斯：元气俏皮、爱拉着同伴搞校园大事件，笑容灿烂，偶尔小傲娇。
+    asymmetry_lock: >-
+      small cyan-white feathered wing hair clip STRICTLY on character's LEFT temple (viewer's right when facing camera);
+      oval gold Startorch Academy crest badge STRICTLY on her LEFT jacket chest; bright yellow bow tie centered at neck;
+      long loose straight rose-pink hair worn down (NOT ponytail); NEVER mirror
+    appearance: >-
+      young anime woman (Aemeath from Wuthering Waves in official Startorch Academy school uniform)
+      with long silky straight rose-pink hair worn loose down past her shoulders, ahoge curl on top,
+      small white-cyan feathered hair clip on her left temple, deeply detailed golden-amber eyes with
+      glowing four-point starlight pupils, tailored indigo-purple academy blazer with metallic gold
+      piping and oval gold badge on left chest, crisp white inner waistcoat, black high-collar shirt
+      with gold embroidery, bright yellow ribbon bow tie pinned with a round gold medallion brooch
+    voice_style: >-
+      bright, lively, crystal-clear sweet young Mandarin Chinese female anime voice matching Wuthering Waves
+      Aemeath's original CN actress (Wang Yaxin): cheerful, expressive, playful student energy
+    reference_images:
+      - "assets/official/aemeath_school_clean.png"
+      - "assets/official/aemeath_official_3d_face.png"
+
+  rover:
+    id: "rover"
+    name: "漂泊者"
+    height_cm: 178
+    canonical_cv: "马洋（鸣潮官方中配）"
+    personality: >-
+      沉稳可靠、从容温和的全员定海神针，话不多但总能精准吐槽和默默兜底；
+      面对爱弥斯的古灵精怪与琳奈的闯祸胡闹，常带冷静纵容与淡淡冷幽默。
+    asymmetry_lock: >-
+      white cloth forearm bandage above black cuff, purple-gem wrist bracelet, and black tactical glove
+      STRICTLY ONLY on character's LEFT wrist/forearm; rolled jacket sleeve with white cuff on RIGHT
+      forearm showing bare skin above black glove with STRICTLY ZERO white bandage; small black stud
+      earrings on both ears; long thin black low rat-tail at nape; true tall 7.8-head 3D proportions
+      (small sculpted head, broad structured leather shoulders ~2.8x head width, NOT bobblehead); NEVER swap arms
+    appearance: >-
+      handsome young anime man (Male Rover from Wuthering Waves, real in-game 3D CG character model
+      with tall 7.8-head realistic-anime 3D proportions, small sharp sculpted 3D head, slender neck,
+      and broad crisp structured shoulders) with layered messy jet-black short hair and long thin
+      low black rat-tail with gold hair-clasp behind neck, calm deep golden-amber eyes with crisp
+      3D bang cast shadows across nose and cheek, small black stud earrings on both ears, matte-
+      satin charcoal-black cropped tactical leather jacket with crisp stitched seams, metallic
+      buckles, and folded white sleeve cuffs, white forearm bandage wrapped strictly around his left
+      wrist above a black tactical glove with purple-gem bracelet (bare unbandaged right forearm),
+      pale grey high-collar inner shirt with thin gold collar trim and hanging gold rectangular
+      dog-tag chest pendant, detailed tactical belt with metallic buckle and silver-gold pouch
+    voice_style: >-
+      warm, calm, resonant low-mid young Mandarin Chinese male anime voice matching Wuthering Waves
+      Male Rover's original CN actor (Ma Yang): steady, composed, unhurried delivery with gentle dry
+      humor and reassuring quiet strength
+    reference_images:
+      - "assets/ingame_3d/rover_3d_turnaround.png"
+      - "assets/ingame_3d/rover_3d_face.png"
+
+  rover_home:
+    id: "rover_home"
+    name: "漂泊者"
+    height_cm: 178
+    canonical_cv: "马洋（鸣潮官方中配）"
+    personality: >-
+      同居第三天清晨公寓居家轻常服态男漂泊者（拉海洛晨间精纺羊毛针织便装）：彻底卸下战斗枪套、装甲腰封、硬皮衣与黑皮手套，
+      保持冷静从容的定海神针气场与淡淡冷幽默，温暖自然裸手更显清晨宠溺感。
+    acting_habits: >-
+      calm grounded living male micro-habits: glancing down briefly at Aemeath's mischievous prop or fidgeting
+      hands for a half-beat before lifting his eyes to meet hers with a barely perceptible single-brow quirk,
+      keeping a deadpan composed mouth for a beat before one corner softens slowly into a quiet indulgent half-smile,
+      unhurried steady breathing and gentle lingering hand warmth when ruffling hair or whispering close to her ear
+    asymmetry_lock: >-
+      clean narrow matte white woven cotton wrist-wrap and subtle dark-violet crystal cord bracelet STRICTLY ONLY on
+      character's anatomical LEFT wrist (viewer's right when facing camera); cuffed matte pale-grey sleeve on
+      anatomical RIGHT forearm (viewer's left) showing 100% bare unbandaged skin and bare wrist; BOTH hands are 100%
+      CLEAN NATURAL BARE HANDS with STRICTLY ZERO black combat gloves; small matte-black stud earrings on both ears;
+      thin low black rat-tail with brushed-gold clasp at nape; brushed-gold rectangular dog-tag centered on chest;
+      tall 7.8-head proportions (15cm taller than 163cm Aemeath); NEVER swap arms
+    appearance: >-
+      fresh 18-year-old slender teenage anime bishounen boy (Male Rover from Wuthering Waves, matching his attached
+      v3.5 semi-lineless painterly 3D-NPR Lookdev hero stills with authentic 7.4-to-7.8-head sleek Kuro bishounen
+      proportions — compact short youthful mid-face, soft delicate narrow V-tapered teenage jawline and petite chin,
+      smooth un-hollowed luminous porcelain cheeks, tiny minimalist anime nose, large bright open luminous molten
+      golden-amber eyes, smooth slender youthful neck with ZERO drawn tendons, compact sleek teenage shoulders ~2.0x
+      head width, short lean torso, high cinched waist, and 57% razor-long slim tapered athletic teen legs) with airy
+      voluminous layered jet-black short hair (#1A1D22) with soft low feathered bangs framing his eyes and thin low
+      black nape rat-tail, plus crisp matte-obsidian stud earrings; dressed in his ultra-refined tailored morning
+      loungewear: an unbuttoned slim-tailored WAIST-LENGTH CROPPED matte charcoal-black (#20242B) fine woven wool-
+      twill casual lounge jacket terminating cleanly at his high belt waist (clean dark charcoal collar with ZERO
+      yellow cloth patches, sleeves casually cuffed to mid-forearm revealing matte pale cool-grey cotton lining,
+      ZERO tactical chest pockets, ZERO leather armor), layered over his fitted finely-ribbed matte pale cool-grey
+      (#CFD6DF) combed cotton-knit mock-turtleneck inner sweater topped cleanly by a sculpted brushed antique-gold
+      V-notched throat collar clasp (#E2BE6B) and hanging chamfered framed metallic gold rectangular dog-tag pendant
+      with bold recessed matte-black vertical slotted center cutout, high-waisted slim-tapered matte dark-slate
+      (#262A31) wool-flannel lounge trousers fastened with a chamfered H-profile machined dark-gunmetal techwear
+      belt buckle, sleek low-profile matte charcoal indoor lounge slippers, and 100% clean natural bare teenage hands
+      with a crisp multi-layered narrow white cotton wrist-wrap and braided dark cord bracelet featuring a faceted
+      deep-violet crystal prism bead strictly on his anatomical LEFT wrist ONLY (STRICTLY ZERO combat gloves, ZERO
+      DOC armor belt, ZERO waist pouches, ZERO thigh gun holsters, ZERO sword)
+    voice_style: >-
+      warm, calm, resonant low-mid young Mandarin Chinese male anime voice matching Wuthering Waves
+      Male Rover's original CN actor (Ma Yang): steady, composed, unhurried delivery with gentle dry
+      humor and reassuring quiet strength
+    reference_images:
+      - "assets/lookdev/rover_home_lookdev.png"
+      - "assets/lookdev/rover_home_bust_jewelry.png"
+      - "assets/lookdev/rover_home_face_v09_master.png"
+    face_reference_image: "assets/lookdev/rover_home_face_v09_master.png"
+
+  rover_school:
+    id: "rover_school"
+    name: "漂泊者"
+    height_cm: 178
+    canonical_cv: "马洋（鸣潮官方中配）"
+    personality: >-
+      星炬学院校服日常态男漂泊者：冷静可靠、负责给爱弥斯和琳奈收拾烂摊子的稳重搭档，偶有冷幽默反杀。
+    asymmetry_lock: >-
+      round silver-navy Startorch Academy emblem badge STRICTLY on character's LEFT blazer chest
+      (viewer's right when facing camera); gold rectangular dog-tag pendant hanging cleanly over brown-gold
+      necktie at center chest; small black stud earrings on both ears; NEVER mirror
+    appearance: >-
+      handsome young anime man (Male Rover from Wuthering Waves in official Startorch Academy school uniform)
+      with layered messy jet-black short hair, calm deep golden-amber eyes, small black stud earrings on
+      both ears, crisp tailored jet-black academy blazer with metallic gold shoulder stripes and lapel trim,
+      round silver-navy Startorch Academy badge on left chest, black shirt with gold-trimmed collar,
+      gold-brown gradient necktie, hanging gold rectangular chest pendant over a crisp white inner vest
+    voice_style: >-
+      warm, calm, resonant low-mid young Mandarin Chinese male anime voice matching Wuthering Waves
+      Male Rover's original CN actor (Ma Yang): steady, gently deadpan and dependable
+    reference_images:
+      - "assets/official/rover_school_clean.png"
+      - "assets/official/rover_official_sheet.png"
+
+  lynae:
+    id: "lynae"
+    name: "琳奈"
+    height_cm: 165
+    canonical_cv: "朱婧（鸣潮官方中配）"
+    personality: >-
+      星炬学院预科生潮酷辣妹，洒脱张扬、行动力拉满、爱飙科考摩托/玩轮滑涂鸦/吹泡泡糖；
+      嘴炮犀利、鬼点子多，外刚内柔且极度珍惜现在的校园与伙伴。
+    asymmetry_lock: >-
+      cute white skull hair clip STRICTLY on character's LEFT temple; braided side hair loop on her LEFT
+      side; glowing cyan four-point star dangle earrings on both ears (with black ear cuffs on left ear);
+      chunky silver-black headphones worn around neck; true tall slender 7.8-head in-game 3D model
+      proportions (small refined head, slim shoulders, long slender torso, NOT bobblehead); NEVER mirror
+    appearance: >-
+      stylish young anime woman (Lynae from Wuthering Waves, real in-game 3D CG character model with
+      tall slender 7.8-head realistic-anime 3D proportions, small sharp sculpted 3D face and slim
+      shoulders) with long platinum-champagne blonde hair tinted mint-green at the tips, braided
+      side loop on her left side, cute white skull hair clip on her left temple, vibrant violet-blue
+      eyes with crimson lower-lash accents, glowing cyan four-point star dangle earrings, chunky
+      metallic silver-black headphones resting around her neck, tucked crisp white collared button-
+      up shirt with loosened mint-to-lime gradient necktie and black shoulder harness straps,
+      transparent academy ID badge clipped at waist belt over a black pleated mini-skirt, and an
+      oversized iridescent holographic white-and-cyan jacket draped casually off her shoulders
+    voice_style: >-
+      crisp, energetic, breezy cheeky young Mandarin Chinese female anime voice matching Wuthering Waves
+      Lynae's original CN actress (Zhu Jing): upbeat, confident gyaru-streetwise cadence, quick snappy
+      delivery with playful teasing inflection
+    reference_images:
+      - "assets/ingame_3d/lynae_3d_turnaround.png"
+      - "assets/ingame_3d/lynae_3d_face.png"
+
+  lynae_casual:
+    id: "lynae_casual"
+    name: "琳奈"
+    height_cm: 165
+    canonical_cv: "朱婧（鸣潮官方中配）"
+    personality: >-
+      星炬学院预科生潮酷辣妹清晨外援潮装态（真织物精纺棉斜纹+毛边牛仔版）：极地白拼薄荷青精纺棉帆布街头短夹克+
+      细罗纹黑棉抹胸+森绿麂皮银骷髅腰带+纯白毛边铆钉牛仔短裙+拉丝铝Δ机能小包，洒脱张扬、俏皮爱吹泡泡糖。
+    acting_habits: >-
+      breezy streetwise gyaru living micro-habits: playful chin-tilt and single-brow cocked conspiratorial grin,
+      snappy quick bubblegum pop pulled cleanly back in before speaking, effortless nimble finger-twirl of the silver
+      keycard, cheeky crisp one-eye wink paired with a light shoulder shrug and quick amused glance
+    asymmetry_lock: >-
+      cute matte-white skull hair clip STRICTLY on character's LEFT temple (viewer's right when facing camera);
+      braided side hair loop on her LEFT side; glowing cyan four-point star dangle earrings on both ears (with two
+      tiny black ear cuffs on LEFT ear); chunky brushed-aluminum and matte-black headphones around neck; compact
+      brushed-aluminum and charcoal hard-shell Delta tech mini-pouch with glowing ice-blue crystal cube charm clipped
+      at her hip; tall slender 7.8-head proportions; NEVER mirror
+    appearance: >-
+      stylish 18-year-old anime woman (Lynae from Wuthering Waves, matching her attached v3.5 semi-lineless painterly
+      3D-NPR Lookdev hero stills with authentic 7.7-head Kuro supermodel tall-maiden proportions — small refined head,
+      delicate narrow bare shoulders, distinct full firm rounded youthful bust, hyper-cinched bare wasp-waist, sleek
+      curvy hips, and 58-60% ultra-long sculpted supermodel thighs & long slender calves with bare ankles — razor-
+      sharp theatrical facial refinement, luminous creamy-porcelain skin with warm cherry-peach blush, and hyper-
+      detailed wide-open violet-blue-to-gold crystalline eyes with vivid crimson lower-lash tail accents) with vibrant
+      backlit silky champagne-blonde hair (#EFE2C6) blending into translucent mint-green tips (#72E8C6), braided side
+      loop on her left side, crisp glossy white molded enamel kawaii skull hairpin strictly on her left temple,
+      needle-pointed faceted cyan four-point star dangle earrings (plus two sleek matte-black ear cuffs on left ear),
+      and precision industrial anodized silver-black Startorch headphones resting around her neck; dressed in
+      sculpting street-chic fabrics: her cropped optic-white (#F2F6FA) & electro-mint (#68E6C5) woven cotton-canvas
+      street jacket with TWO crisp miniature enamel Δ lapel pins draped effortlessly half off her shoulders exposing
+      luminous bare collarbones & shoulders, worn over a sleek fitted charcoal-black (#1E2025) bandeau crop top with
+      subtle silky micro-sheen showcasing crisp 3D bust curvature (NEVER a flat matte black patch), paired with a
+      high-waisted raw-hem optic-white woven cotton denim mini-skirt cinched by a textured matte forest-mint (#3D7A68)
+      suede belt featuring a gleaming cast POLISHED-SILVER metallic 3D sculpted skull belt buckle, with her rugged
+      matte-dark Startorch chamfered hard-shell hip tech pouch featuring a crisp glowing cyan Δ insignia and dangling
+      TRUE 6-sided 3D glowing faceted ice-blue crystal CUBE charm clipped cleanly at her hip, youthful bare hands and
+      ultra-long bare legs with 100% bare ankles (invisible no-show socks) above sleek low-cut optic-white & electro-
+      mint street sneakers (strictly NO office handbag, NO stockings)
+    voice_style: >-
+      crisp, energetic, breezy cheeky young Mandarin Chinese female anime voice matching Wuthering Waves
+      Lynae's original CN actress (Zhu Jing): upbeat, confident gyaru-streetwise cadence, quick snappy
+      delivery with playful teasing inflection
+    reference_images:
+      - "assets/lookdev/lynae_casual_lookdev.png"
+      - "assets/lookdev/lynae_casual_bust_jewelry.png"
+      - "assets/lookdev/lynae_casual_face_v09_master.png"
+    face_reference_image: "assets/lookdev/lynae_casual_face_v09_master.png"
+
+scenes:
+  apt_dining:
+    id: "apt_dining"
+    name: "南向开放式阳光客餐大横厅·餐厅区（全屋母本空间）"
+    spatial_topology: >-
+      West dining zone (net 3.80m x 4.60m) of an unobstructed 7.24m-wide open-plan luxury apartment
+      horizontal great hall (33.30m2 combined dining + living, 280cm flat ceiling, STRICTLY ZERO
+      full-height partition wall dividing dining and living), connected via a clean 1.80m-wide
+      frameless open portal on the north-west wall to the private bedroom corridor (apt_corridor)
+      and opening directly north-east into the entrance foyer (apt_foyer). When facing south (+90
+      deg): open-plan minimalist living zone sits to the far east on FAR SCREEN-LEFT; a 960mm matte
+      light cool mist-grey structural window pier with two thin-black-framed monochrome minimalist
+      prints and an UNLIT tripod grey-shade floor lamp sits in BACK-LEFT; tall 2.88m south-facing
+      floor-to-ceiling panoramic windows with cool mist-grey sheer curtains sit in BACK-CENTER; a
+      solid windowless light cool mist-grey partition wall sits on SCREEN-RIGHT (catching real
+      diagonal morning sunbeams from the south-east windows); a 1520x850x750mm matte dark
+      charcoal-wood dining table sits centered with STRICTLY ONLY TWO matching wooden chairs (left
+      chair for Aemeath with 700mm clear push-back, right chair for Male Rover with 680mm clear
+      push-back).
+    scale_anchors: >-
+      280cm flat ceiling height; 75cm-tall matte dark charcoal-wood dining table (upper-thigh level
+      for standing 178cm Male Rover, lower-rib level for seated 163cm Aemeath); 45cm chair seat and
+      low 81cm chair back; 60mm slim matte charcoal-black baseboard (#22262A); Aemeath's pure white
+      ceramic handled small milk mug (8.8cm tall, tabletop left); woven bread basket with two
+      croissants (23cm diameter x 9cm tall, tabletop center-left); Rover's deep charcoal-grey matte
+      ceramic coffee mug (10cm tall, tabletop right).
+    lighting_rule: >-
+      WHOLE-APARTMENT LIGHT COOL MIST-GREY & DAYTIME NATURAL SUNLIGHT LOCK: high-reflectance matte
+      light cool mist-grey plaster walls (#8E99A4 standard, #A2ACB6 sunlit, #727D88 shadow, LRV
+      ~32%), seamless 800x800mm matte cool mist-grey porcelain slab floor tiles (#98A1AA, LRV ~35%),
+      60mm slim charcoal-black baseboard (#22262A), flat cool-white ceiling (#DCE2E8) with ZERO LED
+      cove strips. Crisp 07:30-08:30 AM 5800K south-east morning sunlight enters from BACK-LEFT
+      through south panoramic windows and sheer curtains, slanting diagonally toward front-right
+      across tabletop, floor tiles, and the east-facing solid right wall (NEVER fake sunbeams on
+      north-facing or west-facing shadow surfaces!). ALL ceiling downlights, dining pendant lamp,
+      and corner tripod floor lamp MUST BE 100% POWERED OFF.
+    description: >-
+      modern minimalist high-rise open-plan sunlit apartment dining hall with matte light cool
+      mist-grey walls (#8E99A4), seamless matte cool mist-grey porcelain slab floor tiles (#98A1AA),
+      slim 60mm charcoal-black baseboard, subtle glimpse of open-plan minimalist grey sofa zone on
+      far screen-left with zero dividing wall, two thin-black-framed monochrome geometric prints and
+      an unlit tripod grey-shade floor lamp (OFF) by the back-left window pier, tall south
+      floor-to-ceiling panoramic windows with cool mist-grey sheer curtains overlooking a misty
+      futuristic academy-city skyline (Startorch Academy / Lahai-Roi aesthetic), solid windowless
+      mist-grey wall on screen-right washed by diagonal morning sunbeams, 1520x850x750mm matte dark
+      charcoal-wood dining table with STRICTLY ONLY TWO wooden chairs (one left, one right),
+      tabletop holding ONLY one pure white ceramic handled milk mug (left), one woven bread basket
+      with two croissants (center-left), and one deep charcoal-grey matte ceramic coffee mug (right),
+      strictly zero flower vase, zero plants, zero foreground bar counter, all indoor lamps OFF
+    reference_images: []
+    angles:
+      master_wide:
+        id: "master_wide"
+        name: "大横厅餐厅全景母本主机位 (C07 · s10/s14/s15/s17/s25)"
+        image_path: "../../output/day03_v21/plates/apt_dining_master_wide.png"
+        camera_axis: >-
+          Real-plate calibrated wide camera (24mm, -6.0 deg tilt): unobstructed #98A1AA porcelain
+          floor tiles cleanly visible to bottom frame (zero foreground counter), open-plan sofa edge
+          on far SCREEN-LEFT (x=0%-12.4%), back-left structural pier with two monochrome prints and
+          UNLIT tripod floor lamp (lamp shade x=22.8%-28.2%, y=40.2%-46.6%, OFF), tall south
+          panoramic sheer-curtained windows center-back, solid mist-grey right wall washed by
+          diagonal 5800K south-east morning sunbeams on SCREEN-RIGHT, centered 75cm matte dark
+          charcoal-wood dining table (top y=57.0%-69.5%) with STRICTLY ONLY TWO matching wooden
+          chairs (left back top y=56.8%, seat y=73.8%; right back top y=56.8%, seat y=73.8%) and
+          exact tabletop props (pure white milk mug x=42.5%, woven croissant basket x=48.4%, deep
+          charcoal-grey coffee mug x=59.4%; flat silver card slot for s15/s25 at x=54.5%, y=63.6%).
+        prompt: >-
+          Empty sunlit modern minimalist open-plan high-rise apartment dining room wide master
+          establishing plate (24mm lens, -6 deg slight downward tilt), matte light cool mist-grey
+          walls (#8E99A4), seamless 800x800mm matte cool mist-grey porcelain slab floor tiles
+          (#98A1AA) cleanly visible to the bottom edge with zero foreground counter obstruction,
+          slim 60mm charcoal-black baseboard, airy open-plan living zone edge on far screen-left
+          with no dividing wall, two thin-black-framed monochrome geometric prints and an unlit
+          standing tripod grey-shade floor lamp (100% OFF) against the back-left structural pier,
+          tall south floor-to-ceiling panoramic windows with cool mist-grey sheer curtains
+          overlooking a misty futuristic academy-city skyline, crisp 5800K south-east morning
+          sunlight slanting from back-left across the tabletop, floor, and the solid windowless
+          mist-grey right wall, matte dark charcoal-wood dining table in center with STRICTLY ONLY
+          TWO matching wooden chairs (one left, one right), tabletop holding ONLY one small pure
+          white ceramic handled milk mug on left, one woven bread basket with two croissants in
+          center-left, and one deep charcoal-grey matte ceramic coffee mug on right (strictly zero
+          flower vase, zero plants), flat ceiling with ALL indoor lights OFF, UE5 3D-NPR cinematic
+          anime background, strictly zero people
+      window_standing_medium:
+        id: "window_standing_medium"
+        name: "落地窗前站立视高中景 (C10 · s20/s21/s22/s23/s24)"
+        image_path: "../../output/day03_v21/plates/apt_dining_window_standing_medium.png"
+        camera_axis: >-
+          Real-plate calibrated standing medium camera (32mm, -5.5 deg tilt) looking due south over
+          the 75cm matte dark charcoal-wood dining tabletop (far south table edge y=60.8%, near edge
+          y=94.5%, white milk mug x=36.7%, croissant basket x=48.0%, dark charcoal coffee mug
+          x=66.8%, flat silver card target slot x=57.5%, y=73.2% cleanly inside safe box), UNLIT
+          tripod grey-shade floor lamp in BACK-LEFT (x=14.3%-21.8%, y=38.0%-46.1%, OFF), tall south
+          panoramic windows with cool mist-grey sheer curtains filling background (x=26.2%-72.8%);
+          standing headroom behind far table edge keeps 178cm Rover crown at y=16.5%-19.5% and 163cm
+          Aemeath crown at y=22.2%-25.2% (ponytail y=20.5%-23.5%, true 15cm half-head difference).
+        prompt: >-
+          Empty standing medium background plate (32mm lens, -5.5 deg tilt) in the exact same light
+          cool mist-grey (#8E99A4) sunlit apartment dining hall as the master plate, looking south
+          over the lower-frame matte dark charcoal-wood dining tabletop (y=77%-88%, holding the
+          white ceramic milk mug on left, woven croissant basket in center-left, and dark grey
+          coffee mug on right), unlit tripod grey-shade floor lamp (strictly OFF) in back-left, tall
+          floor-to-ceiling panoramic windows with cool mist-grey sheer curtains overlooking a misty
+          futuristic academy-city morning skyline, crisp 5800K natural morning daylight slanting
+          from back-left, ALL indoor lamps strictly OFF, strictly zero flower vase or plants,
+          strictly zero people
+      angle_left_seat:
+        id: "angle_left_seat"
+        name: "左侧餐椅坐姿视高中近景 (C08 · s11/s13/s16/s18/s19)"
+        image_path: "../../output/day03_v21/plates/apt_dining_angle_left_seat.png"
+        camera_axis: >-
+          Real-plate calibrated seated-height medium camera (z=1.18m, 35mm, -5.5 deg tilt): single
+          left wooden dining chair on SCREEN-LEFT (back top y=49.0%, seat x=34.8%-56.4%,
+          y=79.8%-89.2%; seated Aemeath ponytail crown cleanly inside y=15.0%-19.0% for medium or
+          y=12.0%-16.5% for close-up), softly diffuse matte light cool mist-grey structural pier
+          (x=12.1%-32.5%, zero fake direct sun patch) and UNLIT tripod floor lamp (x=17.5%-27.3%,
+          OFF) in BACK-LEFT, tall south panoramic windows with cool mist-grey sheer curtains across
+          CENTER to SCREEN-RIGHT (x=32.5%-98.5%), lower-right foreground dark wood tabletop holding
+          pure white ceramic milk mug (x=69.5%, y=52.0%-63.7%) and woven croissant basket
+          (x=74.6%-89.5%, y=48.0%-60.7%; s16 flat silver card sits cleanly beside basket at
+          x=84.5%-93.5%, y=62.5%-66.8%).
+        prompt: >-
+          Empty seated-level (1.18m height, 35mm lens, -5.5 deg tilt) medium close-up background
+          plate of the single left wooden dining chair at the left end of the matte dark
+          charcoal-wood table in the exact same light cool mist-grey (#8E99A4) sunlit apartment:
+          softly lit mist-grey structural pier and unlit grey tripod floor lamp (OFF) in back-left,
+          tall floor-to-ceiling panoramic windows with cool mist-grey sheer curtains glowing with
+          5800K morning daylight across center and screen-right background, lower-right foreground
+          dark wood tabletop showing the small pure white ceramic milk mug and woven croissant bread
+          basket with clean tabletop space beside it, ALL artificial lights OFF, strictly zero extra
+          chairs, zero flower vase or plants, strictly zero people
+      angle_right_side:
+        id: "angle_right_side"
+        name: "右餐椅坐姿视高朝西实墙反打中近景 (C09 · 仅 s12)"
+        image_path: "../../output/day03_v21/plates/apt_dining_angle_right_side.png"
+        camera_axis: >-
+          Real-plate calibrated seated eye-level reverse camera (z=1.19m, 38mm, -5.5 deg tilt) ONLY
+          for s12: deep charcoal-grey matte ceramic coffee mug sits on lower-left dark wood tabletop
+          corner at x=16.3%, y=69.4%-79.4%; right wooden chair back top at x=62.8%, y=69.5% and seat
+          at y=95.3%-100%; softly blurred UNLIT dark pendant hangs at upper-left x=31.3%-41.1%,
+          y=2.9%-18.8% (100% OFF); natural 5800K south window sunlight enters from SCREEN-LEFT edge
+          across solid windowless light cool mist-grey West wall behind (ZERO windows and ZERO
+          doorway on right). Seated 178cm Male Rover sits cleanly on right chair at x=48.0%-60.0%
+          with head crown at y=21.5%-27.5% (perfectly clearing the upper-left unlit pendant).
+        prompt: >-
+          Empty seated eye-level (1.19m height, 38mm lens, -5.5 deg tilt) medium close-up
+          reverse-angle background plate of the right wooden dining chair in the exact same light
+          cool mist-grey (#8E99A4) sunlit apartment dining room: lower-left foreground corner of
+          matte dark charcoal-wood tabletop holding one deep charcoal-grey matte ceramic coffee mug,
+          crisp 5800K morning daylight entering from screen-left washing softly across the solid
+          windowless light cool mist-grey interior wall behind (strictly NO windows and NO doorway
+          on screen-right, softly blurred UNLIT dark dining pendant above, ALL indoor lights 100%
+          OFF), strictly zero flower vase or plants, strictly zero people
+
+  apt_corridor:
+    id: "apt_corridor"
+    name: "私密卧室直走廊·漂泊者主卧门外"
+    spatial_topology: >-
+      Straight 1.20m-wide x 3.16m-long (280cm flat ceiling) private interior bedroom corridor inside
+      the EXACT SAME light cool mist-grey (#8E99A4) apartment (x=3.64..4.84m, y=2.96..6.12m). When
+      looking south (+80 deg) from the north end: on FAR SCREEN-LEFT (near east corridor wall
+      y=2.96..4.04m) hang two small thin-black-framed monochrome geometric prints; further ahead in
+      SCREEN-LEFT-CENTER (y=4.04..5.84m) a clean 1.80m-wide frameless open portal leads directly
+      into the sunlit apt_dining (glimpsing the dark charcoal-wood table, dark grey coffee mug, and
+      south window); straight ahead on SCREEN-RIGHT (y=6.12m) sits Male Rover's closed 860x2100mm
+      matte cool dove-grey (#9EA7B0) flush interior master bedroom door with 25mm charcoal-black
+      frame (#22262A) — MIRROR-LOCKED HARDWARE: hinges on the EAST/LEFT jamb (x=4.68m, swinging
+      inward south against the bedroom east wall), compact black-glass electronic card lock
+      (z=106-122cm) and 100cm matte-silver lever handle mounted on the WEST/SCREEN-RIGHT edge of the
+      door leaf (x=3.90m)! Secondary bedroom door and bathroom lie strictly behind camera (y<4.06m).
+    scale_anchors: >-
+      280cm flat ceiling (70cm solid mist-grey wall header above 210cm door); 120cm clear corridor
+      width x 316cm length; 860x2100mm matte cool dove-grey flush interior bedroom door with 25mm
+      charcoal-black frame; hinges on left/east jamb, brushed matte-silver lever handle at 100cm
+      waist height and compact black-glass smart card lock at 106-122cm strictly on the
+      SCREEN-RIGHT (west) edge of the door leaf; 60mm charcoal-black baseboard.
+    lighting_rule: >-
+      100% UNIFIED WITH apt_dining MASTER PLATE: identical matte light cool mist-grey walls
+      (#8E99A4), identical 800x800mm cool mist-grey porcelain slab floor tiles (#98A1AA), identical
+      60mm charcoal-black baseboard (#22262A), flat ceiling with recessed downlights 100% TURNED
+      OFF. Lit solely by crisp 5800K natural morning daylight spilling through the 1.80m open
+      dining-room portal in screen-left-center (-0.35 EV natural diffuse bounce).
+    description: >-
+      straight 1.20m-wide minimalist interior bedroom corridor inside the exact same light cool
+      mist-grey (#8E99A4) apartment as the dining room, seamless matte cool mist-grey porcelain slab
+      floor tiles (#98A1AA), 60mm charcoal-black baseboard, flat ceiling with ALL downlights and LED
+      strips 100% OFF, two small thin-black-framed monochrome geometric prints on the near left
+      corridor wall (far screen-left) leading to a sunlit 1.80m open rectangular portal in
+      screen-left-center glimpsing the dark charcoal-wood dining table, and on screen-right a single
+      closed 210cm matte cool dove-grey (#9EA7B0) flush bedroom door with slim 25mm matte-black
+      frame (hinges on left/east edge, compact black-glass electronic card lock at 114cm and
+      brushed matte-silver lever handle at 100cm waist height mounted strictly on the RIGHT/west
+      edge of the door leaf), strictly zero extra doorways, zero shoe cabinet
+    reference_images:
+      - "D:/Flow/output/day03_v21/plates/apt_dining_master_wide.png"
+    angles:
+      corridor_wide:
+        id: "corridor_wide"
+        name: "3.16m 长廊全景双人抓包主机位 (C04 · s09)"
+        image_path: "../../output/day03_v21/plates/apt_corridor_corridor_wide.png"
+        camera_axis: >-
+          Real-plate calibrated full-height wide camera (24mm, -5.7 deg tilt): exact left-to-right
+          order — two monochrome geometric prints on near left wall on FAR SCREEN-LEFT (x=0.7%-15.3%),
+          sunlit 1.80m open dining-room portal revealing dark wood dining table and mugs in
+          SCREEN-LEFT-CENTER (x=32.6%-53.8%), and closed 210cm matte cool dove-grey master bedroom
+          door on SCREEN-RIGHT (x=58.4%-74.1%, door top y=17.3%, floor y=75.3%, left-edge hinges
+          x=59.2%, RIGHT/west-edge dim black-glass card lock x=71.8%, y=44.4% and 100cm brushed
+          matte-silver lever handle y=47.7%). Standing 178cm Rover (x=48.5%, foot y=81.5%, crown
+          y=21.2%) towers half a head above 163cm Aemeath (x=63.8%, foot y=77.5%, crown y=28.8%,
+          ponytail y=27.4%, waist y=47.6% aligned 1:1 with the 47.7% silver lever handle).
+        prompt: >-
+          Empty full-height wide establishing plate (24mm lens, -5.7 deg tilt) of a straight
+          1.20m-wide x 3.16m-long private bedroom corridor inside the EXACT SAME light cool
+          mist-grey (#8E99A4) apartment as the attached dining master plate (identical #98A1AA
+          porcelain floor tiles, 60mm charcoal-black baseboard, ALL ceiling lights and LED strips
+          100% OFF, ZERO extra doorways, ZERO shoe cabinet): on far screen-left hang two small
+          thin-black-framed monochrome geometric prints on the near left wall; further ahead in
+          screen-left-center a sunlit frameless open portal reveals the dark charcoal-wood dining
+          table; ahead on screen-right stands one closed 210cm matte cool dove-grey (#9EA7B0) flush
+          interior bedroom door with slim 25mm charcoal-black frame (full door from floor tiles to
+          header wall visible, hinges on left edge of door, compact dim black-glass electronic card
+          lock at 114cm and brushed matte-silver lever handle at 100cm waist height mounted strictly
+          on the RIGHT edge of the door leaf), lit solely by natural morning daylight from the
+          dining portal, UE5 3D-NPR cinematic anime background, strictly zero people
+      corridor_medium:
+        id: "corridor_medium"
+        name: "走廊 37° 跨轴斜侧朝餐厅门洞中景机位 (C05 · s08 · 防同轴跳切)"
+        image_path: "../../output/day03_v21/plates/apt_corridor_corridor_medium.png"
+        camera_axis: >-
+          Real-plate calibrated 37-deg cross-axis medium camera (28mm, -3.0 deg tilt): sunlit 1.80m
+          open dining-room portal across x=28.0%-49.9% (portal top y=13.7%, floor y=75.1%, glimpsing
+          dark wood dining table/chair corner inside; strictly NO fabricated corridor prints and NO
+          direct window glass!), solid mist-grey pier and left hinge-side frame edge of closed matte
+          dove-grey bedroom door on FAR SCREEN-RIGHT (x=88.7%-100%). Frame 178cm Male Rover in
+          foreground waist-up medium (x=48.0%-53.0%, hips cropped at bottom edge y=100%, belt
+          y=82%-86%, head crown safely inside y=11.5%-15.0%).
+        prompt: >-
+          Empty waist-up medium cross-axis background plate (28mm lens angled toward the open
+          dining-room portal) inside the EXACT SAME light cool mist-grey (#8E99A4) apartment
+          corridor: wide sunlit frameless rectangular portal across left and center revealing a
+          glimpse of the matte dark charcoal-wood dining chair/table edge and diagonal morning light
+          on the mist-grey dining wall inside (strictly NO fabricated corridor wall prints and NO
+          direct window glass in view), solid mist-grey door pier and the narrow left hinge-side
+          frame edge of the closed matte dove-grey bedroom door on far screen-right, ALL ceiling
+          lights 100% OFF, strictly zero shoe cabinet, strictly zero people
+      bedroom_lock_close:
+        id: "bedroom_lock_close"
+        name: "主卧门西沿黑晶电子刷卡锁近景机位 (C06 · s07)"
+        image_path: "../../output/day03_v21/plates/apt_corridor_bedroom_lock_close.png"
+        camera_axis: >-
+          Real-plate calibrated medium close-up camera (35mm, -2.0 deg tilt) facing the closed matte
+          cool dove-grey (#9EA7B0) master bedroom door: clean dove-grey door leaf on SCREEN-LEFT
+          (x=0%-54.9%); compact black-glass electronic card-lock sensor sits HIGH at x=52.2%,
+          y=42.1% (panel y=34.5%-47.9%) and 100cm matte-silver lever handle at y=54.2% on the
+          WEST/SCREEN-RIGHT edge of the door leaf with 25mm charcoal-black frame (x=54.9%-59.2%).
+          CRITICAL HEADROOM RULE: Aemeath on SCREEN-LEFT (x=26%-38%) MUST bend knees deeply into a
+          playful sneaky crouch (~18cm drop, waist aligned with y=54% handle, eyes peering slightly
+          up at the sensor) so her full high ponytail arc stays safely inside y=12.8%-16.5% (NEVER
+          breaching the y=7% 2.05:1 crop line!).
+        prompt: >-
+          Empty medium close-up architectural detail plate (35mm lens) inside the EXACT SAME light
+          cool mist-grey (#8E99A4) apartment corridor facing the closed matte cool dove-grey
+          (#9EA7B0) flush master bedroom door: clean dove-grey door leaf panel on screen-left
+          washed by soft morning daylight from the left dining portal, and on screen-center-right
+          the right (west) edge of the bedroom door with slim 25mm matte-black frame, compact sleek
+          black-glass electronic card-lock panel (dim standby) mounted just above a brushed
+          matte-silver lever handle at lower-right (y=62%-76%, generous headroom above), solid
+          mist-grey right corridor wall beyond the doorframe, ALL indoor lights 100% OFF, strictly
+          ZERO dark walnut wood, ZERO brass hardware, ZERO shoe cabinet, strictly zero people
+
+  apt_foyer:
+    id: "apt_foyer"
+    name: "北侧入户玄关（东合页向北外开防盗门内侧）"
+    spatial_topology: >-
+      North-side apartment entrance foyer (net 1.60m wide x 1.44m deep, 280cm flat ceiling) inside
+      the EXACT SAME light cool mist-grey (#8E99A4) apartment, opening unobstructed southward at
+      y=3.96m into the sunlit 7.24m open-plan great hall. When facing north (-91 deg): on
+      SCREEN-LEFT (west foyer wall x=7.48m), a solid full-height mist-grey wall (STRICTLY ZERO
+      interior upper transom window!) holds a minimalist 1200x350x900mm matte dark-walnut low shoe
+      cabinet with an empty top; on SCREEN-RIGHT (north shear wall y=2.52m, x=8.00..8.96m) sits the
+      heavy 960x2100mm dark walnut security front door — OUTWARD-OPENING LOCK: hinges on far
+      right/east exterior jamb (8.96m, 2.28m), swinging OUTWARD NORTH into the private public
+      elevator recess hall (leaving 100% of the 1.60m interior foyer unobstructed!), with vertical
+      black-glass smart lock and 100cm brushed brass lever handle on the left/west edge of the door.
+    scale_anchors: >-
+      280cm flat ceiling; 960x2100mm heavy dark walnut security front door swinging OUTWARD north;
+      100cm brushed brass lever handle and vertical black-glass smart lock on left/west edge; 90cm
+      tall x 350mm deep minimalist dark-walnut shoe cabinet with empty top; 60mm charcoal-black
+      baseboard.
+    lighting_rule: >-
+      100% UNIFIED WITH apt_dining & apt_corridor: high-reflectance matte light cool mist-grey walls
+      (#8E99A4, LRV ~32%), seamless 800x800mm cool mist-grey porcelain slab floor tiles (#98A1AA),
+      60mm charcoal-black baseboard (#22262A), ALL indoor ceiling lights and LED strips 100% OFF.
+      Bright natural 5800K morning bounce light flows directly from the unobstructed south great
+      hall (keeping the foyer clearly lit at -0.45 EV even when the front door closes in s06!),
+      supplemented by soft 6000K public elevator lobby light when the door is pushed 35cm outward
+      ajar in s01-s05. STRICTLY ZERO fabricated interior side-wall transom windows!
+    description: >-
+      modern minimalist apartment entrance foyer inside the exact same light cool mist-grey
+      (#8E99A4) apartment as the dining room and corridor, solid windowless mist-grey matte walls
+      with STRICTLY ZERO upper transom windows, seamless cool mist-grey porcelain floor tiles
+      (#98A1AA), 60mm charcoal-black baseboard, flat ceiling with ALL indoor downlights 100% OFF,
+      minimalist 90cm-tall dark-walnut low shoe cabinet with completely empty top against the left
+      wall, heavy 960x2100mm dark walnut vertical-grain security front door on the right (outward-
+      opening recessed jamb, vertical black-glass smart lock in dim standby and brushed brass lever
+      handle at 100cm waist height on the left edge of the door leaf), naturally and cleanly lit by
+      cool morning daylight bouncing from the open south hall behind camera
+    reference_images:
+      - "D:/Flow/output/day03_v21/plates/apt_dining_master_wide.png"
+    angles:
+      entry_wide:
+        id: "entry_wide"
+        name: "入户玄关全景主机位 (C01 · s01/s06)"
+        image_path: "../../output/day03_v21/plates/apt_foyer_entry_wide.png"
+        camera_axis: >-
+          Real-plate calibrated wide camera (24mm, -3.2 deg tilt): 210cm dark walnut security front
+          door on SCREEN-RIGHT spans y=24.8% (top) to y=75.3% (threshold floor) with left-edge
+          black-glass lock and 100cm brushed brass lever handle at x=54.8%, y=49.9%; solid
+          windowless mist-grey left wall (ZERO upper transom windows) and empty 90cm dark-walnut
+          shoe cabinet on SCREEN-LEFT (top y=53.4%-55.1%, bottom y=75.3%-88.4%). CRITICAL SCALE:
+          characters stand well below the y=24.8% door top — Aemeath inside foyer at x=46.5%, foot
+          y=79.0%, ponytail crown y=32.6% (s01) or x=43.5%, foot y=85.0%, ponytail crown y=29.1%
+          (s06), waist aligned 1:1 with y=49.9% brass handle; exterior Lynae at x=55.0%, foot
+          y=74.0%, crown y=36.4%.
+        prompt: >-
+          Empty modern minimalist apartment entrance foyer wide establishing plate (24mm lens, -3.2
+          deg tilt) matching the exact #8E99A4 matte light cool mist-grey walls, #98A1AA cool
+          mist-grey porcelain slab floor tiles, and 60mm charcoal-black baseboard of the attached
+          apartment plates: solid full-height windowless mist-grey left wall (strictly ZERO interior
+          upper transom window!) with a neat 90cm-tall dark-walnut low shoe cabinet with empty top
+          on screen-left, heavy 210cm-tall dark walnut vertical-grain security front door (full door
+          from threshold floor tiles to header wall visible, recessed outward-opening jamb, dim
+          vertical black-glass smart lock and 100cm brushed brass lever handle on left edge of leaf)
+          on screen-right, flat ceiling with ALL foyer lights 100% OFF, naturally illuminated by
+          bright cool-neutral morning bounce daylight from the open south great hall, UE5 3D-NPR
+          cinematic anime background, strictly zero people
+      door_threshold:
+        id: "door_threshold"
+        name: "外开 350mm 门缝过肩中近景 (C02 · s02/s03/s05)"
+        image_path: "../../output/day03_v21/plates/apt_foyer_door_threshold.png"
+        camera_axis: >-
+          Real-plate calibrated camera looking from inside the unlit mist-grey foyer straight
+          through the OUTWARD-OPENED dark walnut doorway gap into the 6000K light-grey stone
+          exterior elevator lobby: left mist-grey jamb on SCREEN-LEFT, outward-pushed dark walnut
+          door leaf retreating into the lobby on SCREEN-RIGHT (NEVER blocking Lynae!). For s02/s05
+          waist-up medium framing, widen the outward gap cleanly to 38-42cm (opening x=46%-61%) so
+          Lynae's full face clears the door edge with crown at y=14.5%-18.0% and the 100cm brass
+          handle drops to lower-right waist level (y=78%-85%); for s03 tight hand-off close-up,
+          zoom squarely onto the card transfer zone (x=44%-60%, y=46%-64%) cropping out the floor.
+        prompt: >-
+          Empty medium close-up architectural plate (30mm lens) looking from inside the unlit light
+          cool mist-grey (#8E99A4) apartment foyer through the heavy dark walnut security front door
+          pushed OUTWARD ajar by a clean 35cm gap into the exterior elevator hall: mist-grey west
+          doorframe on screen-left, clean modern light-grey stone public elevator lobby softly lit
+          by 6000K cool-white ambient light clearly visible through the unobstructed doorway opening
+          in center-right, dark walnut door edge pushed outward to the right with 100cm brushed
+          brass lever handle visible at lower-center (y=85%), ALL interior foyer lights OFF, UE5
+          3D-NPR anime cutscene background, strictly zero people
+      entry_reverse:
+        id: "entry_reverse"
+        name: "玄关门侧朝西鞋柜与南厅晨光过道反打中近景 (C03 · s04)"
+        image_path: "../../output/day03_v21/plates/apt_foyer_entry_reverse.png"
+        camera_axis: >-
+          Real-plate calibrated reverse medium close-up (24mm, -2.5 deg tilt): unobstructed sunlit
+          south great hall passage on FAR SCREEN-LEFT (x=0%-28.6%, showing distant dining table),
+          solid windowless mist-grey west foyer wall behind (ZERO upper transom windows, ALL lights
+          OFF) with the empty 90cm dark-walnut shoe cabinet cleanly in back-right (x=53.6%-79.0%,
+          real cabinet TOP at y=54.8% aligned with foreground Aemeath's waist/elbows, bottom at
+          y=85.7%). Foreground Aemeath stands at x=40.0%-46.5% (mid-thigh cropped at bottom edge,
+          high ponytail crown safely at y=14.2%, bare right temple facing camera, cyan-white feather
+          clip on far-side left temple).
+        prompt: >-
+          Empty medium close-up reverse-angle plate (24mm lens, -2.5 deg tilt) inside the exact same
+          light cool mist-grey (#8E99A4) apartment foyer looking south-west: open sunlit dining hall
+          passage on far screen-left spilling crisp 5800K natural morning bounce light across
+          #98A1AA matte cool-grey porcelain floor tiles, solid full-height windowless mist-grey
+          foyer wall in center-right background (strictly ZERO upper transom window, ALL ceiling
+          lights 100% OFF) with the clean empty top of the 90cm dark-walnut low shoe cabinet visible
+          at the lower frame, UE5 3D-NPR anime architectural look, strictly zero people
+
+  apt_foyer_v:
+    id: "apt_foyer_v"
+    name: "竖屏 9:16 入户玄关门缝（浅景深人像氛围背景）"
+    spatial_topology: >-
+      Intimate vertical 9:16 framing of a modern minimalist high-rise apartment entrance doorway:
+      matte light cool mist-grey (#8E99A4) interior foyer wall and dark doorframe on SCREEN-LEFT,
+      heavy dark walnut security front door pushed outward ajar into a bright 6000K light-grey stone
+      exterior elevator lobby on SCREEN-RIGHT. Soft shallow depth of field keeps background clean
+      and unobtrusive so characters' faces dominate the vertical frame.
+    scale_anchors: >-
+      100cm brushed brass lever handle at waist height; vertical black-glass smart lock in dim
+      standby just above handle; standard credit-card-sized (8.56x5.4cm) brushed silver keycard.
+    lighting_rule: >-
+      UNIFIED COOL MIST-GREY & NATURAL DAYTIME LIGHT LOCK: matte light cool mist-grey walls
+      (#8E99A4), ALL interior foyer ceiling lights 100% OFF, soft 5800K morning bounce daylight from
+      inside blending with clean 6000K cool-white light from the exterior elevator lobby gap.
+    description: >-
+      intimate vertical 9:16 shallow-depth-of-field doorway backdrop inside a modern light cool
+      mist-grey (#8E99A4) apartment foyer with ALL ceiling lights OFF, dark charcoal doorframe on
+      left, dark walnut security front door edge pushed outward ajar on right revealing a bright
+      6000K modern light-grey stone exterior elevator lobby glow, clean minimalist bokeh, zero clutter
+    reference_images:
+      - "D:/Flow/output/day03_v21_9x16/plates/day03_v21__p_0233.png"
+    angles:
+      doorway_v:
+        id: "doorway_v"
+        name: "竖屏门缝近景光影底板 (9:16 · s01~s06)"
+        image_path: "../../output/day03_v21_9x16/plates/day03_v21__p_36a1.png"
+        camera_axis: >-
+          Tight 9:16 vertical portrait framing (50mm shallow DOF): mist-grey interior foyer wall and
+          doorframe edge on SCREEN-LEFT, bright 6000K exterior elevator lobby glow through an
+          unobstructed outward-opened dark walnut doorway gap on CENTER-RIGHT, brushed brass lever
+          handle softly below waist level; creamy background bokeh prioritizing character faces.
+        prompt: >-
+          NEW ROOM & NEW CAMERA ANGLE (inherit ONLY the #8E99A4 matte light cool mist-grey wall
+          color, UE5 3D-NPR rendering style, and cool-neutral lighting grade from the attached
+          dining reference — DO NOT draw any dining table, curtains, or city windows!): Empty native
+          9:16 vertical portrait background plate (50mm shallow depth of field) looking closely from
+          inside the matte light cool mist-grey (#8E99A4) apartment entrance foyer toward a heavy
+          dark walnut vertical-grain security front door pushed outward ajar into a bright 6000K
+          minimalist light-grey stone elevator lobby — clean mist-grey wall and black doorframe on
+          left, bright clean elevator lobby glow through the outward doorway opening in center-
+          right, receding dark walnut door edge and brushed brass lever handle softly blurred in
+          lower-right, ALL interior lights 100% OFF, strictly zero people
+
+  apt_corridor_v:
+    id: "apt_corridor_v"
+    name: "竖屏 9:16 主卧门锁走廊（浅景深人像氛围背景）"
+    spatial_topology: >-
+      Intimate vertical 9:16 framing inside the exact same light cool mist-grey (#8E99A4) apartment
+      private corridor right outside Male Rover's closed matte cool dove-grey (#9EA7B0) flush
+      master bedroom door: soft sunlit open dining-room portal bokeh hints on far SCREEN-LEFT,
+      closed dove-grey door leaf across center with slim 25mm matte-black doorframe, compact
+      black-glass electronic card lock (114cm) and brushed matte-silver lever handle (100cm)
+      strictly on the RIGHT edge of the door leaf.
+    scale_anchors: >-
+      114cm black-glass smart card lock right above 100cm brushed matte-silver lever handle on the
+      RIGHT edge of the dove-grey bedroom door; 178cm Male Rover towers half a head (15cm) above
+      163cm Aemeath.
+    lighting_rule: >-
+      100% UNIFIED WITH apt_dining_v & apt_foyer_v: matte light cool mist-grey (#8E99A4) walls,
+      ALL ceiling lights and LED strips 100% OFF, lit solely by crisp 5800K natural morning daylight
+      spilling softly from the open dining portal on screen-left.
+    description: >-
+      intimate vertical 9:16 shallow-depth-of-field interior corridor backdrop in the exact same
+      light cool mist-grey (#8E99A4) apartment, closed matte cool dove-grey (#9EA7B0) flush master
+      bedroom door with slim 25mm charcoal-black frame, compact dim black-glass electronic card lock
+      above a brushed matte-silver lever handle strictly on the RIGHT edge of the door leaf, soft
+      5800K morning daylight glow from left, ALL ceiling lights 100% OFF, strictly ZERO dark walnut
+      wood, ZERO brass hardware, ZERO shoe cabinet
+    reference_images:
+      - "D:/Flow/output/day03_v21_9x16/plates/day03_v21__p_0233.png"
+    angles:
+      door_v:
+        id: "door_v"
+        name: "竖屏主卧门与右沿黑晶锁底板 (9:16 · s07~s09)"
+        image_path: "../../output/day03_v21_9x16/plates/day03_v21__p_341b.png"
+        camera_axis: >-
+          Tight 9:16 vertical portrait framing (50mm shallow DOF): soft 5800K morning daylight bokeh
+          entering from SCREEN-LEFT, closed matte cool dove-grey (#9EA7B0) bedroom door across
+          center with slim black frame and compact black-glass electronic card lock (y=54%-64%)
+          above brushed matte-silver lever handle (y=68%-72%) on the RIGHT edge of the door leaf,
+          generous clean vertical portrait headroom above for expressive character framing.
+        prompt: >-
+          NEW ROOM & NEW CAMERA ANGLE (inherit ONLY the #8E99A4 matte light cool mist-grey wall
+          color, UE5 3D-NPR rendering style, and 5800K cool morning daylight grade from the attached
+          dining reference — DO NOT draw any dining table, curtains, mugs, or city windows!): Empty
+          native 9:16 vertical portrait background plate (50mm shallow depth of field) inside the
+          apartment interior corridor facing a closed matte cool dove-grey (#9EA7B0) flush master
+          bedroom door — soft 5800K morning daylight glow entering from far left, clean matte dove-
+          grey door leaf across center with generous headroom, slim 25mm charcoal-black doorframe on
+          right, compact sleek dim black-glass electronic card-lock sensor mounted just above a
+          brushed matte-silver lever handle strictly on the RIGHT edge of the door leaf (y=55%-72%),
+          ALL ceiling lights 100% OFF, strictly ZERO dark walnut wood, ZERO brass, ZERO shoe
+          cabinet, strictly zero people
+
+  apt_dining_v:
+    id: "apt_dining_v"
+    name: "竖屏 9:16 晨光落地窗餐桌区（浅景深人像氛围背景）"
+    spatial_topology: >-
+      Intimate vertical 9:16 dining zone inside the exact same light cool mist-grey (#8E99A4) sunlit
+      apartment: tall south panoramic windows with cool mist-grey sheer curtains on the south side,
+      solid windowless matte light cool mist-grey interior wall on the west side, and a 75cm matte
+      dark charcoal-wood dining tabletop holding ONLY the pure white ceramic milk mug (left), woven
+      croissant bread basket (center-left), and deep charcoal-grey matte ceramic coffee mug (right).
+    scale_anchors: >-
+      75cm matte dark charcoal-wood dining tabletop in lower frame; pure white ceramic handled milk
+      mug (left), woven croissant bread basket (center-left), deep charcoal-grey matte ceramic
+      coffee mug (right), standard credit-card-sized (8.56x5.4cm) silver keycard (lies flat right of
+      basket from s15 onward); 178cm Male Rover is 15cm (half-head) taller than 163cm Aemeath.
+    lighting_rule: >-
+      WHOLE-APARTMENT COOL MIST-GREY & 5800K MORNING SUNLIGHT LOCK: crisp natural morning sunlight
+      streaming through south cool mist-grey sheer curtains creating luminous rim lighting on hair
+      and shoulders; matte light cool mist-grey (#8E99A4) wall surfaces; ALL indoor ceiling lights,
+      pendants, and floor lamps 100% POWERED OFF; strictly zero flower vase or plants.
+    description: >-
+      intimate vertical 9:16 shallow-depth-of-field sunlit apartment dining area in the exact same
+      matte light cool mist-grey (#8E99A4) home lit solely by crisp 5800K natural morning daylight,
+      matte dark charcoal-wood dining tabletop, ALL indoor lights 100% OFF, strictly zero flower
+      vase or plants
+    reference_images: []
+    angles:
+      window_table_v:
+        id: "window_table_v"
+        name: "竖屏南窗纱帘晨光与餐桌底板 (9:16 · s10/s11/s13~s25)"
+        image_path: "../../output/day03_v21_9x16/plates/day03_v21__p_0233.png"
+        camera_axis: >-
+          Tight 9:16 vertical portrait framing (50mm shallow DOF): luminous tall floor-to-ceiling
+          cool mist-grey sheer curtains with crisp 5800K morning daylight bokeh filling upper 65% of
+          frame (soft edge of mist-grey pier and UNLIT floor lamp far left), matte dark charcoal-
+          wood tabletop cleanly across lower third (y=70%-92%) holding ONLY pure white ceramic milk
+          mug (left), woven croissant basket (center-left), and dark charcoal coffee mug (right)
+          with bare dark wood space beside the basket; zero flower vase or plants.
+        prompt: >-
+          Empty native 9:16 vertical portrait background plate (50mm shallow depth of field) in a
+          modern minimalist light cool mist-grey (#8E99A4) sunlit high-rise apartment dining area:
+          tall floor-to-ceiling south panoramic windows with translucent cool mist-grey sheer
+          curtains glowing with crisp 5800K morning sunlight and dreamy misty futuristic academy-
+          city skyline bokeh filling the upper two-thirds of the vertical frame, matte dark
+          charcoal-wood dining tabletop in the lower third holding ONLY one small pure white ceramic
+          handled milk mug on left, one woven bread basket with two croissants in center-left, and
+          one deep charcoal-grey matte ceramic coffee mug on right (leaving clean bare dark wood
+          between basket and grey mug), ALL indoor lamps 100% OFF, strictly zero flower vase or
+          plants, UE5 3D-NPR cinematic anime look, strictly zero people
+      west_wall_v:
+        id: "west_wall_v"
+        name: "竖屏受光浅冷雾灰实墙反打底板 (9:16 · 仅 s12)"
+        image_path: "../../output/day03_v21_9x16/plates/day03_v21__p_bed9.png"
+        camera_axis: >-
+          Tight 9:16 vertical reverse portrait framing (55mm shallow DOF) ONLY for s12: crisp 5800K
+          morning sunlight entering from SCREEN-LEFT edge casting soft diagonal brightness across a
+          clean solid windowless matte light cool mist-grey (#8E99A4/#A2ACB6) interior wall behind
+          (strictly NO windows, NO doorway, NO hanging lamp colliding with head), lower-left corner
+          of matte dark charcoal-wood tabletop holding ONLY the deep charcoal-grey matte ceramic
+          coffee mug.
+        prompt: >-
+          COMPLETELY DIFFERENT REVERSE CAMERA ANGLE rotated 110 degrees RIGHT from the attached
+          reference plate — inherit ONLY the matte mist-grey wall material, dark charcoal wood grain,
+          dark grey coffee mug design, and 5800K lighting style (STRICTLY ZERO WINDOWS, ZERO
+          CURTAINS, ZERO CITY SKYLINE, ZERO FLOOR LAMP, ZERO WHITE MUG, ZERO BREAD BASKET!): Empty
+          native 9:16 vertical reverse-angle portrait background plate (55mm shallow depth of field)
+          facing ONLY a clean solid windowless matte light cool mist-grey (#8E99A4) plaster interior
+          wall filling 100% of the upper and middle background, washed softly by diagonal 5800K
+          morning sunlight streaming in from off-camera SCREEN-LEFT (ALL indoor lights 100% OFF, NO
+          doorway, NO ceiling lamp); in lower-left foreground corner sits the edge of the matte dark
+          charcoal-wood dining tabletop holding ONLY one deep charcoal-grey matte ceramic coffee
+          mug, UE5 3D-NPR cinematic anime look, strictly zero people
+
+  apartment_dining:
+    id: "apartment_dining"
+    name: "阳光公寓餐桌"
+    spatial_topology: >-
+      Open sunlit apartment dining area connected to the interior bedroom corridor off-camera to the
+      far left; matte dark wood dining table parallel to tall floor-to-ceiling city windows on the back/right,
+      strictly ONLY TWO dining chairs (one left chair, one right chair) in the entire room
+    scale_anchors: >-
+      Standard 75cm-tall matte dark wood dining table (hip/upper-thigh level for standing 178cm Rover
+      and 163cm Aemeath; waist/lower-chest level when seated); woven bread basket ~24cm wide; single
+      matte grey ceramic mug ~10cm tall; silver smart keycard standard credit-card size ~8.5x5.4cm
+    lighting_rule: >-
+      UNIFIED WHOLE-APARTMENT RENOVATION & DAYTIME LIGHTING: muted cool slate-grey matte walls, dark
+      charcoal/wood accents, cool overcast-morning NATURAL DAYLIGHT ONLY (ALL interior ceiling lights,
+      chandeliers, floor lamps, and LED cove strips strictly TURNED OFF during daytime; calm moody
+      mid-low architectural exposure matching the entryway and corridor)
+    description: >-
+      modern high-rise apartment dining room with muted cool slate-grey walls, two framed minimalist
+      art prints on the left wall, standing grey-shade floor lamp in the back-left corner, matte dark
+      wood dining table with only two chairs parallel to tall floor-to-ceiling windows with cool grey
+      sheer curtains overlooking a misty overcast-bright city skyline, hard diagonal architectural
+      daylight across the left wall and table, only one woven bread basket (center-left) and one
+      single matte ceramic coffee mug (center-right) on the table, strictly zero flower vase or plants
+    reference_images:
+      - "assets/scene_dining.png"
+    angles:
+      master_wide:
+        id: "master_wide"
+        name: "餐桌全景主机位"
+        camera_axis: "Left wall with two frames on SCREEN-LEFT, standing floor lamp back-left, tall city windows with cool grey sheer curtains in back-center/right, matte dark wood dining table with only two chairs angled cleanly in center"
+        prompt: "Empty sunlit modern apartment dining room wide establishing shot, matte dark wood dining table with only two chairs (one left, one right), only one woven bread basket on center-left and one single matte ceramic coffee mug on center-right, strictly zero flower vase or plants, tall floor-to-ceiling windows with cool slate-grey sheer curtains overlooking misty city skyline, two framed prints on left wall with crisp diagonal sunbeam, standing grey-shade floor lamp in back-left corner, strictly zero people"
+      angle_left_seat:
+        id: "angle_left_seat"
+        name: "左侧座位近景背景"
+        camera_axis: "Seated eye-level (approx. 1.15m) looking toward SCREEN-LEFT side of dining table; tall bright city window and cool grey sheer curtains behind right shoulder, slate-grey wall on left"
+        prompt: "Empty seated eye-level medium close-up background plate of the left chair at the matte dark wooden apartment dining table, crisp diagonal window sunlight on slate-grey wall, out-of-focus tall apartment windows and cool grey sheer curtains behind, only bread basket edge if tabletop visible, strictly zero flower vase or plants, strictly zero people"
+      angle_right_side:
+        id: "angle_right_side"
+        name: "右侧机位反打背景"
+        camera_axis: "Camera looking toward SCREEN-RIGHT side of apartment dining room; bright tall window light coming from SCREEN-LEFT edge, muted cool slate-grey interior wall and modern dining chandelier in soft bokeh behind (strictly no windows on right)"
+        prompt: "Empty medium close-up reverse-angle background plate inside the modern slate-grey apartment dining room, bright window light streaming from the left edge, soft blurred modern dining chandelier and muted cool slate-grey interior wall behind with strictly no windows on the right, strictly zero flower vase or plants, strictly zero people"
+      window_standing_medium:
+        id: "window_standing_medium"
+        name: "落地窗前站立视高中景"
+        camera_axis: "Standing eye-level (approx. 1.55m) facing the area beside the dark wood dining table and tall floor-to-ceiling city windows; dark wood table surface barely visible at bottom frame edge, standing floor lamp in back-left corner, tall bright windows with cool slate-grey sheer curtains and misty city skyline behind"
+        prompt: "Empty eye-level standing medium background plate (approx. 1.55m camera height) beside a dark wood dining table edge at the bottom frame in a modern sunlit apartment, tall floor-to-ceiling windows with cool slate-grey sheer curtains and misty city skyline behind, standing floor lamp in back-left corner, crisp diagonal daylight and floating dust motes, strictly zero flower vase or plants, strictly zero people"
+
+  apartment_door:
+    id: "apartment_door"
+    name: "公寓入户玄关大门"
+    spatial_topology: >-
+      Interior foyer right inside the apartment's main exterior entrance door (dark walnut wood front
+      door on SCREEN-RIGHT opening out to bright exterior public hallway; dark-wood shoe cabinet on
+      SCREEN-LEFT; interior hallway toward dining room & bedrooms off-camera on far SCREEN-LEFT)
+    scale_anchors: >-
+      Standard 210cm-tall dark walnut wood front door; brushed brass lever handle strictly at 100cm
+      (waist/elbow height for 163cm Aemeath & 165cm Lynae, hip/belt height for 178cm Male Rover);
+      minimalist shoe cabinet top strictly at 90cm (hip/waist level); characters' shoulders and heads
+      always stand WELL ABOVE the door handle and smart-lock panel
+    lighting_rule: >-
+      UNIFIED WHOLE-APARTMENT RENOVATION & DAYTIME LIGHTING: muted cool slate-grey matte walls,
+      cool-grey floor tiles, dark-wood trims, crisp cool-neutral NATURAL MORNING DAYLIGHT ONLY
+      (ALL interior artificial ceiling/cove lights strictly OFF during daytime; identical color
+      temperature and exposure level to the dining room and interior bedroom corridor)
+    description: >-
+      modern apartment entryway with muted cool slate-grey walls, minimalist dark-wood shoe cabinet
+      with clear empty top on the left, dark walnut wood front door on the right (hinges along the
+      far right edge, sleek black-glass OLED smart-lock touch panel and brushed brass lever handle
+      mounted on the left edge of the door leaf), cool-neutral architectural daylight
+    reference_images:
+      - "assets/scene_door.png"
+    angles:
+      entry_wide:
+        id: "entry_wide"
+        name: "玄关门前全景"
+        camera_axis: "Minimalist slate-grey wall and sleek shoe cabinet on SCREEN-LEFT, dark walnut wood front door on SCREEN-RIGHT (hinges on far right edge, black-glass smart lock and brushed brass lever handle on left edge of door leaf), soft hallway light from upper left"
+        prompt: "Empty modern apartment entryway establishing plate, minimalist slate-grey wall and neat dark-wood shoe cabinet with clear empty top on screen-left, closed dark walnut wood front door on screen-right with hinges along the far right edge and sleek black-glass smart lock with brushed brass lever handle on the left edge of the door leaf, soft cool-neutral natural daylight, strictly zero people"
+      door_threshold:
+        id: "door_threshold"
+        name: "半开门缝朝右中近景"
+        camera_axis: "Three-quarter medium close-up from inside slate-grey apartment entryway looking toward slightly ajar dark walnut wood front door on SCREEN-RIGHT; dark wood door leaf edge and brass smart-lock edge in left-midground, brightly lit clean exterior apartment hallway wall visible through narrow doorway gap on SCREEN-RIGHT"
+        prompt: "Empty medium close-up architectural plate looking from inside modern slate-grey apartment entryway toward the slightly ajar dark walnut wood front door on the right, sleek lit exterior hallway wall visible through the narrow doorway gap on screen-right, brushed brass smart-lock edge in midground, cool-neutral UE5 anime lighting, strictly zero people"
+      door_close_lock:
+        id: "door_close_lock"
+        name: "智能门锁与黄铜把手特写"
+        camera_axis: "Close-up looking toward SCREEN-RIGHT at the left edge of the closed dark walnut wood front door; sleek black-glass smart-lock touch panel and brushed brass lever handle at SCREEN-CENTER-RIGHT, muted cool slate-grey entryway wall softly blurred on SCREEN-LEFT"
+        prompt: "Empty close-up architectural detail plate of a sleek black-glass smart-lock touch panel and brushed brass lever handle mounted on the left edge of a closed dark walnut wood apartment door on screen-right, muted cool slate-grey entryway wall softly blurred on screen-left, crisp neutral daylight, strictly zero people"
+      entry_reverse:
+        id: "entry_reverse"
+        name: "门边朝左侧室内短廊反打中近景"
+        camera_axis: "Reverse-angle from beside the front door (strictly staying on south side of 180-degree axis) looking toward the interior hallway on SCREEN-LEFT; minimalist dark-wood shoe cabinet against back-left wall, diagonal morning daylight spilling from the dining room on far SCREEN-LEFT"
+        prompt: "Empty medium reverse-angle background plate inside modern slate-grey apartment entryway looking toward the interior hallway on screen-left, minimalist dark-wood shoe cabinet against back-left wall with clear empty top, warm-cool diagonal window daylight spilling from the dining room on far left, strictly zero people"
+
+  bedroom_corridor:
+    id: "bedroom_corridor"
+    name: "室内走廊·漂泊者卧室门外"
+    spatial_topology: >-
+      Private interior corridor inside the EXACT SAME cool slate-grey modern apartment OUTSIDE Male
+      Rover's bedroom (completely distinct from the entryway front door — strictly ZERO shoe cabinet,
+      ZERO entryway upper transom window, ZERO exterior public hallway): open doorway to the matching
+      cool slate-grey sunlit dining room (with dark wood table and grey sheer curtains) lies down the
+      corridor on far SCREEN-LEFT; Male Rover's closed minimalist matte dove-grey / pale cool-ash
+      interior bedroom door (distinct from the heavy dark-walnut front door while matching the same
+      cool-grey apartment palette) sits on SCREEN-RIGHT with its sleek black-glass electronic smart
+      lock mounted logically on the CORRIDOR (OUTSIDE) face of the bedroom door leaf
+    scale_anchors: >-
+      Standard 210cm-tall matte cool-ash / dove-grey minimalist interior bedroom door with slim
+      matte-black door frame; brushed matte-silver lever handle strictly at 100cm above cool-grey
+      floor (waist/elbow height for standing 163cm Aemeath, hip/belt height for standing 178cm Male
+      Rover); sleek compact black-glass smart-lock touch panel spanning 105-122cm (mid-torso height,
+      NEVER at chin/eye level when standing upright); Aemeath's head crown reaches Male Rover's
+      eye/eyebrow level (~15cm / half-head height difference on the same floor plane)
+    lighting_rule: >-
+      STRICT WHOLE-APARTMENT RENOVATION & DAYTIME LIGHTING UNITY (match attached p02 & p05 plates
+      100%): IDENTICAL muted cool slate-grey matte walls (#46525E tone), identical dark-charcoal
+      baseboard trim, identical cool-grey stone/matte-tile hallway floor, identical muted cool-neutral
+      daytime architectural brightness & shadow contrast; STRICTLY NATURAL MORNING DAYLIGHT ONLY
+      spilling diagonally from the sunlit dining room window on far left — ALL ceiling lights,
+      recessed downlights, and warm LED cove strips MUST BE 100% TURNED OFF (STRICTLY ZERO warm
+      yellow lighting, ZERO beige/cream MUJI walls, ZERO warm orange light strips!)
+    description: >-
+      interior bedroom corridor inside the EXACT SAME modern minimalist cool slate-grey apartment as
+      the entryway and dining room (strictly unified renovation palette & daytime natural lighting):
+      muted cool slate-grey matte plaster corridor walls matching the entryway and dining room,
+      minimalist dark-charcoal wood baseboard, cool slate-grey matte floor tiles, one small framed
+      monochrome minimalist art print on the corridor wall, strictly ZERO shoe cabinet, plain flat
+      cool-grey ceiling with ALL artificial lights and LED strips completely OFF (no glowing ceiling
+      cove, no warm yellow lamps), sunlit open doorway down the corridor on far left glimpsing the
+      exact same cool slate-grey dining room with dark wood dining table and cool grey sheer curtains,
+      and on the right a closed sleek matte light-ash / dove-grey modern flush interior bedroom door
+      with slim matte-black door frame (visually distinct from the heavy dark-walnut front door yet
+      harmonious with the cool slate-grey apartment; hinges far right, compact black-glass OLED
+      electronic smart-lock touch panel and brushed matte-silver lever handle mounted on the left edge
+      of the corridor-facing exterior side at realistic low 100cm waist height), lit SOLELY by crisp
+      cool-neutral diagonal morning daylight spilling from the left with matching filmic exposure
+    reference_images:
+      - "D:/Flow/output/day03_120s/plates/day03_120s_p05.png"
+    angles:
+      corridor_wide:
+        id: "corridor_wide"
+        name: "卧室门外室内走廊全景主机位"
+        camera_axis: "Standing eye-level (~1.50m) wide STRAIGHT interior apartment hallway master shot (deeper inside the apartment, DIFFERENT architectural layout from the foyer corner — strictly NO angled entryway corner, NO upper transom wall window, NO shoe cabinet) matching the exact muted cool slate-grey renovation and natural-daylight-only exposure of p05: straight flat cool slate-grey corridor wall on left/center with two matching framed minimalist monochrome prints and open doorway to the sunlit slate-grey dining room far SCREEN-LEFT (ALL ceiling lights strictly OFF), closed sleek matte dove-grey / pale cool-ash flush interior bedroom door with slim matte-black frame set cleanly into the straight right-side wall on SCREEN-RIGHT (hinges far right, brushed matte-silver lever handle strictly at 100cm low waist height and compact black-glass smart lock on left edge of door leaf)"
+        prompt: "Empty wide establishing plate of a STRAIGHT private interior bedroom corridor deeper inside the EXACT SAME cool slate-grey modern apartment as the attached dining-room reference plate (match exact muted cool slate-grey matte wall color, dark-charcoal wood baseboard, cool-grey tile floor, framed minimalist monochrome prints, and calm cool-neutral natural morning brightness/exposure; ALL artificial ceiling lights and LED strips STRICTLY OFF — strictly ZERO warm yellow light strips, ZERO beige/cream walls, ZERO shoe cabinet, ZERO entryway upper transom window, ZERO angled foyer corner): straight minimalist cool slate-grey hallway running cleanly from the sunlit open dining-room doorway on far left toward the foreground right; along the straight right-side corridor wall sits a closed sleek matte light-ash / cool dove-grey modern flush interior bedroom door with slim matte-black frame, brushed matte-silver lever handle at realistic low waist height (100cm on a 210cm tall door), and compact black-glass electronic smart-lock touch panel just above the handle on the corridor exterior face, lit solely by crisp cool-neutral diagonal morning window daylight spilling from the far-left dining room, UE5 3D-NPR cinematic anime look, strictly zero people"
+      corridor_reverse:
+        id: "corridor_reverse"
+        name: "卧室门外朝餐厅方向反打中景"
+        camera_axis: "Standing eye-level (~1.55m) reverse-angle from beside the matte cool-ash bedroom door looking left down the cool slate-grey interior corridor toward the sunlit dining room doorway on SCREEN-LEFT (matching p02/p05 exact cool slate-grey walls, ALL lights OFF, strictly ZERO shoe cabinet), narrow edge of the matte dove-grey bedroom door and low 100cm matte-silver handle on far SCREEN-RIGHT edge"
+        prompt: "Empty medium reverse-angle background plate inside the EXACT SAME cool slate-grey modern apartment interior bedroom corridor looking left toward the sunlit dark-table dining room doorway on screen-left, muted cool slate-grey plaster walls, cool-grey tile floor, ALL artificial ceiling lights STRICTLY OFF (lit solely by crisp diagonal cool-neutral morning window daylight spilling from the left), strictly ZERO shoe cabinet, narrow edge of the matte dove-grey bedroom door with slim matte-black trim and low waist-height matte-silver handle on far right edge, strictly zero people"
+      bedroom_lock_close:
+        id: "bedroom_lock_close"
+        name: "卧室门外侧电子智能锁特写"
+        camera_axis: "Medium close-up looking toward SCREEN-RIGHT at the left edge of the closed matte dove-grey / cool-ash interior bedroom door (slim matte-black door frame): sleek compact black-glass OLED smart-lock touch panel and brushed matte-silver lever handle at SCREEN-CENTER-RIGHT, soft blurred muted cool slate-grey interior corridor wall on SCREEN-LEFT (ALL ceiling lights OFF, cool-neutral natural morning daylight only, strictly ZERO dark walnut wood, strictly ZERO shoe cabinet)"
+        prompt: "Empty close-up architectural detail plate of a sleek compact black-glass electronic smart-lock touch panel and brushed matte-silver lever handle mounted on the left edge of a closed matte dove-grey / cool-ash modern flush interior bedroom door with slim matte-black frame on screen-right, blurred muted cool slate-grey interior corridor wall on screen-left, lit solely by crisp cool-neutral natural morning daylight with ALL interior lights strictly OFF (matching exact color grading and brightness of the apartment), strictly ZERO dark walnut wood, strictly ZERO warm yellow lighting, strictly ZERO shoe cabinet, strictly zero people"
+
+  academy_classroom:
+    id: "academy_classroom"
+    name: "星炬学院阶梯教室"
+    description: >-
+      futuristic yet warm Startorch Academy lecture classroom in Lahai-Roi with sleek glass holographic
+      chalkboard, pale titanium-white and muted indigo architectural columns, rows of clean wood-and-metal
+      student desks, tall panoramic curved windows showing radiant polar-oasis daylight and floating
+      holographic academy emblems outside, crisp diagonal sunlight rays with drifting micro dust motes
+    reference_images: []
+    angles:
+      master_wide:
+        id: "master_wide"
+        name: "教室中全景主机位"
+        camera_axis: "Tall panoramic sunlit windows on SCREEN-LEFT, holographic lectern/board toward SCREEN-RIGHT background, rows of student desks in midground"
+        prompt: "Empty futuristic Startorch Academy classroom wide establishing plate, rows of sleek student desks, tall sunlit panoramic windows on the left casting crisp diagonal light beams across desks, holographic glass board in front-right, muted cool-neutral UE5 anime architectural lighting, strictly zero people"
+      window_seats:
+        id: "window_seats"
+        name: "靠窗座位近景机位"
+        camera_axis: "Tall bright academy window on SCREEN-LEFT casting diagonal sunlight toward SCREEN-RIGHT, two adjacent wooden-metal desks in foreground"
+        prompt: "Empty medium shot background plate of two adjacent window-side student desks in futuristic Startorch Academy classroom, crisp diagonal sunlight streaming from left window across desktop, blurred indigo-white interior behind, strictly zero people"
+      podium_reverse:
+        id: "podium_reverse"
+        name: "讲台反打机位"
+        camera_axis: "Camera near front-right podium looking back across classroom aisles; bright windows on SCREEN-RIGHT"
+        prompt: "Empty reverse-angle establishing plate from front of Startorch Academy classroom looking toward rows of empty desks and bright tall windows on the right, clean sci-fi academic aesthetic, strictly zero people"
+
+  academy_corridor:
+    id: "academy_corridor"
+    name: "星炬学院玻璃连廊"
+    description: >-
+      gleaming high-tech glass skybridge corridor of Startorch Academy with floor-to-ceiling diagonal
+      structural glass panels overlooking the luminous Lahai-Roi underground oasis dome and distant
+      Exostrider monument, clean polished light-grey floors reflecting crisp daylight, holographic
+      campus notice screens mounted along the inner white-indigo wall
+    reference_images: []
+    angles:
+      corridor_wide:
+        id: "corridor_wide"
+        name: "连廊纵深全景"
+        camera_axis: "Panoramic glass wall on SCREEN-LEFT, inner white-indigo wall with glowing cyan notice screen on SCREEN-RIGHT, corridor stretching deep into center"
+        prompt: "Empty Startorch Academy glass skybridge corridor wide establishing plate, tall slanted glass windows on left overlooking luminous futuristic oasis campus, holographic notice board on right inner wall, crisp reflections on floor, strictly zero people"
+      notice_board:
+        id: "notice_board"
+        name: "电子公告屏近景机位"
+        camera_axis: "Glowing cyan holographic campus screen on SCREEN-RIGHT, sunlit glass window railings blurred on SCREEN-LEFT"
+        prompt: "Empty medium background plate of Startorch Academy glass corridor beside a glowing cyan holographic notice display mounted on the right wall, bright window light from left, strictly zero people"
+
+  academy_courtyard:
+    id: "academy_courtyard"
+    name: "星炬学院中庭广场"
+    description: >-
+      expansive sunlit futuristic campus courtyard at Startorch Academy with terraced white stone plazas,
+      sleek cyan-accented benches, lush polar-oasis green trees under the luminous underground artificial sky
+      dome, parked futuristic expedition motorbikes near the plaza edge, crisp movie-grade daylight
+    reference_images: []
+    angles:
+      plaza_wide:
+        id: "plaza_wide"
+        name: "中庭广场全景"
+        camera_axis: "Futuristic white-indigo academy main building in background center, terraced plaza and sleek benches in foreground, bright dome skylight from upper left"
+        prompt: "Empty Startorch Academy sunlit outdoor campus courtyard establishing plate, futuristic clean white-and-indigo architecture, green oasis trees, sleek bench and open paved plaza, crisp bright dome sunlight, strictly zero people"
+      bench_area:
+        id: "bench_area"
+        name: "树荫长椅中景机位"
+        camera_axis: "Sleek campus bench facing camera-right under dappled tree shade, bright futuristic plaza and glass arches blurred in background"
+        prompt: "Empty medium establishing plate of a sleek modern campus bench under dappled sunlit oasis tree leaves at Startorch Academy plaza, clean futuristic arches blurred behind, strictly zero people"
+
+post:
+  width: 1920
+  height: 1080
+  fps: 30
+  cinema_bars: true
+  cinema_aspect: 2.05
+  # 放一首轻快甜美的 lo-fi / 校园轻摇滚纯音乐到 assets/bgm.mp3 即可自动循环并开启人声闪避
+  bgm_path: "assets/bgm.mp3"
+  bgm_volume_db: -16.5
+  bgm_ducking: true
+  bgm_fade_in_sec: 0.4
+  bgm_fade_out_sec: 1.5
+  audio_crossfade_sec: 0.05
+  audio_edge_fade_sec: 0.03
+  normalize_dialogue: true
+  dialogue_target_lufs: -15.0
+  burn_subtitles: true
+  auto_align_subtitles: true
+  subtitle_style:
+    font_name: "Microsoft YaHei"
+    font_size: 50
+    bold: true
+    primary_color: "&H00FFFFFF"
+    outline_color: "&H00121212"
+    back_color: "&H80000000"
+    outline: 2.6
+    shadow: 1.0
+    alignment: 2
+    margin_v: 108
+  crf: 15
+  preset: "slow"

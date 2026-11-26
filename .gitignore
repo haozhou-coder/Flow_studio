@@ -1,0 +1,11 @@
+.venv/
+.chrome-profile/
+.env
+output/
+tools/
+templates/*/assets/
+*.mp4
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/

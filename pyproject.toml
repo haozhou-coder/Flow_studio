@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flow-studio"
+version = "0.1.0"
+description = "Automated AI anime short-drama production pipeline powered by Google Flow (Nano Banana + Veo 3.1) and FFmpeg"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.50",
+    "pyyaml>=6.0",
+    "pydantic>=2.10",
+    "rich>=13.9",
+    "click>=8.1",
+    "httpx>=0.28",
+    "pillow>=11.0",
+]
+
+[project.scripts]
+flow-studio = "flow_studio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["flow_studio*"]

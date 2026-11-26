@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Flow Film Studio Episode Crew State",
+  "type": "object",
+  "required": ["schema_version", "episode_id", "pipeline_track", "current_stage", "gates"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "5.0" },
+    "episode_id": { "type": "string" },
+    "pipeline_track": { "type": "string", "enum": ["track_a_asset_factory", "track_b_episode"] },
+    "current_stage": {
+      "type": "string",
+      "enum": ["stage_0_init", "stage_1_script", "stage_2_staging", "stage_3_compile_audit", "stage_4_keyframes", "stage_5_videos", "stage_6_deliver"]
+    },
+    "flow_project_url": { "type": ["string", "null"] },
+    "gates": {
+      "type": "object",
+      "properties": {
+        "assets_locked": { "type": "boolean" },
+        "script_approved_by_p0": { "type": "boolean" },
+        "staging_signed_by_a2": { "type": "boolean" },
+        "audit_zero_errors": { "type": "boolean" },
+        "keyframes_approved_by_p0": { "type": "boolean" },
+        "video_budget_approved_by_p0": { "type": "boolean" },
+        "final_delivered": { "type": "boolean" }
+      }
+    },
+    "take_reviews": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["take_no", "a5_verdict", "a6_verdict", "timestamp"],
+          "properties": {
+            "take_no": { "type": "integer", "minimum": 1 },
+            "a5_verdict": { "type": "string", "enum": ["PASS", "NG"] },
+            "a5_score": { "type": ["number", "null"] },
+            "a6_verdict": { "type": "string", "enum": ["CUT_PASS", "NG", "TRIM_AVOID", "POST_FIX", "DEFER_P0"] },
+            "changed_variables": { "type": "array", "items": { "type": "string" } },
+            "notes": { "type": "string" },
+            "timestamp": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}
